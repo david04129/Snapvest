@@ -40,6 +40,9 @@ jobs:
       - name: Install Python deps
         run: pip install -r backend/scripts/requirements.txt
 
+      - name: Test Taiwan symbol fetch safeguards
+        run: python3 -m unittest discover -s scripts -p 'test_build_symbols_tw.py'
+
       - name: Verify secrets
         run: |
           set -euo pipefail
@@ -102,3 +105,4 @@ jobs:
 
           git commit -m "chore(symbols): 更新美股/台股/加密清單 (Fugle TWSE+TPEx; tw=${TW_COUNT} us=${US_COUNT} crypto=${CR_COUNT})"
           git push
+
