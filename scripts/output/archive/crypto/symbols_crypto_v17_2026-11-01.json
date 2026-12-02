@@ -1,9 +1,14 @@
 {
   "epoch": 1,
-  "minor": 15,
-  "version": 15,
-  "updatedAt": "2026-09-01",
+  "minor": 17,
+  "version": 17,
+  "updatedAt": "2026-11-01",
   "items": [
+    {
+      "symbol": "$inf8",
+      "name": "Infinity Gaming",
+      "coingeckoId": "infinity-gaming"
+    },
     {
       "symbol": "0g",
       "name": "0G",
@@ -50,6 +55,11 @@
       "coingeckoId": "apollo-diversified-credit-securitize-fund"
     },
     {
+      "symbol": "acu",
+      "name": "Acurast",
+      "coingeckoId": "acurast"
+    },
+    {
       "symbol": "ada",
       "name": "Cardano",
       "coingeckoId": "cardano"
@@ -65,14 +75,29 @@
       "coingeckoId": "aerodrome-finance"
     },
     {
+      "symbol": "ai",
+      "name": "Artificial Inu",
+      "coingeckoId": "artificial-inu-3"
+    },
+    {
+      "symbol": "aiat",
+      "name": "AI Analysis Token",
+      "coingeckoId": "ai-analysis-token"
+    },
+    {
+      "symbol": "ain",
+      "name": "Infinity Ground",
+      "coingeckoId": "infinity-ground"
+    },
+    {
+      "symbol": "aiot",
+      "name": "OKZOO",
+      "coingeckoId": "okzoo"
+    },
+    {
       "symbol": "aioz",
       "name": "AIOZ Network",
       "coingeckoId": "aioz-network"
-    },
-    {
-      "symbol": "aix",
-      "name": "AI XOVIA",
-      "coingeckoId": "ai-xovia"
     },
     {
       "symbol": "ake",
@@ -85,6 +110,11 @@
       "coingeckoId": "akash-network"
     },
     {
+      "symbol": "aleo",
+      "name": "ALEO",
+      "coingeckoId": "aleo"
+    },
+    {
       "symbol": "alfw",
       "name": "Alpha Bulgaria Warrants",
       "coingeckoId": "alpha-bulgaria-warrants"
@@ -95,24 +125,24 @@
       "coingeckoId": "algorand"
     },
     {
-      "symbol": "allo",
-      "name": "Allora",
-      "coingeckoId": "allora"
+      "symbol": "alt",
+      "name": "AltLayer",
+      "coingeckoId": "altlayer"
     },
     {
-      "symbol": "ansem",
-      "name": "The Black Bull",
-      "coingeckoId": "the-black-bull"
-    },
-    {
-      "symbol": "antfun",
-      "name": "AntFun",
-      "coingeckoId": "antfun"
+      "symbol": "amp",
+      "name": "Amp",
+      "coingeckoId": "amp-token"
     },
     {
       "symbol": "anvl",
       "name": "Anvil",
       "coingeckoId": "anvil"
+    },
+    {
+      "symbol": "ap3x",
+      "name": "APEX",
+      "coingeckoId": "apex-4"
     },
     {
       "symbol": "ape",
@@ -128,11 +158,6 @@
       "symbol": "apes",
       "name": "APES",
       "coingeckoId": "apes-2-2"
-    },
-    {
-      "symbol": "apr",
-      "name": "Capricorn",
-      "coingeckoId": "apriori"
     },
     {
       "symbol": "apt",
@@ -160,14 +185,19 @@
       "coingeckoId": "arbitrum"
     },
     {
-      "symbol": "arc",
-      "name": "AI Rig Complex",
-      "coingeckoId": "ai-rig-complex"
+      "symbol": "ariax",
+      "name": "ARIA NETWORK",
+      "coingeckoId": "aria-chain"
     },
     {
       "symbol": "arkm",
       "name": "Arkham",
       "coingeckoId": "arkham"
+    },
+    {
+      "symbol": "arx",
+      "name": "Arcium",
+      "coingeckoId": "arcium"
     },
     {
       "symbol": "aster",
@@ -200,6 +230,11 @@
       "coingeckoId": "alloy-tether"
     },
     {
+      "symbol": "auto",
+      "name": "Hastra AUTO",
+      "coingeckoId": "hastra-auto"
+    },
+    {
       "symbol": "avax",
       "name": "Avalanche",
       "coingeckoId": "avalanche-2"
@@ -223,6 +258,11 @@
       "symbol": "axs",
       "name": "Axie Infinity",
       "coingeckoId": "axie-infinity"
+    },
+    {
+      "symbol": "aztec",
+      "name": "Aztec",
+      "coingeckoId": "aztec"
     },
     {
       "symbol": "b",
@@ -260,16 +300,6 @@
       "coingeckoId": "lombard-protocol"
     },
     {
-      "symbol": "bas",
-      "name": "BNB Attestation Service",
-      "coingeckoId": "bas"
-    },
-    {
-      "symbol": "basedhype",
-      "name": "BasedHype",
-      "coingeckoId": "basedhype"
-    },
-    {
       "symbol": "bat",
       "name": "Basic Attention",
       "coingeckoId": "basic-attention-token"
@@ -278,16 +308,6 @@
       "symbol": "bc",
       "name": "BCGame Coin",
       "coingeckoId": "bc-token"
-    },
-    {
-      "symbol": "bcap",
-      "name": "Blockchain Capital",
-      "coingeckoId": "blockchain-capital"
-    },
-    {
-      "symbol": "bce",
-      "name": "bitcastle Token",
-      "coingeckoId": "bitcastle-token"
     },
     {
       "symbol": "bch",
@@ -325,11 +345,6 @@
       "coingeckoId": "bitget-wrapped-btc"
     },
     {
-      "symbol": "bill",
-      "name": "Billions Network",
-      "coingeckoId": "billions-network"
-    },
-    {
       "symbol": "bim",
       "name": "BIM",
       "coingeckoId": "bim-2"
@@ -343,11 +358,6 @@
       "symbol": "bnb",
       "name": "BNB",
       "coingeckoId": "binancecoin"
-    },
-    {
-      "symbol": "bome",
-      "name": "BOOK OF MEME",
-      "coingeckoId": "book-of-meme"
     },
     {
       "symbol": "bonk",
@@ -390,11 +400,6 @@
       "coingeckoId": "brz"
     },
     {
-      "symbol": "bspx",
-      "name": "Bending Spoons xStock",
-      "coingeckoId": "bending-spoons-xstock"
-    },
-    {
       "symbol": "bsv",
       "name": "Bitcoin SV",
       "coingeckoId": "bitcoin-cash-sv"
@@ -403,11 +408,6 @@
       "symbol": "btc",
       "name": "Bitcoin",
       "coingeckoId": "bitcoin"
-    },
-    {
-      "symbol": "btr",
-      "name": "Bitlayer",
-      "coingeckoId": "bitlayer-bitvm"
     },
     {
       "symbol": "btse",
@@ -460,9 +460,9 @@
       "coingeckoId": "canton-network"
     },
     {
-      "symbol": "ccd",
-      "name": "Concordium",
-      "coingeckoId": "concordium"
+      "symbol": "celo",
+      "name": "Celo",
+      "coingeckoId": "celo"
     },
     {
       "symbol": "cfx",
@@ -478,11 +478,6 @@
       "symbol": "cheems",
       "name": "Cheems Token",
       "coingeckoId": "cheems-token"
-    },
-    {
-      "symbol": "chfau",
-      "name": "AllUnity CHF",
-      "coingeckoId": "allunity-chf"
     },
     {
       "symbol": "chip",
@@ -550,9 +545,9 @@
       "coingeckoId": "crvusd"
     },
     {
-      "symbol": "cspr",
-      "name": "Casper Network",
-      "coingeckoId": "casper-network"
+      "symbol": "crx",
+      "name": "NUMA-X",
+      "coingeckoId": "numa-x"
     },
     {
       "symbol": "ctc",
@@ -570,9 +565,9 @@
       "coingeckoId": "convex-finance"
     },
     {
-      "symbol": "cys",
-      "name": "Cysic",
-      "coingeckoId": "cysic"
+      "symbol": "cx",
+      "name": "Cortex",
+      "coingeckoId": "cortex-2"
     },
     {
       "symbol": "dai",
@@ -635,11 +630,6 @@
       "coingeckoId": "dola-usd"
     },
     {
-      "symbol": "dos",
-      "name": "DAPPOS",
-      "coingeckoId": "dappos"
-    },
-    {
       "symbol": "dot",
       "name": "Polkadot",
       "coingeckoId": "polkadot"
@@ -650,9 +640,9 @@
       "coingeckoId": "derive"
     },
     {
-      "symbol": "dusd",
-      "name": "StandX DUSD",
-      "coingeckoId": "standx-dusd"
+      "symbol": "dusk",
+      "name": "DUSK",
+      "coingeckoId": "dusk-network"
     },
     {
       "symbol": "dydx",
@@ -660,9 +650,24 @@
       "coingeckoId": "dydx-chain"
     },
     {
+      "symbol": "earnusd",
+      "name": "Lido EarnUSD",
+      "coingeckoId": "lido-earnusd"
+    },
+    {
+      "symbol": "ebtc",
+      "name": "eBTC",
+      "coingeckoId": "ebtc-2"
+    },
+    {
       "symbol": "edge",
       "name": "edgeX",
       "coingeckoId": "edgex"
+    },
+    {
+      "symbol": "edu",
+      "name": "Open Campus",
+      "coingeckoId": "edu-coin"
     },
     {
       "symbol": "egld",
@@ -785,11 +790,6 @@
       "coingeckoId": "filecoin"
     },
     {
-      "symbol": "filq-a",
-      "name": "Fidelity USD Digital Liquidity Fund-Acc",
-      "coingeckoId": "fidelity-usd-digital-liquidity-fund-acc"
-    },
-    {
       "symbol": "fiusd",
       "name": "Sygnum FIUSD Liquidity Fund",
       "coingeckoId": "sygnum-fiusd-liquidity-fund"
@@ -835,9 +835,9 @@
       "coingeckoId": "flying-tulip"
     },
     {
-      "symbol": "fun",
-      "name": "FUNToken",
-      "coingeckoId": "funfair"
+      "symbol": "fxnw",
+      "name": "FastX Network Token",
+      "coingeckoId": "fastx-network-token"
     },
     {
       "symbol": "fxsave",
@@ -850,6 +850,11 @@
       "coingeckoId": "f-x-protocol-fxusd"
     },
     {
+      "symbol": "gal",
+      "name": "GAL (migrated to Gravity - G)",
+      "coingeckoId": "project-galaxy"
+    },
+    {
       "symbol": "gala",
       "name": "GALA",
       "coingeckoId": "gala"
@@ -860,9 +865,9 @@
       "coingeckoId": "gas"
     },
     {
-      "symbol": "gekko",
-      "name": "GEKKO",
-      "coingeckoId": "gekko"
+      "symbol": "gbpsafo",
+      "name": "Spiko Amundi Overnight Swap Fund (GBP)",
+      "coingeckoId": "spiko-amundi-overnight-swap-fund-gbp"
     },
     {
       "symbol": "genius",
@@ -905,9 +910,14 @@
       "coingeckoId": "gmt-token"
     },
     {
-      "symbol": "goose",
-      "name": "Goose Token",
-      "coingeckoId": "goose-token"
+      "symbol": "googlb",
+      "name": "Alphabet (bStocks Tokenized Stock)",
+      "coingeckoId": "alphabet-bstocks-tokenized-stock"
+    },
+    {
+      "symbol": "googlx",
+      "name": "Alphabet xStock",
+      "coingeckoId": "alphabet-xstock"
     },
     {
       "symbol": "gps",
@@ -930,11 +940,6 @@
       "coingeckoId": "the-graph"
     },
     {
-      "symbol": "grx",
-      "name": "GRX Chain",
-      "coingeckoId": "grx-chain"
-    },
-    {
       "symbol": "gt",
       "name": "Gate",
       "coingeckoId": "gatechain-token"
@@ -943,11 +948,6 @@
       "symbol": "gusd",
       "name": "GUSD",
       "coingeckoId": "gusd"
-    },
-    {
-      "symbol": "gwei",
-      "name": "ETHGas",
-      "coingeckoId": "ethgas-2"
     },
     {
       "symbol": "h",
@@ -963,11 +963,6 @@
       "symbol": "hbar",
       "name": "Hedera",
       "coingeckoId": "hedera-hashgraph"
-    },
-    {
-      "symbol": "hdx",
-      "name": "Hydration",
-      "coingeckoId": "hydradx"
     },
     {
       "symbol": "hnt",
@@ -990,14 +985,29 @@
       "coingeckoId": "htx-dao"
     },
     {
+      "symbol": "huma",
+      "name": "Huma Finance",
+      "coingeckoId": "huma-finance"
+    },
+    {
       "symbol": "hype",
       "name": "Hyperliquid",
       "coingeckoId": "hyperliquid"
     },
     {
+      "symbol": "icnt",
+      "name": "Impossible Cloud Network Token",
+      "coingeckoId": "impossible-cloud-network-token"
+    },
+    {
       "symbol": "icp",
       "name": "Internet Computer",
       "coingeckoId": "internet-computer"
+    },
+    {
+      "symbol": "id",
+      "name": "SPACE ID",
+      "coingeckoId": "space-id"
     },
     {
       "symbol": "imx",
@@ -1040,6 +1050,11 @@
       "coingeckoId": "jasmycoin"
     },
     {
+      "symbol": "jct",
+      "name": "Janction",
+      "coingeckoId": "janction"
+    },
+    {
       "symbol": "jellyjelly",
       "name": "Jelly-My-Jelly",
       "coingeckoId": "jelly-my-jelly"
@@ -1073,11 +1088,6 @@
       "symbol": "jup",
       "name": "Jupiter",
       "coingeckoId": "jupiter-exchange-solana"
-    },
-    {
-      "symbol": "jupusd",
-      "name": "JupUSD",
-      "coingeckoId": "jupusd"
     },
     {
       "symbol": "kag",
@@ -1140,16 +1150,6 @@
       "coingeckoId": "kusama"
     },
     {
-      "symbol": "kta",
-      "name": "Keeta",
-      "coingeckoId": "keeta"
-    },
-    {
-      "symbol": "lab",
-      "name": "LAB",
-      "coingeckoId": "lab"
-    },
-    {
       "symbol": "ldo",
       "name": "Lido DAO",
       "coingeckoId": "lido-dao"
@@ -1170,11 +1170,6 @@
       "coingeckoId": "chainlink"
     },
     {
-      "symbol": "lion",
-      "name": "Loaded Lions",
-      "coingeckoId": "loaded-lions"
-    },
-    {
       "symbol": "lisusd",
       "name": "Lista USD",
       "coingeckoId": "helio-protocol-hay"
@@ -1188,6 +1183,11 @@
       "symbol": "lpt",
       "name": "Livepeer",
       "coingeckoId": "livepeer"
+    },
+    {
+      "symbol": "lsk",
+      "name": "Lisk",
+      "coingeckoId": "lisk"
     },
     {
       "symbol": "ltc",
@@ -1225,6 +1225,16 @@
       "coingeckoId": "marscoin-4"
     },
     {
+      "symbol": "mcat",
+      "name": "Marscat Token",
+      "coingeckoId": "marscat-token"
+    },
+    {
+      "symbol": "mega",
+      "name": "MegaETH",
+      "coingeckoId": "megaeth"
+    },
+    {
       "symbol": "melania",
       "name": "Melania Meme",
       "coingeckoId": "melania-meme"
@@ -1233,6 +1243,11 @@
       "symbol": "meme",
       "name": "MEMETOON",
       "coingeckoId": "memetoon"
+    },
+    {
+      "symbol": "merl",
+      "name": "Merlin Chain",
+      "coingeckoId": "merlin-chain"
     },
     {
       "symbol": "met",
@@ -1260,16 +1275,6 @@
       "coingeckoId": "midas-fasanara-global-open"
     },
     {
-      "symbol": "mglobal",
-      "name": "Midas Fasanara Global",
-      "coingeckoId": "midas-fasanara-global"
-    },
-    {
-      "symbol": "mhorse",
-      "name": "MEME HORSE",
-      "coingeckoId": "meme-horse"
-    },
-    {
       "symbol": "mina",
       "name": "Mina Protocol",
       "coingeckoId": "mina-protocol"
@@ -1285,9 +1290,19 @@
       "coingeckoId": "monad"
     },
     {
+      "symbol": "moolah",
+      "name": "Moolah",
+      "coingeckoId": "moolah"
+    },
+    {
       "symbol": "morpho",
       "name": "Morpho",
       "coingeckoId": "morpho"
+    },
+    {
+      "symbol": "mstrb",
+      "name": "Strategy (bStocks Tokenized Stock)",
+      "coingeckoId": "strategy-tokenized-bstocks"
     },
     {
       "symbol": "mstrx",
@@ -1295,14 +1310,34 @@
       "coingeckoId": "microstrategy-xstock"
     },
     {
+      "symbol": "msusd",
+      "name": "Metronome Synth USD",
+      "coingeckoId": "metronome-synth-usd"
+    },
+    {
       "symbol": "mtbill",
       "name": "Midas mTBILL",
       "coingeckoId": "midas-mtbill"
     },
     {
+      "symbol": "mub",
+      "name": "Micron Technology (bStocks Tokenized Stock)",
+      "coingeckoId": "micron-technology-bstock"
+    },
+    {
+      "symbol": "mubarak",
+      "name": "Mubarak",
+      "coingeckoId": "mubarak"
+    },
+    {
       "symbol": "mx",
       "name": "MX",
       "coingeckoId": "mx-token"
+    },
+    {
+      "symbol": "ncx",
+      "name": "NovaChargeX Coin",
+      "coingeckoId": "novachargex-coin"
     },
     {
       "symbol": "near",
@@ -1313,11 +1348,6 @@
       "symbol": "neo",
       "name": "NEO",
       "coingeckoId": "neo"
-    },
-    {
-      "symbol": "nex",
-      "name": "Nexus",
-      "coingeckoId": "nexus-4"
     },
     {
       "symbol": "nexo",
@@ -1350,9 +1380,9 @@
       "coingeckoId": "nest-blackopal-liquidstone-ii-vault"
     },
     {
-      "symbol": "not",
-      "name": "Notcoin",
-      "coingeckoId": "notcoin"
+      "symbol": "noxo",
+      "name": "NOXO",
+      "coingeckoId": "noxo"
     },
     {
       "symbol": "npc",
@@ -1363,6 +1393,16 @@
       "symbol": "nusd",
       "name": "Neutrl USD",
       "coingeckoId": "nusd-2"
+    },
+    {
+      "symbol": "nvdab",
+      "name": "NVIDIA (bStocks Tokenized Stock)",
+      "coingeckoId": "nvidia-bstocks"
+    },
+    {
+      "symbol": "nvdax",
+      "name": "NVIDIA xStock",
+      "coingeckoId": "nvidia-xstock"
     },
     {
       "symbol": "nxm",
@@ -1405,11 +1445,6 @@
       "coingeckoId": "cross-2"
     },
     {
-      "symbol": "ong",
-      "name": "Ontology Gas",
-      "coingeckoId": "ong"
-    },
-    {
       "symbol": "ont",
       "name": "Ontology",
       "coingeckoId": "ontology"
@@ -1435,14 +1470,19 @@
       "coingeckoId": "ordinals"
     },
     {
+      "symbol": "ore",
+      "name": "ORE",
+      "coingeckoId": "ore"
+    },
+    {
+      "symbol": "ousd",
+      "name": "Open USD",
+      "coingeckoId": "open-usd"
+    },
+    {
       "symbol": "ousg",
       "name": "Ondo Short-Term U.S. Government Bond Fund",
       "coingeckoId": "ousg"
-    },
-    {
-      "symbol": "oza",
-      "name": "Ozapay",
-      "coingeckoId": "ozapay"
     },
     {
       "symbol": "ozo",
@@ -1453,11 +1493,6 @@
       "symbol": "paxg",
       "name": "PAX Gold",
       "coingeckoId": "pax-gold"
-    },
-    {
-      "symbol": "pc",
-      "name": "Pentagon Chain",
-      "coingeckoId": "pentagon-chain"
     },
     {
       "symbol": "pc0000015",
@@ -1530,6 +1565,11 @@
       "coingeckoId": "peaq-2"
     },
     {
+      "symbol": "pearl",
+      "name": "Pearl",
+      "coingeckoId": "pearl-2"
+    },
+    {
       "symbol": "pendle",
       "name": "Pendle",
       "coingeckoId": "pendle"
@@ -1570,14 +1610,14 @@
       "coingeckoId": "precious-metals-usd"
     },
     {
-      "symbol": "pnut",
-      "name": "Peanut the Squirrel",
-      "coingeckoId": "peanut-the-squirrel"
-    },
-    {
       "symbol": "pol",
       "name": "POL (ex-MATIC)",
       "coingeckoId": "polygon-ecosystem-token"
+    },
+    {
+      "symbol": "polyx",
+      "name": "Polymesh",
+      "coingeckoId": "polymesh"
     },
     {
       "symbol": "pons",
@@ -1585,19 +1625,9 @@
       "coingeckoId": "pons"
     },
     {
-      "symbol": "popcat",
-      "name": "Popcat",
-      "coingeckoId": "popcat"
-    },
-    {
       "symbol": "prize",
       "name": "Prize Protocol",
       "coingeckoId": "prize-protocol"
-    },
-    {
-      "symbol": "prl",
-      "name": "Pearl",
-      "coingeckoId": "pearl-2"
     },
     {
       "symbol": "prom",
@@ -1620,11 +1650,6 @@
       "coingeckoId": "purr-2"
     },
     {
-      "symbol": "pwt",
-      "name": "Permacast",
-      "coingeckoId": "permacast"
-    },
-    {
       "symbol": "pyth",
       "name": "Pyth Network",
       "coingeckoId": "pyth-network"
@@ -1643,6 +1668,11 @@
       "symbol": "qnt",
       "name": "Quant",
       "coingeckoId": "quant-network"
+    },
+    {
+      "symbol": "qqqx",
+      "name": "Nasdaq xStock",
+      "coingeckoId": "nasdaq-xstock"
     },
     {
       "symbol": "qrl",
@@ -1670,16 +1700,6 @@
       "coingeckoId": "rain"
     },
     {
-      "symbol": "ram",
-      "name": "Ramses",
-      "coingeckoId": "ramses"
-    },
-    {
-      "symbol": "rave",
-      "name": "RaveDAO",
-      "coingeckoId": "ravedao"
-    },
-    {
       "symbol": "ray",
       "name": "Raydium",
       "coingeckoId": "raydium"
@@ -1690,19 +1710,9 @@
       "coingeckoId": "re"
     },
     {
-      "symbol": "real",
-      "name": "RealLink",
-      "coingeckoId": "reallink"
-    },
-    {
       "symbol": "red",
       "name": "RedStone",
       "coingeckoId": "redstone-oracles"
-    },
-    {
-      "symbol": "rekt",
-      "name": "Rekt",
-      "coingeckoId": "rekt-4"
     },
     {
       "symbol": "render",
@@ -1735,6 +1745,11 @@
       "coingeckoId": "ripple-usd"
     },
     {
+      "symbol": "rnt",
+      "name": "Rnt",
+      "coingeckoId": "reental"
+    },
+    {
       "symbol": "rose",
       "name": "Oasis",
       "coingeckoId": "oasis-network"
@@ -1750,19 +1765,14 @@
       "coingeckoId": "thorchain"
     },
     {
-      "symbol": "rvn",
-      "name": "Ravencoin",
-      "coingeckoId": "ravencoin"
-    },
-    {
       "symbol": "s",
       "name": "Sonic",
       "coingeckoId": "sonic-3"
     },
     {
       "symbol": "safe",
-      "name": "SAFEbit",
-      "coingeckoId": "safecoin"
+      "name": "Safe",
+      "coingeckoId": "safe"
     },
     {
       "symbol": "safo",
@@ -1790,6 +1800,11 @@
       "coingeckoId": "safepal"
     },
     {
+      "symbol": "share",
+      "name": "ShareX",
+      "coingeckoId": "sharex-2"
+    },
+    {
       "symbol": "shfl",
       "name": "Shuffle",
       "coingeckoId": "shuffle-2"
@@ -1798,11 +1813,6 @@
       "symbol": "shib",
       "name": "Shiba Inu",
       "coingeckoId": "shiba-inu"
-    },
-    {
-      "symbol": "short",
-      "name": "Bermuda Shorts",
-      "coingeckoId": "bermuda-shorts"
     },
     {
       "symbol": "shx",
@@ -1820,11 +1830,6 @@
       "coingeckoId": "sky"
     },
     {
-      "symbol": "skyai",
-      "name": "SkyAI",
-      "coingeckoId": "skyai"
-    },
-    {
       "symbol": "sn120",
       "name": "affine",
       "coingeckoId": "affine"
@@ -1835,19 +1840,24 @@
       "coingeckoId": "targon"
     },
     {
-      "symbol": "sn44",
-      "name": "Score",
-      "coingeckoId": "score"
-    },
-    {
       "symbol": "sn51",
       "name": "lium",
       "coingeckoId": "celium"
     },
     {
+      "symbol": "sn53",
+      "name": "EfficientFrontier",
+      "coingeckoId": "efficientfrontier"
+    },
+    {
       "symbol": "sn64",
       "name": "Chutes",
       "coingeckoId": "chutes"
+    },
+    {
+      "symbol": "sndkb",
+      "name": "SanDisk (bStocks Tokenized Stock)",
+      "coingeckoId": "sandisk-bstocks-tokenized-stock"
     },
     {
       "symbol": "snx",
@@ -1880,6 +1890,11 @@
       "coingeckoId": "spacex-bstocks-tokenized-stock"
     },
     {
+      "symbol": "spcxx",
+      "name": "SpaceX xStock",
+      "coingeckoId": "spacex-xstocks"
+    },
+    {
       "symbol": "spk",
       "name": "Spark",
       "coingeckoId": "spark-2"
@@ -1888,6 +1903,11 @@
       "symbol": "spx",
       "name": "SPX6900",
       "coingeckoId": "spx6900"
+    },
+    {
+      "symbol": "spyon",
+      "name": "SPDR S&P 500 ETF (Ondo Tokenized ETF)",
+      "coingeckoId": "spdr-s-p-500-etf-ondo-tokenized-etf"
     },
     {
       "symbol": "spyx",
@@ -1905,14 +1925,14 @@
       "coingeckoId": "securitize-tokenized-aaa-clo-fund"
     },
     {
-      "symbol": "stau",
-      "name": "STAU",
-      "coingeckoId": "stau"
+      "symbol": "stonk",
+      "name": "STONK",
+      "coingeckoId": "stonk-3"
     },
     {
-      "symbol": "stonkbroker",
-      "name": "StonkBroker",
-      "coingeckoId": "stonkbroker"
+      "symbol": "strcon",
+      "name": "Strategy Stretch Preferred (Ondo Tokenized)",
+      "coingeckoId": "strategy-stretch-preferred-ondo-tokenized"
     },
     {
       "symbol": "strcx",
@@ -1960,6 +1980,11 @@
       "coingeckoId": "syrup"
     },
     {
+      "symbol": "t",
+      "name": "Threshold Network",
+      "coingeckoId": "threshold-network-token"
+    },
+    {
       "symbol": "tag",
       "name": "TAGGER",
       "coingeckoId": "tagger"
@@ -1968,11 +1993,6 @@
       "symbol": "tao",
       "name": "Bittensor",
       "coingeckoId": "bittensor"
-    },
-    {
-      "symbol": "tel",
-      "name": "Telcoin",
-      "coingeckoId": "telcoin"
     },
     {
       "symbol": "temple",
@@ -2000,14 +2020,14 @@
       "coingeckoId": "celestia"
     },
     {
-      "symbol": "tibbir",
-      "name": "Ribbita by Virtuals",
-      "coingeckoId": "ribbita-by-virtuals"
-    },
-    {
       "symbol": "toshi",
       "name": "Toshi",
       "coingeckoId": "toshi"
+    },
+    {
+      "symbol": "tpt",
+      "name": "TokenPocket Token",
+      "coingeckoId": "token-pocket"
     },
     {
       "symbol": "trac",
@@ -2018,11 +2038,6 @@
       "symbol": "trb",
       "name": "Tellor Tributes",
       "coingeckoId": "tellor"
-    },
-    {
-      "symbol": "troll",
-      "name": "TROLL",
-      "coingeckoId": "troll-2"
     },
     {
       "symbol": "trump",
@@ -2080,24 +2095,24 @@
       "coingeckoId": "ultima"
     },
     {
+      "symbol": "umxm",
+      "name": "Manadia",
+      "coingeckoId": "manadia"
+    },
+    {
       "symbol": "uni",
       "name": "Uniswap",
       "coingeckoId": "uniswap"
     },
     {
+      "symbol": "unp",
+      "name": "Unipoly",
+      "coingeckoId": "unipoly"
+    },
+    {
       "symbol": "unt",
       "name": "UnityWallet Token",
       "coingeckoId": "unitywallet-token"
-    },
-    {
-      "symbol": "up",
-      "name": "Unitas",
-      "coingeckoId": "unitas"
-    },
-    {
-      "symbol": "us",
-      "name": "Talus",
-      "coingeckoId": "talus"
     },
     {
       "symbol": "usat",
@@ -2190,14 +2205,14 @@
       "coingeckoId": "tether"
     },
     {
-      "symbol": "usdtb",
-      "name": "USDtb",
-      "coingeckoId": "usdtb"
-    },
-    {
       "symbol": "usdu",
       "name": "USDu",
       "coingeckoId": "usdu"
+    },
+    {
+      "symbol": "usdx",
+      "name": "Axis USD",
+      "coingeckoId": "axis-usd"
     },
     {
       "symbol": "usdy",
@@ -2245,6 +2260,11 @@
       "coingeckoId": "velo"
     },
     {
+      "symbol": "verem",
+      "name": "Verified Emeralds",
+      "coingeckoId": "verified-emeralds"
+    },
+    {
       "symbol": "vet",
       "name": "VeChain",
       "coingeckoId": "vechain"
@@ -2258,6 +2278,11 @@
       "symbol": "vsn",
       "name": "Vision",
       "coingeckoId": "vision-3"
+    },
+    {
+      "symbol": "vtho",
+      "name": "VeThor",
+      "coingeckoId": "vethor-token"
     },
     {
       "symbol": "vvv",
@@ -2290,9 +2315,9 @@
       "coingeckoId": "dogwifcoin"
     },
     {
-      "symbol": "wkc",
-      "name": "Wiki Cat",
-      "coingeckoId": "wiki-cat"
+      "symbol": "win",
+      "name": "WINkLink",
+      "coingeckoId": "wink"
     },
     {
       "symbol": "wld",
@@ -2308,11 +2333,6 @@
       "symbol": "wm",
       "name": "WrappedM by M0",
       "coingeckoId": "wrappedm-by-m0"
-    },
-    {
-      "symbol": "would",
-      "name": "would",
-      "coingeckoId": "would"
     },
     {
       "symbol": "xaum",
@@ -2375,19 +2395,14 @@
       "coingeckoId": "tezos"
     },
     {
-      "symbol": "xusd",
-      "name": "StraitsX XUSD",
-      "coingeckoId": "straitsx-xusd"
-    },
-    {
       "symbol": "xvs",
       "name": "Venus",
       "coingeckoId": "venus"
     },
     {
-      "symbol": "xyo",
-      "name": "XYO Network",
-      "coingeckoId": "xyo-network"
+      "symbol": "yellow",
+      "name": "Yellow",
+      "coingeckoId": "yellow"
     },
     {
       "symbol": "yfi",
@@ -2436,13 +2451,8 @@
     },
     {
       "symbol": "zig",
-      "name": "ZIGChain",
+      "name": "ZIG Finance",
       "coingeckoId": "zignaly"
-    },
-    {
-      "symbol": "zil",
-      "name": "Zilliqa",
-      "coingeckoId": "zilliqa"
     },
     {
       "symbol": "zk",
@@ -2468,11 +2478,6 @@
       "symbol": "牛来",
       "name": "牛来 (Niu Lai)",
       "coingeckoId": "niu-lai"
-    },
-    {
-      "symbol": "龙虾",
-      "name": "龙虾 (Lobster)",
-      "coingeckoId": "lobster-2"
     }
   ],
   "source": "coingecko_markets_top_500"

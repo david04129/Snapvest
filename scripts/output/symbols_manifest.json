@@ -1,17 +1,17 @@
 {
   "tw": {
     "epoch": 1,
-    "minor": 20,
-    "updatedAt": "2026-11-01"
+    "minor": 21,
+    "updatedAt": "2026-12-02"
   },
   "us": {
     "epoch": 1,
-    "minor": 14,
-    "updatedAt": "2026-11-01"
+    "minor": 15,
+    "updatedAt": "2026-12-02"
   },
   "crypto": {
     "epoch": 1,
-    "minor": 17,
-    "updatedAt": "2026-11-01"
+    "minor": 18,
+    "updatedAt": "2026-12-02"
   }
 }

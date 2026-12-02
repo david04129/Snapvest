@@ -1,8 +1,8 @@
 {
   "epoch": 1,
-  "minor": 12,
-  "version": 12,
-  "updatedAt": "2026-09-01",
+  "minor": 14,
+  "version": 14,
+  "updatedAt": "2026-11-01",
   "items": [
     {
       "symbol": "A",
@@ -19,6 +19,10 @@
     {
       "symbol": "AAAA",
       "name": "Amplius Aggressive Asset Allocation ETF"
+    },
+    {
+      "symbol": "AAAB",
+      "name": "Corgi FTSE Aaa-A Intermediate Corporate Bond ETF"
     },
     {
       "symbol": "AAAC",
@@ -297,6 +301,10 @@
       "name": "Airbnb, Inc. - Class A Common Stock"
     },
     {
+      "symbol": "ABND",
+      "name": "American Century Core Plus Income ETF"
+    },
+    {
       "symbol": "ABOS",
       "name": "Acumen Pharmaceuticals, Inc. - Common Stock"
     },
@@ -365,10 +373,6 @@
       "name": "Abacus Global Management, Inc. 9.875% Fixed Rate Senior Notes due 2028"
     },
     {
-      "symbol": "ACA",
-      "name": "Arcosa, Inc. Common Stock"
-    },
-    {
       "symbol": "ACAA",
       "name": "Averin Capital Acquisition Corp. - Class A Ordinary Shares"
     },
@@ -389,6 +393,14 @@
       "name": "Aurora Cannabis Inc. - Common Shares"
     },
     {
+      "symbol": "ACBE",
+      "name": "Pacer Metaurus Enhanced Core Income Autocallable ETF"
+    },
+    {
+      "symbol": "ACBH",
+      "name": "Pacer Metaurus High Income Autocallable ETF"
+    },
+    {
       "symbol": "ACCL",
       "name": "Acco Group Holdings Limited - Class A Ordinary Shares"
     },
@@ -399,6 +411,10 @@
     {
       "symbol": "ACCS",
       "name": "ACCESS Newswire Inc. Common Stock"
+    },
+    {
+      "symbol": "ACCV",
+      "name": "Accelevation Holdings Corp. - Class A ordinary shares"
     },
     {
       "symbol": "ACDC",
@@ -469,12 +485,12 @@
       "name": "Acadia Healthcare Company, Inc. - Common Stock"
     },
     {
-      "symbol": "ACHR",
-      "name": "Archer Aviation Inc. Class A Common Stock"
+      "symbol": "ACHP",
+      "name": "Global X Asia Semiconductor ETF"
     },
     {
-      "symbol": "ACHR.W",
-      "name": "Archer Aviation Inc. Redeemable Warrants, each whole warrant exercisable for one Class A common stock at an exercise price of $11.50"
+      "symbol": "ACHR",
+      "name": "Archer Aviation Inc. Class A Common Stock"
     },
     {
       "symbol": "ACHV",
@@ -493,8 +509,16 @@
       "name": "American Coastal Insurance Corporation - Common Stock"
     },
     {
+      "symbol": "ACIG",
+      "name": "Hartford Alpha Capture International Growth ETF"
+    },
+    {
       "symbol": "ACII",
       "name": "Innovator Index Autocallable Income Strategy ETF"
+    },
+    {
+      "symbol": "ACIN",
+      "name": "Hartford Alpha Capture International Equity ETF"
     },
     {
       "symbol": "ACIO",
@@ -503,6 +527,10 @@
     {
       "symbol": "ACIU",
       "name": "AC Immune SA - Common Stock"
+    },
+    {
+      "symbol": "ACIV",
+      "name": "Hartford Alpha Capture International Value ETF"
     },
     {
       "symbol": "ACIW",
@@ -531,6 +559,10 @@
     {
       "symbol": "ACM",
       "name": "AECOM Common Stock"
+    },
+    {
+      "symbol": "ACMG",
+      "name": "American Century Mid Cap Growth Insights ETF"
     },
     {
       "symbol": "ACMM",
@@ -617,6 +649,10 @@
       "name": "American Customer Satisfaction ETF"
     },
     {
+      "symbol": "ACSM",
+      "name": "Hartford Alpha Capture SMID Cap ETF"
+    },
+    {
       "symbol": "ACSP",
       "name": "ProShares S&P 500 Autocallable Income ETF"
     },
@@ -649,10 +685,6 @@
       "name": "Virtus Diversified Income & Convertible Fund Common Shares of Beneficial Interest"
     },
     {
-      "symbol": "ACVA",
-      "name": "ACV Auctions Inc. Class A Common Stock"
-    },
-    {
       "symbol": "ACVF",
       "name": "American Conservative Values ETF"
     },
@@ -679,6 +711,10 @@
     {
       "symbol": "ACXP",
       "name": "Acurx Pharmaceuticals, Inc. - Common Stock"
+    },
+    {
+      "symbol": "ACYB",
+      "name": "FT Vest Laddered Autocallable Buffer & Resilient Income ETF"
     },
     {
       "symbol": "ACYN",
@@ -781,10 +817,6 @@
       "name": "ADC Therapeutics SA Common Shares"
     },
     {
-      "symbol": "ADDS",
-      "name": "Hedgeye Index Adds ETF"
-    },
-    {
       "symbol": "ADEA",
       "name": "Adeia Inc.  - Common Stock"
     },
@@ -799,10 +831,6 @@
     {
       "symbol": "ADIG",
       "name": "ADI Global Distribution Inc. Common Stock"
-    },
-    {
-      "symbol": "ADIL",
-      "name": "Adial Pharmaceuticals, Inc - Common Stock"
     },
     {
       "symbol": "ADIU",
@@ -839,6 +867,10 @@
     {
       "symbol": "ADPV",
       "name": "Adaptiv Select ETF"
+    },
+    {
+      "symbol": "ADRX",
+      "name": "ADARx Pharmaceuticals, Inc. - Common stock"
     },
     {
       "symbol": "ADSE",
@@ -945,10 +977,6 @@
       "name": "Advanced Energy Industries, Inc. - Common Stock"
     },
     {
-      "symbol": "AELV",
-      "name": "Harbor AlphaEdge Large Cap Value ETF"
-    },
-    {
       "symbol": "AEM",
       "name": "Agnico Eagle Mines Limited Common Stock"
     },
@@ -1045,8 +1073,8 @@
       "name": "Anfield U.S. Equity Sector Rotation ETF"
     },
     {
-      "symbol": "AETH",
-      "name": "Bitwise Trendwise Ether and Treasuries Rotation Strategy ETF"
+      "symbol": "AETR",
+      "name": "Aetherion Technologies Inc. - Common Shares"
     },
     {
       "symbol": "AEVA",
@@ -1067,6 +1095,14 @@
     {
       "symbol": "AFCG",
       "name": "Advanced Flower Capital Inc. - Common Stock"
+    },
+    {
+      "symbol": "AFDM",
+      "name": "First Trust Active Factor International ETF"
+    },
+    {
+      "symbol": "AFEM",
+      "name": "First Trust Active Factor Emerging Markets ETF"
     },
     {
       "symbol": "AFG",
@@ -1197,8 +1233,16 @@
       "name": "EA Astoria Beacon Dynamic Core US Fixed Income ETF"
     },
     {
+      "symbol": "AGGB",
+      "name": "Corgi FTSE U.S. Aggregate Bond ETF"
+    },
+    {
       "symbol": "AGGH",
       "name": "Simplify Aggregate Bond ETF"
+    },
+    {
+      "symbol": "AGGM",
+      "name": "iShares 1-10 Year U.S. Aggregate Bond ETF"
     },
     {
       "symbol": "AGGS",
@@ -1377,6 +1421,10 @@
       "name": "Akso Health Group - American Depositary Shares"
     },
     {
+      "symbol": "AHIC",
+      "name": "Allspring Short-Term High Income Fund ETF"
+    },
+    {
       "symbol": "AHL$D",
       "name": "Aspen Insurance Holdings Limited 5.625% Perpetual Non-Cumulative Preference Shares"
     },
@@ -1437,6 +1485,10 @@
       "name": "American Century Select High Yield ETF"
     },
     {
+      "symbol": "AHYM",
+      "name": "Allspring High Yield Municipal Bond Fund ETF"
+    },
+    {
       "symbol": "AI",
       "name": "C3.ai, Inc. Class A Common Stock"
     },
@@ -1457,6 +1509,14 @@
       "name": "Direxion Daily AI and Big Data Bear 2X ETF"
     },
     {
+      "symbol": "AIBF",
+      "name": "iShares Future AI Beneficiaries ETF"
+    },
+    {
+      "symbol": "AIBN",
+      "name": "Defiance AI Infrastructure Bond ETF"
+    },
+    {
       "symbol": "AIBU",
       "name": "Direxion Daily AI and Big Data Bull 2X ETF"
     },
@@ -1465,8 +1525,16 @@
       "name": "Bitzero Holdings Inc. - Common Shares"
     },
     {
+      "symbol": "AICH",
+      "name": "China AI ETF"
+    },
+    {
       "symbol": "AIDX",
       "name": "20/20 Biolabs, Inc. - Common Stock"
+    },
+    {
+      "symbol": "AIED",
+      "name": "Defiance LLM Catalyst Momentum ETF"
     },
     {
       "symbol": "AIEQ",
@@ -1487,6 +1555,10 @@
     {
       "symbol": "AIFF",
       "name": "Firefly Neuroscience, Inc.  - Common Stock"
+    },
+    {
+      "symbol": "AIFR",
+      "name": "Defiance Global Foundries ETF"
     },
     {
       "symbol": "AIFU",
@@ -1541,6 +1613,10 @@
       "name": "Ainos, Inc. - warrants"
     },
     {
+      "symbol": "AIMG",
+      "name": "Defiance AI Magnificent 10 ETF"
+    },
+    {
       "symbol": "AIMS",
       "name": "Acuitas Small Cap Active ETF"
     },
@@ -1563,6 +1639,10 @@
     {
       "symbol": "AIO",
       "name": "Virtus Artificial Intelligence & Technology Opportunities Fund Common Shares of Beneficial Interest"
+    },
+    {
+      "symbol": "AIOK",
+      "name": "AI OKTO CORP. - Common Stock"
     },
     {
       "symbol": "AIOO",
@@ -1685,10 +1765,6 @@
       "name": "Defiance US 100 Tech AI Moat ETF"
     },
     {
-      "symbol": "AIXC",
-      "name": "AIxCrypto Holdings, Inc. - Common Stock"
-    },
-    {
       "symbol": "AIXI",
       "name": "XIAO-I Corporation - American Depositary Shares"
     },
@@ -1787,10 +1863,6 @@
     {
       "symbol": "ALB$A",
       "name": "Albemarle Corporation Depositary Shares each representing a 1/20th of 7.25% Series A Mandatory Convertible Preferred Stock"
-    },
-    {
-      "symbol": "ALBG",
-      "name": "Leverage Shares 2X Long ALB Daily ETF"
     },
     {
       "symbol": "ALC",
@@ -1982,7 +2054,7 @@
     },
     {
       "symbol": "ALP",
-      "name": "Alpha Compute Corp  - Common Stock"
+      "name": "Alpha Compute Corp  - Ordinary Shares"
     },
     {
       "symbol": "ALPS",
@@ -2097,8 +2169,16 @@
       "name": "Corgi AMZN 2x Daily ETF"
     },
     {
+      "symbol": "AMAC",
+      "name": "AMR Resources Acquisition Corp - Class A Ordinary Shares"
+    },
+    {
       "symbol": "AMACU",
       "name": "AMR Resources Acquisition Corp - Units"
+    },
+    {
+      "symbol": "AMACW",
+      "name": "AMR Resources Acquisition Corp - Warrants"
     },
     {
       "symbol": "AMAL",
@@ -2273,10 +2353,6 @@
       "name": "Alpha Modus Holdings, Inc. - Warrant"
     },
     {
-      "symbol": "AMOM",
-      "name": "QRAFT AI-Enhanced U.S. Large Cap Momentum ETF"
-    },
-    {
       "symbol": "AMP",
       "name": "Ameriprise Financial, Inc. Common Stock"
     },
@@ -2325,6 +2401,10 @@
       "name": "Amarin Corporation plc - American Depositary Shares"
     },
     {
+      "symbol": "AMRO",
+      "name": "Amaero Inc. - Common Stock"
+    },
+    {
       "symbol": "AMRX",
       "name": "Amneal Pharmaceuticals, Inc. - Class A Common Stock"
     },
@@ -2362,7 +2442,7 @@
     },
     {
       "symbol": "AMTD",
-      "name": "AMTD IDEA Group American Depositary Shares, each representing six (6) Class A Ordinary Shares"
+      "name": "AMTD IDEA Group American Depositary Shares, each representing three hundred sixty (360) Class A Ordinary Shares"
     },
     {
       "symbol": "AMTM",
@@ -2403,10 +2483,6 @@
     {
       "symbol": "AMZD",
       "name": "Direxion Daily AMZN Bear 1X ETF"
-    },
-    {
-      "symbol": "AMZE",
-      "name": "Amaze Holdings, Inc. Common Stock"
     },
     {
       "symbol": "AMZG",
@@ -2465,12 +2541,12 @@
       "name": "Arista Networks, Inc. Common Stock"
     },
     {
-      "symbol": "ANEW",
-      "name": "ProShares MSCI Transformational Changes ETF"
-    },
-    {
       "symbol": "ANF",
       "name": "Abercrombie & Fitch Company Common Stock"
+    },
+    {
+      "symbol": "ANG",
+      "name": "Corgi FTSE Fallen Angels Bond ETF"
     },
     {
       "symbol": "ANG$D",
@@ -2561,16 +2637,12 @@
       "name": "Annovis Bio, Inc. Common Stock"
     },
     {
-      "symbol": "ANY",
-      "name": "Sphere 3D Corp. - Common Shares"
-    },
-    {
       "symbol": "AOA",
       "name": "iShares Core 80/20 Aggressive Allocation ETF"
     },
     {
       "symbol": "AOCT",
-      "name": "Innovator Equity Defined Protection ETF - 2 Yr to October 2026"
+      "name": "Innovator Equity Defined Protection ETF - 2 Yr to October 2028"
     },
     {
       "symbol": "AOD",
@@ -2675,10 +2747,6 @@
     {
       "symbol": "APG",
       "name": "APi Group Corporation Common Stock"
-    },
-    {
-      "symbol": "APGE",
-      "name": "Apogee Therapeutics, Inc. - Common Stock"
     },
     {
       "symbol": "APH",
@@ -2861,6 +2929,10 @@
       "name": "Asia Pacific Wire & Cable Corporation Limited  - Common shares, Par value .01 per share"
     },
     {
+      "symbol": "APXC",
+      "name": "Apex Critical Metals Corp. - American Depositary Shares"
+    },
+    {
       "symbol": "APXM",
       "name": "FT Vest U.S. Equity Max Buffer ETF - April"
     },
@@ -2939,10 +3011,6 @@
     {
       "symbol": "ARBE",
       "name": "Arbe Robotics Ltd. - Ordinary Shares"
-    },
-    {
-      "symbol": "ARBEW",
-      "name": "Arbe Robotics Ltd. - Warrant"
     },
     {
       "symbol": "ARBK",
@@ -3189,10 +3257,6 @@
       "name": "Arqit Quantum Inc. - Ordinary Shares"
     },
     {
-      "symbol": "ARQQW",
-      "name": "Arqit Quantum Inc. - Warrants"
-    },
-    {
       "symbol": "ARQT",
       "name": "Arcutis Biotherapeutics, Inc. - Common stock"
     },
@@ -3297,12 +3361,16 @@
       "name": "Associated Banc-Corp 6.625% Fixed-Rate Reset Subordinated Notes due 2033"
     },
     {
+      "symbol": "ASBH",
+      "name": "American Savings Bank, N.A. Common Stock"
+    },
+    {
       "symbol": "ASBP",
-      "name": "Aspire Biopharma Holdings, Inc.  - Common Stock"
+      "name": "Aspire-Lakewood Holdings, Inc. - Common Stock"
     },
     {
       "symbol": "ASBPW",
-      "name": "Aspire Biopharma Holdings, Inc.  - Warrant"
+      "name": "Aspire-Lakewood Holdings, Inc. - Warrant"
     },
     {
       "symbol": "ASC",
@@ -3425,6 +3493,10 @@
       "name": "A SPAC III Acquisition Corp. - Unit"
     },
     {
+      "symbol": "ASPE",
+      "name": "Aspen Neuroscience, Inc. - Common Stock"
+    },
+    {
       "symbol": "ASPI",
       "name": "ASP Isotopes Inc. - Common Stock"
     },
@@ -3457,6 +3529,10 @@
       "name": "Strive, Inc. - Class A Common Stock"
     },
     {
+      "symbol": "ASSX",
+      "name": "T-REX 2X Long ASST Daily Target ETF"
+    },
+    {
       "symbol": "ASTC",
       "name": "Astrotech Corporation - Common Stock"
     },
@@ -3481,8 +3557,8 @@
       "name": "Algoma Steel Group Inc. - Common Shares"
     },
     {
-      "symbol": "ASTLW",
-      "name": "Algoma Steel Group Inc. - Warrant"
+      "symbol": "ASTM",
+      "name": "Allspring Strategic Municipal Bond Fund ETF"
     },
     {
       "symbol": "ASTN",
@@ -3521,8 +3597,8 @@
       "name": "Amtech Systems, Inc. - Common Stock"
     },
     {
-      "symbol": "ATAI",
-      "name": "AtaiBeckley Inc. - Common Stock"
+      "symbol": "AT",
+      "name": "Defiance Robotics Actuators ETF"
     },
     {
       "symbol": "ATAT",
@@ -3619,22 +3695,6 @@
     {
       "symbol": "ATI",
       "name": "ATI Inc. Common Stock"
-    },
-    {
-      "symbol": "ATII",
-      "name": "Archimedes Tech SPAC Partners II Co. - Ordinary Shares"
-    },
-    {
-      "symbol": "ATIIU",
-      "name": "Archimedes Tech SPAC Partners II Co. - Unit"
-    },
-    {
-      "symbol": "ATIIW",
-      "name": "Archimedes Tech SPAC Partners II Co. - Warrant"
-    },
-    {
-      "symbol": "ATKR",
-      "name": "Atkore Inc. Common Stock"
     },
     {
       "symbol": "ATLC",
@@ -3735,6 +3795,10 @@
     {
       "symbol": "ATTR",
       "name": "Arin Tactical Tail Risk ETF"
+    },
+    {
+      "symbol": "ATTT",
+      "name": "Atlas Trinity Tech Limited - Ordinary Shares"
     },
     {
       "symbol": "ATXG",
@@ -3855,6 +3919,10 @@
     {
       "symbol": "AUUD",
       "name": "Auddia Inc. - Common Stock"
+    },
+    {
+      "symbol": "AUXX",
+      "name": "Gold X2 Mining Inc. Common Shares"
     },
     {
       "symbol": "AV",
@@ -4017,6 +4085,10 @@
       "name": "Avantis U.S. Mid Cap Value ETF"
     },
     {
+      "symbol": "AVNC",
+      "name": "Avantis All International Core Equity ETF"
+    },
+    {
       "symbol": "AVNM",
       "name": "Avantis All International Markets Equity ETF"
     },
@@ -4095,6 +4167,10 @@
     {
       "symbol": "AVTX",
       "name": "Avalo Therapeutics, Inc. - Common Stock"
+    },
+    {
+      "symbol": "AVUC",
+      "name": "Avantis U.S. Core Equity ETF"
     },
     {
       "symbol": "AVUQ",
@@ -4189,6 +4265,10 @@
       "name": "Axiom Intelligence Acquisition Corp 1 - Units"
     },
     {
+      "symbol": "AXNX",
+      "name": "Axonex AI Group Limited - Class A Ordinary Shares"
+    },
+    {
       "symbol": "AXON",
       "name": "Axon Enterprise, Inc. - Common Stock"
     },
@@ -4271,6 +4351,10 @@
     {
       "symbol": "AZO",
       "name": "AutoZone, Inc. Common Stock"
+    },
+    {
+      "symbol": "AZR",
+      "name": "Azora Therapeutics, Inc. - Common Stock"
     },
     {
       "symbol": "AZTA",
@@ -4613,6 +4697,10 @@
       "name": "CYBER HORNET S&P 500 and Bitcoin 75/25 Strategy ETF"
     },
     {
+      "symbol": "BBBB",
+      "name": "Corgi FTSE BBB Rated Corporate Bond ETF"
+    },
+    {
       "symbol": "BBBI",
       "name": "BondBloxx BBB Rated 5-10 Year Corporate Bond ETF"
     },
@@ -4625,10 +4713,6 @@
       "name": "BondBloxx BBB Rated 1-5 Year Corporate Bond ETF"
     },
     {
-      "symbol": "BBBYW",
-      "name": "Neighborhood Intelligence, Inc.  - Warrant"
-    },
-    {
       "symbol": "BBC",
       "name": "Virtus Biotech Clinical Trials ETF"
     },
@@ -4639,6 +4723,14 @@
     {
       "symbol": "BBCB",
       "name": "JPMorgan BetaBuilders USD Investment Grade Corporate Bond ETF"
+    },
+    {
+      "symbol": "BBCI",
+      "name": "Bradbury Capital Inc. - Ordinary Shares"
+    },
+    {
+      "symbol": "BBCIW",
+      "name": "Bradbury Capital Inc. - Warrants"
     },
     {
       "symbol": "BBCP",
@@ -4709,10 +4801,6 @@
       "name": "Bone Biologics Corp - Common Stock"
     },
     {
-      "symbol": "BBLGW",
-      "name": "Bone Biologics Corp - warrants"
-    },
-    {
       "symbol": "BBLS",
       "name": "Munificent Seven ETF"
     },
@@ -4759,6 +4847,10 @@
     {
       "symbol": "BBT",
       "name": "Beacon Financial Corporation Common stock"
+    },
+    {
+      "symbol": "BBTX",
+      "name": "Bambusa Therapeutics, Inc. - Common stock"
     },
     {
       "symbol": "BBUC",
@@ -4917,6 +5009,10 @@
       "name": "Brinks Company (The) Common Stock"
     },
     {
+      "symbol": "BCOM",
+      "name": "Rareview Bloomberg Commodity Index ETF"
+    },
+    {
       "symbol": "BCOR",
       "name": "Grayscale Bitcoin Adopters ETF"
     },
@@ -4995,6 +5091,10 @@
     {
       "symbol": "BD",
       "name": "Russell Investments Core Plus Bond ETF"
+    },
+    {
+      "symbol": "BDAI",
+      "name": "Biddance AI Systems, Inc. - Class A Ordinary Share"
     },
     {
       "symbol": "BDBT",
@@ -5509,6 +5609,10 @@
       "name": "Biglari Holdings Inc. Class A Common Stock"
     },
     {
+      "symbol": "BHAIU",
+      "name": "BHAV Acquisition Corp II - Units"
+    },
+    {
       "symbol": "BHAV",
       "name": "BHAV Acquisition Corp - Class A Ordinary Shares"
     },
@@ -5953,10 +6057,6 @@
       "name": "Bakkt, Inc. Class A Common Stock"
     },
     {
-      "symbol": "BKKT.W",
-      "name": "Bakkt, Inc. Warrants to purchase Class A Common Stock, each Warrant entitles a holder to purchase 1/25th of a share of Class A common stock at an exercise price of $287.50 for one share"
-    },
-    {
       "symbol": "BKLC",
       "name": "BNY Mellon US Large Cap Core Equity ETF"
     },
@@ -6065,10 +6165,6 @@
       "name": "Inspire Global Hope ETF"
     },
     {
-      "symbol": "BLFS",
-      "name": "BioLife Solutions, Inc. - Common Stock"
-    },
-    {
       "symbol": "BLGR",
       "name": "Bluemonte Large Cap Growth ETF"
     },
@@ -6131,10 +6227,6 @@
     {
       "symbol": "BLRX",
       "name": "BioLineRx Ltd. - American Depositary Shares"
-    },
-    {
-      "symbol": "BLSG",
-      "name": "Leverage Shares 2X Long BLSH Daily ETF"
     },
     {
       "symbol": "BLSH",
@@ -6273,6 +6365,10 @@
       "name": "Blue Moon Metals Inc. - Common Shares"
     },
     {
+      "symbol": "BMMX",
+      "name": "Black Mammoth Metals Corporation - Common Shares"
+    },
+    {
       "symbol": "BMN",
       "name": "BlackRock 2037 Municipal Target Term Trust Common Shares of Beneficial Interest"
     },
@@ -6350,15 +6446,15 @@
     },
     {
       "symbol": "BNC",
-      "name": "CEA Industries Inc. - Common Stock"
+      "name": "BNB Standard Corporation - Common Stock"
     },
     {
       "symbol": "BNCWW",
-      "name": "CEA Industries Inc. - Warrant"
+      "name": "BNB Standard Corporation - Warrant"
     },
     {
       "symbol": "BNCWZ",
-      "name": "CEA Industries Inc. - Warrants"
+      "name": "BNB Standard Corporation - Warrants"
     },
     {
       "symbol": "BND",
@@ -6837,10 +6933,6 @@
       "name": "Barnwell Industries, Inc. Common Stock"
     },
     {
-      "symbol": "BRNS",
-      "name": "Barinthus Biotherapeutics plc - American Depositary Shares"
-    },
-    {
       "symbol": "BRNX",
       "name": "BrenX Ltd. - Ordinary Shares"
     },
@@ -6861,16 +6953,12 @@
       "name": "Dutch Bros Inc. Class A Common Stock"
     },
     {
-      "symbol": "BRR",
-      "name": "ProCap Financial, Inc. - Common Stock"
+      "symbol": "BRRKU",
+      "name": "Bluerock Acquisition Corp. II - Units"
     },
     {
       "symbol": "BRRR",
       "name": "Coinshares Bitcoin ETF"
-    },
-    {
-      "symbol": "BRRWW",
-      "name": "ProCap Financial, Inc. - Warrant."
     },
     {
       "symbol": "BRSL",
@@ -6893,8 +6981,16 @@
       "name": "BRT Apartments Corp. (MD) Common Stock"
     },
     {
+      "symbol": "BRTM",
+      "name": "B&R Technology Merger Corp. - Class A Ordinary Shares"
+    },
+    {
       "symbol": "BRTMU",
       "name": "B&R Technology Merger Corp. - Units"
+    },
+    {
+      "symbol": "BRTMW",
+      "name": "B&R Technology Merger Corp. - Warrants"
     },
     {
       "symbol": "BRTR",
@@ -7077,6 +7173,10 @@
       "name": "Black Stone Minerals, L.P. Common units representing limited partner interests"
     },
     {
+      "symbol": "BSMA",
+      "name": "Invesco BulletShares 2036 Municipal Bond ETF"
+    },
+    {
       "symbol": "BSMC",
       "name": "Brandes U.S. Small-Mid Cap Value ETF"
     },
@@ -7133,6 +7233,10 @@
       "name": "Sierra Bancorp - Common Stock"
     },
     {
+      "symbol": "BSRT",
+      "name": "BSR Real Estate Investment Trust Units"
+    },
+    {
       "symbol": "BSSX",
       "name": "Invesco BulletShares 2033 Municipal Bond ETF"
     },
@@ -7185,10 +7289,6 @@
       "name": "Beacon Tactical Alternatives Risk ETF"
     },
     {
-      "symbol": "BTAI",
-      "name": "BioXcel Therapeutics, Inc. - Common Stock"
-    },
-    {
       "symbol": "BTAL",
       "name": "AGF U.S. Market Neutral Anti-Beta Fund"
     },
@@ -7210,7 +7310,7 @@
     },
     {
       "symbol": "BTCC",
-      "name": "Grayscale Bitcoin Covered Call ETF"
+      "name": "Grayscale Bitcoin High Income ETF"
     },
     {
       "symbol": "BTCI",
@@ -7261,10 +7361,6 @@
       "name": "Baytex Energy Corp Common Shares"
     },
     {
-      "symbol": "BTF",
-      "name": "CoinShares Bitcoin and Ether ETF"
-    },
-    {
       "symbol": "BTG",
       "name": "B2Gold Corp Common shares (Canada)"
     },
@@ -7297,24 +7393,12 @@
       "name": "Armlogi Holding Corp. - common stock"
     },
     {
-      "symbol": "BTOG",
-      "name": "Bit Origin Limited - Class A Ordinary Shares"
-    },
-    {
       "symbol": "BTOT",
       "name": "iShares Total USD Fixed Income Market ETF"
     },
     {
       "symbol": "BTQ",
       "name": "BTQ Technologies Corp. - Common Stock"
-    },
-    {
-      "symbol": "BTR",
-      "name": "Beacon Tactical Risk ETF"
-    },
-    {
-      "symbol": "BTRN",
-      "name": "Global X Bitcoin Trend Strategy ETF"
     },
     {
       "symbol": "BTSG",
@@ -7433,6 +7517,10 @@
       "name": "BlackRock Utility, Infrastructure & Power Opportunities Trust"
     },
     {
+      "symbol": "BUIL",
+      "name": "Rebuild America ETF"
+    },
+    {
       "symbol": "BUL",
       "name": "Pacer US Cash Cows Growth ETF"
     },
@@ -7463,6 +7551,10 @@
     {
       "symbol": "BURL",
       "name": "Burlington Stores, Inc. Common Stock"
+    },
+    {
+      "symbol": "BURU",
+      "name": "Nuburu, Inc. Common Stock"
     },
     {
       "symbol": "BUSA",
@@ -7601,10 +7693,6 @@
       "name": "Betterware de Mexico, S.A.P.I. de C.V. Ordinary Shares"
     },
     {
-      "symbol": "BWOW",
-      "name": "Bitwise Dogecoin ETF"
-    },
-    {
       "symbol": "BWQG",
       "name": "BWM Quality Growth ETF"
     },
@@ -7707,10 +7795,6 @@
     {
       "symbol": "BZFDW",
       "name": "BuzzFeed, Inc. - Warrant"
-    },
-    {
-      "symbol": "BZH",
-      "name": "Beazer Homes USA, Inc. Common Stock"
     },
     {
       "symbol": "BZQ",
@@ -7922,7 +8006,7 @@
     },
     {
       "symbol": "CAPA",
-      "name": "Defiance AI Capacitors Leaders ETF"
+      "name": "Defiance AI Capacitors & MLCC ETF"
     },
     {
       "symbol": "CAPE",
@@ -8053,6 +8137,14 @@
       "name": "Global X S&P 500 Catholic Values ETF"
     },
     {
+      "symbol": "CATL",
+      "name": "Catalyst Acquisition Corp. - Class A Ordinary Share"
+    },
+    {
+      "symbol": "CATLR",
+      "name": "Catalyst Acquisition Corp. - Rights"
+    },
+    {
       "symbol": "CATLU",
       "name": "Catalyst Acquisition Corp. - Units"
     },
@@ -8075,6 +8167,10 @@
     {
       "symbol": "CAVA",
       "name": "CAVA Group, Inc. Common Stock"
+    },
+    {
+      "symbol": "CAYN",
+      "name": "Calamos Least-Of Autocallable Income ETF"
     },
     {
       "symbol": "CB",
@@ -8389,6 +8485,10 @@
       "name": "Concord Medical Services Holdings Limited American Depositary Shares (Each represents thirty (30) Class A ordinary shares)"
     },
     {
+      "symbol": "CCML",
+      "name": "Roundhill MLCC & Electronic Components ETF"
+    },
+    {
       "symbol": "CCNE",
       "name": "CNB Financial Corporation - Common Stock"
     },
@@ -8399,10 +8499,6 @@
     {
       "symbol": "CCNR",
       "name": "ALPS/CoreCommodity Natural Resources ETF"
-    },
-    {
-      "symbol": "CCO",
-      "name": "Clear Channel Outdoor Holdings, Inc. Common Stock"
     },
     {
       "symbol": "CCOI",
@@ -8479,10 +8575,6 @@
     {
       "symbol": "CDE",
       "name": "Coeur Mining, Inc. Common Stock"
-    },
-    {
-      "symbol": "CDEI",
-      "name": "Calvert US Large-Cap Diversity, Equity and Inclusion Index ETF"
     },
     {
       "symbol": "CDIG",
@@ -8590,7 +8682,7 @@
     },
     {
       "symbol": "CECO",
-      "name": "CECO Environmental Corp. - Common Stock"
+      "name": "CECO Environmental Corp. Common Stock"
     },
     {
       "symbol": "CEE",
@@ -8853,6 +8945,10 @@
       "name": "Compugen Ltd. - Ordinary Shares"
     },
     {
+      "symbol": "CGFS",
+      "name": "CG Flagship Equity ETF"
+    },
+    {
       "symbol": "CGGE",
       "name": "Capital Group Global Equity ETF"
     },
@@ -8977,6 +9073,10 @@
       "name": "Chagee Holdings Limited - American Depositary Shares, each representing 1 Class A ordinary share"
     },
     {
+      "symbol": "CHAD",
+      "name": "DeFi Development Corp. - Variable Rate Series C Perpetual Preferred Stock"
+    },
+    {
       "symbol": "CHAI",
       "name": "Core AI Holdings, Inc. - Common Shares"
     },
@@ -9063,6 +9163,10 @@
     {
       "symbol": "CHI",
       "name": "Calamos Convertible Opportunities and Income Fund - Closed End Fund"
+    },
+    {
+      "symbol": "CHIP",
+      "name": "REX AI Chipmaking ETF"
     },
     {
       "symbol": "CHIQ",
@@ -9197,6 +9301,10 @@
       "name": "Calamos Global Dynamic Income Fund - Closed End Fund"
     },
     {
+      "symbol": "CHWM",
+      "name": "Chilwa Minerals Limited - American Depository Shares"
+    },
+    {
       "symbol": "CHWY",
       "name": "Chewy, Inc. Class A Common Stock"
     },
@@ -9294,7 +9402,7 @@
     },
     {
       "symbol": "CIK",
-      "name": "Credit Suisse Asset Management Income Fund, Inc. Common Stock"
+      "name": "UBS Asset Management Income Fund, Inc. Common Stock"
     },
     {
       "symbol": "CIM",
@@ -9483,10 +9591,6 @@
     {
       "symbol": "CLIR",
       "name": "ClearSign Technologies Corporation - Common Stock"
-    },
-    {
-      "symbol": "CLIX",
-      "name": "ProShares Long Online/Short Stores ETF"
     },
     {
       "symbol": "CLLS",
@@ -9686,7 +9790,7 @@
     },
     {
       "symbol": "CMDT",
-      "name": "PIMCO Commodity Strategy Active Exchange-Traded Fund"
+      "name": "PIMCO Commodity and Bond Strategy Active Exchange-Traded Fund"
     },
     {
       "symbol": "CMDY",
@@ -10093,18 +10197,6 @@
       "name": "Coca-Cola Consolidated, Inc. - Common Stock"
     },
     {
-      "symbol": "COLA",
-      "name": "Columbus Acquisition Corp - Ordinary Shares"
-    },
-    {
-      "symbol": "COLAR",
-      "name": "Columbus Acquisition Corp - Rights"
-    },
-    {
-      "symbol": "COLAU",
-      "name": "Columbus Acquisition Corp - Unit"
-    },
-    {
       "symbol": "COLB",
       "name": "Columbia Banking System, Inc. - Common Stock"
     },
@@ -10254,7 +10346,7 @@
     },
     {
       "symbol": "CORP",
-      "name": "PIMCO Investment Grade Corporate Bond Index Exchange-Traded Fund"
+      "name": "PIMCO Investment Grade Corporate Bond Exchange-Traded Fund"
     },
     {
       "symbol": "CORT",
@@ -10417,10 +10509,6 @@
       "name": "Calamos Nasdaq-100 Structured Alt Protection ETF  September"
     },
     {
-      "symbol": "CPNX",
-      "name": "Tradr 2X Long CPNG Daily ETF"
-    },
-    {
       "symbol": "CPOP",
       "name": "Pop Culture Group Co., Ltd - Class A Ordinary Shares"
     },
@@ -10521,6 +10609,10 @@
       "name": "Global X Morningstar Capital Allocation Leaders ETF"
     },
     {
+      "symbol": "CPU",
+      "name": "Amplify Top 10 Semiconductors ETF"
+    },
+    {
       "symbol": "CPXR",
       "name": "USCF Daily Target 2X Copper Index ETF"
     },
@@ -10567,6 +10659,10 @@
     {
       "symbol": "CRAK",
       "name": "VanEck Oil Refiners ETF"
+    },
+    {
+      "symbol": "CRAM",
+      "name": "Defiance China Memory ETF"
     },
     {
       "symbol": "CRAN",
@@ -10757,10 +10853,6 @@
       "name": "America's Car-Mart, Inc. - Common Stock"
     },
     {
-      "symbol": "CRMU",
-      "name": "Leverage Shares 2x Long CRML Daily ETF"
-    },
-    {
       "symbol": "CRMX",
       "name": "Tradr 2X Long CRML Daily ETF"
     },
@@ -10771,10 +10863,6 @@
     {
       "symbol": "CRNT",
       "name": "Ceragon Networks Ltd. - Ordinary Shares"
-    },
-    {
-      "symbol": "CRNX",
-      "name": "Crinetics Pharmaceuticals, Inc. - Common Stock"
     },
     {
       "symbol": "CROB",
@@ -10889,10 +10977,6 @@
       "name": "Cloudastructure, Inc. - Class A Common Stock"
     },
     {
-      "symbol": "CSAN",
-      "name": "Cosan S.A. ADS"
-    },
-    {
       "symbol": "CSB",
       "name": "VictoryShares US Small Cap High Div Volatility Wtd ETF"
     },
@@ -10919,6 +11003,10 @@
     {
       "symbol": "CSEN",
       "name": "Cohen & Steers Future of Energy Active ETF"
+    },
+    {
+      "symbol": "CSEP",
+      "name": "Corgi U.S. Equities 15% Structured Buffer ETF - September Series"
     },
     {
       "symbol": "CSEX",
@@ -11057,6 +11145,10 @@
       "name": "ClearThink 1 Acquisition Corp. - Units"
     },
     {
+      "symbol": "CTAG",
+      "name": "Calamos Timpani Active SMID Growth ETF"
+    },
+    {
       "symbol": "CTAP",
       "name": "Simplify US Equity PLUS Managed Futures Strategy ETF"
     },
@@ -11113,12 +11205,8 @@
       "name": "Claritev Corporation Class A Common Stock"
     },
     {
-      "symbol": "CTEX",
-      "name": "ProShares S&P Kensho Cleantech ETF"
-    },
-    {
       "symbol": "CTGG",
-      "name": "Qwest Corporation 6.500% Senior Notes due 2051 (denominations of $25)"
+      "name": "Qwest Corporation - 6.500% Notes due 2051"
     },
     {
       "symbol": "CTGO",
@@ -11126,7 +11214,7 @@
     },
     {
       "symbol": "CTHH",
-      "name": "Qwest Corporation 6.750% Senior Notes due 2052 (denominations of $25)"
+      "name": "Qwest Corporation - 6.750% Notes due 2052"
     },
     {
       "symbol": "CTIF",
@@ -11201,6 +11289,10 @@
       "name": "CTS Corporation Common Stock"
     },
     {
+      "symbol": "CTSE",
+      "name": "Corgi U.S. Equities 30% Structured Buffer ETF - September Series"
+    },
+    {
       "symbol": "CTSH",
       "name": "Cognizant Technology Solutions Corporation - Class A Common Stock"
     },
@@ -11223,6 +11315,10 @@
     {
       "symbol": "CTXR",
       "name": "Citius Pharmaceuticals, Inc. - Common Stock"
+    },
+    {
+      "symbol": "CTY",
+      "name": "City Therapeutics, Inc. - Common Stock"
     },
     {
       "symbol": "CUB",
@@ -11533,10 +11629,6 @@
       "name": "Cyabra, Inc. - Common Stock"
     },
     {
-      "symbol": "CYCN",
-      "name": "Cyclerion Therapeutics, Inc. - Common Stock"
-    },
-    {
       "symbol": "CYCU",
       "name": "Cycurion, Inc. - Common Stock"
     },
@@ -11689,10 +11781,6 @@
       "name": "DoorDash, Inc. - Common Stock"
     },
     {
-      "symbol": "DAT",
-      "name": "ProShares Big Data Refiners ETF"
-    },
-    {
       "symbol": "DAUG",
       "name": "FT Vest U.S. Equity Deep Buffer ETF - August"
     },
@@ -11709,6 +11797,10 @@
       "name": "Dave Inc.  - Warrants"
     },
     {
+      "symbol": "DAVI",
+      "name": "Davion Healthcare Plc - Ordinary Shares"
+    },
+    {
       "symbol": "DAX",
       "name": "Global X DAX Germany ETF"
     },
@@ -11719,6 +11811,10 @@
     {
       "symbol": "DBA",
       "name": "Invesco DB Agriculture Fund"
+    },
+    {
+      "symbol": "DBAR",
+      "name": "IMGP DBI Absolute Return ETF"
     },
     {
       "symbol": "DBAW",
@@ -11801,22 +11897,6 @@
       "name": "Invesco DB Precious Metals Fund"
     },
     {
-      "symbol": "DBRG",
-      "name": "DigitalBridge Group, Inc."
-    },
-    {
-      "symbol": "DBRG$H",
-      "name": "DigitalBridge Group, Inc. 7.125% Series H"
-    },
-    {
-      "symbol": "DBRG$I",
-      "name": "DigitalBridge Group, Inc. 7.15% Series I"
-    },
-    {
-      "symbol": "DBRG$J",
-      "name": "DigitalBridge Group, Inc. 7.125% Series J"
-    },
-    {
       "symbol": "DBVT",
       "name": "DBV Technologies S.A. - American Depositary Shares"
     },
@@ -11827,6 +11907,10 @@
     {
       "symbol": "DC",
       "name": "Dakota Gold Corp. Common Stock"
+    },
+    {
+      "symbol": "DCAP",
+      "name": "T-Strive Digital Credit Preferred Income ETF"
     },
     {
       "symbol": "DCBG",
@@ -11849,6 +11933,10 @@
       "name": "Donaldson Company, Inc. Common Stock"
     },
     {
+      "symbol": "DCM",
+      "name": "DeFi Capital Markets, Inc. Common Stock"
+    },
+    {
       "symbol": "DCMT",
       "name": "DoubleLine Commodity Strategy ETF"
     },
@@ -11866,7 +11954,7 @@
     },
     {
       "symbol": "DCOR",
-      "name": "Dimensional US Core Equity 1 ETF"
+      "name": "US Core Equity 1 Portfolio ETF Class Shares"
     },
     {
       "symbol": "DCOY",
@@ -12178,7 +12266,7 @@
     },
     {
       "symbol": "DFAC",
-      "name": "Dimensional U.S. Core Equity 2 ETF"
+      "name": "U.S. Core Equity 2 Portfolio ETF Class Shares"
     },
     {
       "symbol": "DFAE",
@@ -12194,15 +12282,15 @@
     },
     {
       "symbol": "DFAR",
-      "name": "Dimensional US Real Estate ETF"
+      "name": "DFA Real Estate Securities Portfolio ETF Class Shares"
     },
     {
       "symbol": "DFAS",
-      "name": "Dimensional U.S. Small Cap ETF"
+      "name": "U.S. Small Cap Portfolio: ETF Class Shares"
     },
     {
       "symbol": "DFAT",
-      "name": "Dimensional U.S. Targeted Value ETF"
+      "name": "U.S. Targeted Value Portfolio ETF Class Shares"
     },
     {
       "symbol": "DFAU",
@@ -12259,6 +12347,10 @@
     {
       "symbol": "DFGR",
       "name": "Dimensional Global Real Estate ETF"
+    },
+    {
+      "symbol": "DFGV",
+      "name": "DFA Intermediate Government Fixed Income Portfolio: ETF Class Shares"
     },
     {
       "symbol": "DFGX",
@@ -12362,7 +12454,7 @@
     },
     {
       "symbol": "DFSV",
-      "name": "Dimensional US Small Cap Value ETF"
+      "name": "US Small Cap Value Portfolio ETF Class Shares"
     },
     {
       "symbol": "DFTT",
@@ -12542,7 +12634,7 @@
     },
     {
       "symbol": "DHY",
-      "name": "Credit Suisse High Yield Credit Fund Common Stock"
+      "name": "UBS Asset Management High Yield Credit Fund Common Stock"
     },
     {
       "symbol": "DIA",
@@ -12555,6 +12647,10 @@
     {
       "symbol": "DIBS",
       "name": "1stdibs.com, Inc. - Common Stock"
+    },
+    {
+      "symbol": "DICE",
+      "name": "Tema Trading & Prediction Markets ETF"
     },
     {
       "symbol": "DIEM",
@@ -12571,10 +12667,6 @@
     {
       "symbol": "DIM",
       "name": "WisdomTree International MidCap Dividend Fund"
-    },
-    {
-      "symbol": "DIME",
-      "name": "CoinShares Altcoins ETF"
     },
     {
       "symbol": "DIN",
@@ -12639,6 +12731,10 @@
     {
       "symbol": "DIVG",
       "name": "Invesco S&P 500 High Dividend Growers ETF"
+    },
+    {
+      "symbol": "DIVH",
+      "name": "Integrity Dividend Harvest ETF"
     },
     {
       "symbol": "DIVI",
@@ -12909,6 +13005,10 @@
       "name": "iShares ESG Advanced MSCI EAFE ETF"
     },
     {
+      "symbol": "DMXU",
+      "name": "Xtrackers Bloomberg Developed Markets ex US Equity ETF"
+    },
+    {
       "symbol": "DNA",
       "name": "Ginkgo Bioworks Holdings, Inc. Class A Common Stock"
     },
@@ -13009,10 +13109,6 @@
       "name": "Dominari Holdings Inc. - Common Stock"
     },
     {
-      "symbol": "DOMO",
-      "name": "Domo, Inc. - Class B Common Stock"
-    },
-    {
       "symbol": "DON",
       "name": "WisdomTree U.S. MidCap Dividend Fund"
     },
@@ -13066,7 +13162,7 @@
     },
     {
       "symbol": "DPU",
-      "name": "Top KingWin Ltd - Class A Ordinary Shares"
+      "name": "Nexpu Ltd. - Class A Ordinary Shares"
     },
     {
       "symbol": "DPZ",
@@ -13079,6 +13175,10 @@
     {
       "symbol": "DQJN",
       "name": "FT Vest Nasdaq-100 Dual Directional Buffer ETF - June"
+    },
+    {
+      "symbol": "DQSE",
+      "name": "FT Vest Nasdaq-100 Dual Directional Buffer ETF - September"
     },
     {
       "symbol": "DRAI",
@@ -13095,10 +13195,6 @@
     {
       "symbol": "DRAY",
       "name": "YieldMax DKNG Option Income Strategy ETF"
-    },
-    {
-      "symbol": "DRCT",
-      "name": "Direct Digital Holdings, Inc. - Class A Common Stock"
     },
     {
       "symbol": "DRD",
@@ -13143,6 +13239,10 @@
     {
       "symbol": "DRIV",
       "name": "Global X Autonomous & Electric Vehicles ETF"
+    },
+    {
+      "symbol": "DRK",
+      "name": "DarkHorse Technologies Inc. - Common Shares"
     },
     {
       "symbol": "DRKY",
@@ -13410,7 +13510,7 @@
     },
     {
       "symbol": "DUHP",
-      "name": "Dimensional US High Profitability ETF"
+      "name": "US High Relative Profitability Portfolio ETF Class Shares"
     },
     {
       "symbol": "DUK",
@@ -13511,10 +13611,6 @@
     {
       "symbol": "DVA",
       "name": "DaVita Inc. Common Stock"
-    },
-    {
-      "symbol": "DVAL",
-      "name": "BrandywineGLOBAL-Dynamic US Large Cap Value ETF"
     },
     {
       "symbol": "DVDN",
@@ -13621,6 +13717,10 @@
       "name": "Dynex Capital, Inc. 6.900% Series C Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock"
     },
     {
+      "symbol": "DX$D",
+      "name": "Dynex Capital, Inc. 9.375% Series D Fixed-Rate Cumulative Redeemable Preferred Stock"
+    },
+    {
       "symbol": "DXC",
       "name": "DXC Technology Company Common Stock"
     },
@@ -13662,7 +13762,7 @@
     },
     {
       "symbol": "DXUV",
-      "name": "Dimensional US Vector Equity ETF"
+      "name": "US Vector Equity Portfolio ETF Class Shares"
     },
     {
       "symbol": "DXYZ",
@@ -13695,18 +13795,6 @@
     {
       "symbol": "DYNB",
       "name": "Hartford Dynamic Bond ETF"
-    },
-    {
-      "symbol": "DYNC",
-      "name": "Dynamix Corporation - Class A Ordinary Share"
-    },
-    {
-      "symbol": "DYNCU",
-      "name": "Dynamix Corporation - Unit"
-    },
-    {
-      "symbol": "DYNCW",
-      "name": "Dynamix Corporation - Warrant"
     },
     {
       "symbol": "DYNF",
@@ -13749,6 +13837,10 @@
       "name": "Pacer Developed Markets Cash Cows Growth Leaders ETF"
     },
     {
+      "symbol": "EAFH",
+      "name": "Xtrackers MSCI EAFE 50% Hedged Equity ETF"
+    },
+    {
       "symbol": "EAGG",
       "name": "iShares ESG Aware U.S. Aggregate Bond ETF"
     },
@@ -13775,10 +13867,6 @@
     {
       "symbol": "EART",
       "name": "Global X Rare Earth & Critical Materials ETF"
-    },
-    {
-      "symbol": "EASG",
-      "name": "Xtrackers MSCI EAFE Selection Equity ETF"
     },
     {
       "symbol": "EASY",
@@ -14206,7 +14294,7 @@
     },
     {
       "symbol": "EFTY",
-      "name": "Etoiles Capital Group Co., Ltd. - Class A Ordinary Shares"
+      "name": "Etoiles Capital Group Co., Ltd. - Common Stock"
     },
     {
       "symbol": "EFU",
@@ -14333,10 +14421,6 @@
       "name": "Eagle Point Income Company Common Shares of Beneficial Interest"
     },
     {
-      "symbol": "EICA",
-      "name": "Eagle Point Income Company 5.00% Series A Term Preferred Shares due 2026"
-    },
-    {
       "symbol": "EIDO",
       "name": "iShares MSCI Indonesia ETF"
     },
@@ -14421,6 +14505,10 @@
       "name": "Entergy Louisiana, Inc. Collateral Trust Mortgage Bonds, 4.875 % Series due September 1, 2066"
     },
     {
+      "symbol": "ELCF",
+      "name": "Eventide Large Cap Focus ETF"
+    },
+    {
       "symbol": "ELCV",
       "name": "Strategy Shares Eventide High Dividend ETF"
     },
@@ -14463,10 +14551,6 @@
     {
       "symbol": "ELMD",
       "name": "Electromed, Inc. Common Stock"
-    },
-    {
-      "symbol": "ELME",
-      "name": "Elme Communities Common Stock"
     },
     {
       "symbol": "ELMT",
@@ -14533,6 +14617,10 @@
       "name": "Emera Incorporated Common Shares"
     },
     {
+      "symbol": "EMAG",
+      "name": "Emerging Markets AI Mag 3 ETF"
+    },
+    {
       "symbol": "EMAT",
       "name": "Evolution Metals & Technologies Corp. - Common Stock"
     },
@@ -14591,10 +14679,6 @@
     {
       "symbol": "EME",
       "name": "EMCOR Group, Inc. Common Stock"
-    },
-    {
-      "symbol": "EMEM",
-      "name": "Sophus Capital Emerging Market ETF"
     },
     {
       "symbol": "EMEQ",
@@ -14682,7 +14766,7 @@
     },
     {
       "symbol": "EMNT",
-      "name": "PIMCO Enhanced Short Maturity Active ESG Exchange-Traded Fund"
+      "name": "PIMCO Enhanced Short Maturity Active ESG and Bond Exchange-Traded Fund"
     },
     {
       "symbol": "EMO",
@@ -14717,8 +14801,8 @@
       "name": "Emerson Electric Company Common Stock"
     },
     {
-      "symbol": "EMSC",
-      "name": "Sophus Capital Emerging Market Small Cap ETF"
+      "symbol": "EMSE",
+      "name": "Corgi Emerging Markets Equities 15% Structured Buffer ETF - September Series"
     },
     {
       "symbol": "EMSF",
@@ -14767,6 +14851,10 @@
     {
       "symbol": "ENHA",
       "name": "Enhanced Group Inc. Class A Common Stock"
+    },
+    {
+      "symbol": "ENHE",
+      "name": "iShares Enhanced Emerging Markets Active ETF"
     },
     {
       "symbol": "ENHI",
@@ -14821,6 +14909,10 @@
       "name": "Einride AB - Warrants"
     },
     {
+      "symbol": "ENRG",
+      "name": "Ninepoint North American Energy Independence ETF"
+    },
+    {
       "symbol": "ENS",
       "name": "EnerSys Common Stock"
     },
@@ -14867,6 +14959,10 @@
     {
       "symbol": "EO",
       "name": "Corgi EOSE 2x Daily ETF"
+    },
+    {
+      "symbol": "EOCN",
+      "name": "Eocene Ltd. - Ordinary Shares"
     },
     {
       "symbol": "EOCT",
@@ -15313,6 +15409,10 @@
       "name": "Eventide US Market ETF"
     },
     {
+      "symbol": "ESYN",
+      "name": "EnerSyn Global Inc. - Common Stock"
+    },
+    {
       "symbol": "ET",
       "name": "Energy Transfer LP Common Units"
     },
@@ -15326,11 +15426,15 @@
     },
     {
       "symbol": "ETCO",
-      "name": "Grayscale Ethereum Covered Call ETF"
+      "name": "Grayscale Ethereum High Income ETF"
     },
     {
       "symbol": "ETD",
       "name": "Ethan Allen Interiors Inc. Common Stock"
+    },
+    {
+      "symbol": "ETDG",
+      "name": "Eventide Dividend Growth ETF"
     },
     {
       "symbol": "ETEC",
@@ -15415,6 +15519,10 @@
     {
       "symbol": "ETR",
       "name": "Entergy Corporation Common Stock"
+    },
+    {
+      "symbol": "ETRA",
+      "name": "Electra Therapeutics, Inc. - Common stock"
     },
     {
       "symbol": "ETS",
@@ -15567,10 +15675,6 @@
     {
       "symbol": "EVEX",
       "name": "Eve Holding, Inc. Common Stock"
-    },
-    {
-      "symbol": "EVEX.W",
-      "name": "Eve Holding, Inc. Warrants, each exercisable for one share of Common Stock at an exercise price of $11.50 per share"
     },
     {
       "symbol": "EVF",
@@ -16129,6 +16233,10 @@
       "name": "First Breach Inc. - Common Stock"
     },
     {
+      "symbol": "FBEQ",
+      "name": "Franklin US Equity Bitcoin Drip Index ETF"
+    },
+    {
       "symbol": "FBGL",
       "name": "FBS Global Limited - Ordinary Shares"
     },
@@ -16257,6 +16365,10 @@
       "name": "First Community Corporation - Common Stock"
     },
     {
+      "symbol": "FCDH",
+      "name": "Forcendra Holding Limited - Class A Ordinary Shares"
+    },
+    {
       "symbol": "FCEF",
       "name": "First Trust Income Opportunities ETF"
     },
@@ -16367,10 +16479,6 @@
     {
       "symbol": "FCX",
       "name": "Freeport-McMoRan, Inc. Common Stock"
-    },
-    {
-      "symbol": "FCXG",
-      "name": "Leverage Shares 2x Long FCX Daily ETF"
     },
     {
       "symbol": "FDAT",
@@ -16587,10 +16695,6 @@
     {
       "symbol": "FEDU",
       "name": "Four Seasons Education (Cayman) Inc. American Depositary Shares, each ADS representing 10 ordinary shares"
-    },
-    {
-      "symbol": "FEED",
-      "name": "ENvue Medical, Inc. - Common Stock"
     },
     {
       "symbol": "FEGE",
@@ -16817,8 +16921,16 @@
       "name": "FundX Future Fund Opportunities ETF"
     },
     {
+      "symbol": "FFR",
+      "name": "FF EAI Robotics Ecosystem Inc. - Common Stock"
+    },
+    {
       "symbol": "FFSM",
       "name": "Fidelity Fundamental Small-Mid Cap ETF"
+    },
+    {
+      "symbol": "FFTT",
+      "name": "Masonglory Limited - Class A Ordinary Shares"
     },
     {
       "symbol": "FFTY",
@@ -16839,6 +16951,14 @@
     {
       "symbol": "FGBIP",
       "name": "First Guaranty Bancshares, Inc. - 6.75% Series A Fixed-Rate Non-Cumulative Perpetual Preferred Stock"
+    },
+    {
+      "symbol": "FGC",
+      "name": "FG Communities Holdings Inc. - Common Stock"
+    },
+    {
+      "symbol": "FGCPP",
+      "name": "FG Communities Holdings Inc. - 8.00% Cumulative Series A Preferred Stock"
     },
     {
       "symbol": "FGD",
@@ -16879,14 +16999,6 @@
     {
       "symbol": "FGN",
       "name": "F&G Annuities & Life, Inc. 7.950% Senior Notes due 2053"
-    },
-    {
-      "symbol": "FGNX",
-      "name": "FG Nexus Inc. - Common Stock"
-    },
-    {
-      "symbol": "FGNXP",
-      "name": "FG Nexus Inc. - 8.00% Cumulative Series A Preferred Stock"
     },
     {
       "symbol": "FGRU",
@@ -16965,6 +17077,10 @@
       "name": "First Interstate BancSystem, Inc. - Common Stock"
     },
     {
+      "symbol": "FIBT",
+      "name": "Franklin US Innovation Bitcoin DRIP Index ETF"
+    },
+    {
       "symbol": "FICO",
       "name": "Fair Isaac Corporation Common Stock"
     },
@@ -16987,6 +17103,10 @@
     {
       "symbol": "FIEE",
       "name": "FiEE, Inc - Common Stock"
+    },
+    {
+      "symbol": "FIFT",
+      "name": "HCM Select 50 ETF"
     },
     {
       "symbol": "FIG",
@@ -17169,8 +17289,20 @@
       "name": "FT Vest U.S. Equity Buffer ETF - January"
     },
     {
+      "symbol": "FJDI",
+      "name": "ARC Group Securities Acquisition I - Class A Ordinary Shares"
+    },
+    {
+      "symbol": "FJDIR",
+      "name": "ARC Group Securities Acquisition I - Rights"
+    },
+    {
       "symbol": "FJDIU",
       "name": "ARC Group Securities Acquisition I - Units"
+    },
+    {
+      "symbol": "FJDIW",
+      "name": "ARC Group Securities Acquisition I - Warrants"
     },
     {
       "symbol": "FJET",
@@ -17439,6 +17571,10 @@
     {
       "symbol": "FLSA",
       "name": "Franklin FTSE Saudi Arabia ETF"
+    },
+    {
+      "symbol": "FLSC",
+      "name": "Frazier Life Sciences Acquisition Corp. II - Class A Ordinary Shares"
     },
     {
       "symbol": "FLSP",
@@ -18105,10 +18241,6 @@
       "name": "First Trust SMID Capital Strength ETF"
     },
     {
-      "symbol": "FSEA",
-      "name": "First Seacoast Bancorp, Inc. - Common Stock"
-    },
-    {
       "symbol": "FSEC",
       "name": "Fidelity Investment Grade Securitized ETF"
     },
@@ -18393,6 +18525,10 @@
       "name": "Franklin Municipal Income ETF"
     },
     {
+      "symbol": "FTN",
+      "name": "Corgi FTSE 5-10 Year IG Corporate Bond ETF"
+    },
+    {
       "symbol": "FTNJ",
       "name": "Franklin New Jersey Municipal Income ETF"
     },
@@ -18562,7 +18698,7 @@
     },
     {
       "symbol": "FUSI",
-      "name": "American Century Multisector Floating Income ETF"
+      "name": "American Century Ultrashort Income ETF"
     },
     {
       "symbol": "FUTG",
@@ -18646,11 +18782,11 @@
     },
     {
       "symbol": "FWONA",
-      "name": "Liberty Media Corporation - Series A Liberty Formula One Common Stock"
+      "name": "Liberty Media Corporation - Series A Common Stock"
     },
     {
       "symbol": "FWONK",
-      "name": "Liberty Media Corporation - Series C Liberty Formula One Common Stock"
+      "name": "Liberty Media Corporation - Series C Common Stock"
     },
     {
       "symbol": "FWRD",
@@ -18865,6 +19001,10 @@
       "name": "Gain Therapeutics, Inc. - Common Stock"
     },
     {
+      "symbol": "GANZ",
+      "name": "Tuttle Capital Thematic ETF"
+    },
+    {
       "symbol": "GAP",
       "name": "Gap, Inc. (The) Common Stock"
     },
@@ -18917,16 +19057,16 @@
       "name": "Guggenheim Taxable Municipal Bond & Investment Grade Debt Trust Common Shares of Beneficial Interest"
     },
     {
+      "symbol": "GBC",
+      "name": "Georgia Banking Company, Inc. - Common Stock"
+    },
+    {
       "symbol": "GBCI",
       "name": "Glacier Bancorp, Inc. Common Stock"
     },
     {
       "symbol": "GBDC",
       "name": "Golub Capital BDC, Inc. - Closed End Fund"
-    },
-    {
-      "symbol": "GBF",
-      "name": "iShares Government/Credit Bond ETF"
     },
     {
       "symbol": "GBFH",
@@ -18957,10 +19097,6 @@
       "name": "Grayscale Bitcoin Trust (BTC)"
     },
     {
-      "symbol": "GBTG",
-      "name": "Global Business Travel Group, Inc. Class A Common Stock"
-    },
-    {
       "symbol": "GBUG",
       "name": "Sprott Active Gold & Silver Miners ETF"
     },
@@ -18975,6 +19111,10 @@
     {
       "symbol": "GCAL",
       "name": "Goldman Sachs Dynamic California Municipal Income ETF"
+    },
+    {
+      "symbol": "GCB",
+      "name": "Corgi FTSE Intermediate Government/Credit Bond ETF"
     },
     {
       "symbol": "GCBC",
@@ -19033,16 +19173,16 @@
       "name": "Goldman Sachs Core Plus Bond ETF"
     },
     {
+      "symbol": "GCPU",
+      "name": "Grayscale AI Compute ETF"
+    },
+    {
       "symbol": "GCSH",
       "name": "Guggenheim Ultra Short Income ETF"
     },
     {
       "symbol": "GCT",
       "name": "GigaCloud Technology Inc - Class A Ordinary Shares"
-    },
-    {
-      "symbol": "GCTK",
-      "name": "GlucoTrack, Inc. - Common Stock"
     },
     {
       "symbol": "GCTS",
@@ -19241,12 +19381,12 @@
       "name": "Pacific North of South EM Equity Active ETF"
     },
     {
-      "symbol": "GEMG",
-      "name": "Leverage Shares 2X Long GEMI Daily ETF"
-    },
-    {
       "symbol": "GEMI",
       "name": "Gemini Space Station, Inc. - Class A Common Stock"
+    },
+    {
+      "symbol": "GEMQ",
+      "name": "Goldman Sachs Data Enhanced Emerging Markets Equity ETF"
     },
     {
       "symbol": "GEN",
@@ -19309,10 +19449,6 @@
       "name": "Geron Corporation - Common Stock"
     },
     {
-      "symbol": "GETY",
-      "name": "Getty Images Holdings, Inc. Class A Common Stock"
-    },
-    {
       "symbol": "GEV",
       "name": "GE Vernova Inc. Common Stock"
     },
@@ -19345,20 +19481,12 @@
       "name": "Guardforce AI Co., Limited - Ordinary Shares"
     },
     {
-      "symbol": "GFAIW",
-      "name": "Guardforce AI Co., Limited - Warrant"
-    },
-    {
       "symbol": "GFEB",
       "name": "FT Vest U.S. Equity Moderate Buffer ETF - February"
     },
     {
       "symbol": "GFF",
       "name": "Griffon Corporation Common Stock"
-    },
-    {
-      "symbol": "GFGF",
-      "name": "Guru Favorite Stocks ETF"
     },
     {
       "symbol": "GFI",
@@ -19375,10 +19503,6 @@
     {
       "symbol": "GFR",
       "name": "Greenfire Resources Ltd. Common Shares"
-    },
-    {
-      "symbol": "GFR.R",
-      "name": "Greenfire Resources Ltd. Rights (expiring September 15, 2026) Rights"
     },
     {
       "symbol": "GFS",
@@ -19605,10 +19729,6 @@
       "name": "Generation Income Properties Inc. - Common stock"
     },
     {
-      "symbol": "GIPRW",
-      "name": "Generation Income Properties Inc. - Warrant"
-    },
-    {
       "symbol": "GIS",
       "name": "General Mills, Inc. Common Stock"
     },
@@ -19635,6 +19755,10 @@
     {
       "symbol": "GIX",
       "name": "GigCapital9 Corp. - Class A Ordinary Share"
+    },
+    {
+      "symbol": "GIXI",
+      "name": "Gix Internet Ltd. - Ordinary Shares"
     },
     {
       "symbol": "GIXXR",
@@ -19773,10 +19897,6 @@
       "name": "GalaxyEdge Acquisition Corporation Units, each consisting of one Ordinary Share and one Right entitling the holder to receive 1/4th of one ordinary share"
     },
     {
-      "symbol": "GLGG",
-      "name": "Leverage Shares 2X Long GLXY Daily ETF"
-    },
-    {
       "symbol": "GLIBA",
       "name": "Liberty Capital Corporation - Series A GCI Group Common Stock"
     },
@@ -19795,10 +19915,6 @@
     {
       "symbol": "GLL",
       "name": "ProShares UltraShort Gold"
-    },
-    {
-      "symbol": "GLMD",
-      "name": "Galmed Pharmaceuticals Ltd. - Ordinary Shares"
     },
     {
       "symbol": "GLND",
@@ -19929,6 +20045,10 @@
       "name": "Genmab A/S - American Depositary Shares"
     },
     {
+      "symbol": "GMAC",
+      "name": "Simplify Brookwood Global Macro ETF"
+    },
+    {
       "symbol": "GMAR",
       "name": "FT Vest U.S. Equity Moderate Buffer ETF - March"
     },
@@ -19939,10 +20059,6 @@
     {
       "symbol": "GME",
       "name": "GameStop Corporation Common Stock"
-    },
-    {
-      "symbol": "GME.W",
-      "name": "GameStop Corporation Warrants to Purchase Common Stock"
     },
     {
       "symbol": "GMEC",
@@ -19971,6 +20087,10 @@
     {
       "symbol": "GMHS",
       "name": "Gamehaus Holdings Inc. - Class A Ordinary Shares"
+    },
+    {
+      "symbol": "GMIE",
+      "name": "GMO International Equity Fund, ETF Class"
     },
     {
       "symbol": "GMM",
@@ -20261,6 +20381,10 @@
       "name": "iShares 25  Year Treasury STRIPS Bond ETF"
     },
     {
+      "symbol": "GOW",
+      "name": "GOWell Energy Technology - Ordinary shares"
+    },
+    {
       "symbol": "GP",
       "name": "GreenPower Motor Company Inc. - Common Shares"
     },
@@ -20431,10 +20555,6 @@
     {
       "symbol": "GRDX",
       "name": "GridAI Technologies Corp.  - Common Stock"
-    },
-    {
-      "symbol": "GREEL",
-      "name": "Vulcan Infrastructure and Power Inc. - 8.50% Senior Notes due 2026"
     },
     {
       "symbol": "GREK",
@@ -20889,6 +21009,10 @@
       "name": "Goldman Sachs Ultra Short Municipal Income ETF"
     },
     {
+      "symbol": "GUNN",
+      "name": "Gunnison Copper Corp. American Depositary Shares (each representing thirty (30) Common Shares)"
+    },
+    {
       "symbol": "GUNR",
       "name": "Northern Trust Morningstar Global Upstream Natural Resources ETF"
     },
@@ -20959,10 +21083,6 @@
     {
       "symbol": "GWAV",
       "name": "Greenwave Technology Solutions, Inc. - Common Stock"
-    },
-    {
-      "symbol": "GWH",
-      "name": "ESS Tech, Inc. Common Stock"
     },
     {
       "symbol": "GWRE",
@@ -21349,10 +21469,6 @@
       "name": "HCW Biologics Inc. - Common Stock"
     },
     {
-      "symbol": "HCWC",
-      "name": "Healthy Choice Wellness Corp. Class A Common Stock"
-    },
-    {
       "symbol": "HCXY",
       "name": "Hercules Capital, Inc. 6.25% Notes due 2033"
     },
@@ -21466,11 +21582,7 @@
     },
     {
       "symbol": "HELP",
-      "name": "Cybin Inc. - Common Stock"
-    },
-    {
-      "symbol": "HELS",
-      "name": "Hedgeye 130/30 Equity ETF"
+      "name": "Helus Pharma Inc.  - Common Stock"
     },
     {
       "symbol": "HELX",
@@ -21549,6 +21661,10 @@
       "name": "Hartford Large Cap Growth ETF"
     },
     {
+      "symbol": "HFIX",
+      "name": "Nomura High Yield Total Return ETF"
+    },
+    {
       "symbol": "HFMF",
       "name": "Unlimited HFMF Managed Futures ETF"
     },
@@ -21611,6 +21727,10 @@
     {
       "symbol": "HGV",
       "name": "Hilton Grand Vacations Inc. Common Stock"
+    },
+    {
+      "symbol": "HH",
+      "name": "Corgi FTSE High Yield Corporate Bond ETF"
     },
     {
       "symbol": "HHH",
@@ -21685,6 +21805,10 @@
       "name": "Defiance Daily Target 2X Long HIMS ETF"
     },
     {
+      "symbol": "HINC",
+      "name": "Hartford High Yield ETF"
+    },
+    {
       "symbol": "HIND",
       "name": "Vyome Holdings, Inc. - Common Stock"
     },
@@ -21745,10 +21869,6 @@
       "name": "AMTD Digital Inc. American Depositary Shares (every five of which represent two Class A Ordinary Shares)"
     },
     {
-      "symbol": "HKIT",
-      "name": "Hitek Global Inc. - Class A Ordinary Share"
-    },
-    {
       "symbol": "HKPD",
       "name": "Cellyan Biotechnology Co., Ltd  - Class A Ordinary Shares"
     },
@@ -21801,16 +21921,16 @@
       "name": "Hongli Group Inc. - Class A Ordinary Shares"
     },
     {
+      "symbol": "HLSQ",
+      "name": "Tessera Defense and Homeland Security Inc. Common Stock"
+    },
+    {
       "symbol": "HLT",
       "name": "Hilton Worldwide Holdings Inc. Common Stock"
     },
     {
       "symbol": "HLTH",
       "name": "Tema Healthcare AI ETF"
-    },
-    {
-      "symbol": "HLX",
-      "name": "Helix Energy Solutions Group, Inc. Common Stock"
     },
     {
       "symbol": "HLXC",
@@ -21897,6 +22017,10 @@
       "name": "Harley-Davidson, Inc. Common Stock"
     },
     {
+      "symbol": "HOID",
+      "name": "Tuttle - Rareview Humanoid Robotics ETF"
+    },
+    {
       "symbol": "HOLA",
       "name": "JPMorgan International Hedged Equity Laddered Overlay ETF"
     },
@@ -21929,10 +22053,6 @@
       "name": "Honeywell Aerospace Inc. - Common Stock"
     },
     {
-      "symbol": "HONG",
-      "name": "Leverage Shares 2X Long HON Daily ETF"
-    },
-    {
       "symbol": "HOOC",
       "name": "Corgi HOOD 2x Daily ETF"
     },
@@ -21959,6 +22079,14 @@
     {
       "symbol": "HOPE",
       "name": "Hope Bancorp, Inc. - Common Stock"
+    },
+    {
+      "symbol": "HOS",
+      "name": "Hornbeck Offshore Services, Inc. Common Stock"
+    },
+    {
+      "symbol": "HOST",
+      "name": "Host Digital Inc. Class A Common Stock"
     },
     {
       "symbol": "HOUR",
@@ -22043,6 +22171,10 @@
     {
       "symbol": "HQ",
       "name": "Horizon Quantum Holdings Ltd. - Class A Ordinary Shares"
+    },
+    {
+      "symbol": "HQDG",
+      "name": "Raub Brock Dividend Growth ETF"
     },
     {
       "symbol": "HQGO",
@@ -22139,6 +22271,10 @@
     {
       "symbol": "HSDT",
       "name": "Solana Company - Class A Common Stock"
+    },
+    {
+      "symbol": "HSEP",
+      "name": "Corgi U.S. Equities 100% Structured Buffer ETF - September Series"
     },
     {
       "symbol": "HSHP",
@@ -22277,6 +22413,10 @@
       "name": "HubSpot, Inc. Common Stock"
     },
     {
+      "symbol": "HUCK",
+      "name": "Huckleberry.ai, Inc. - Class B Common Stock"
+    },
+    {
       "symbol": "HUDI",
       "name": "Huadi International Group Co., Ltd. - Ordinary Shares"
     },
@@ -22299,6 +22439,10 @@
     {
       "symbol": "HUMA",
       "name": "Humacyte, Inc. - Common Stock"
+    },
+    {
+      "symbol": "HUMM",
+      "name": "800VDC AI Datacenter Ecosystem ETF"
     },
     {
       "symbol": "HUMN",
@@ -22341,18 +22485,6 @@
       "name": "AdvisorShares HVAC and Industrials ETF"
     },
     {
-      "symbol": "HVII",
-      "name": "Hennessy Capital Investment Corp. VII - Ordinary Shares"
-    },
-    {
-      "symbol": "HVIIR",
-      "name": "Hennessy Capital Investment Corp. VII - Rights"
-    },
-    {
-      "symbol": "HVIIU",
-      "name": "Hennessy Capital Investment Corp. VII - Unit"
-    },
-    {
       "symbol": "HVMC",
       "name": "Highview Merger Corp. - Class A Ordinary Share"
     },
@@ -22389,10 +22521,6 @@
       "name": "Hotchkis & Wiley Global Value Fund"
     },
     {
-      "symbol": "HWH",
-      "name": "HWH International Inc. - Common Stock"
-    },
-    {
       "symbol": "HWIV",
       "name": "Hotchkis & Wiley International Value Fund"
     },
@@ -22403,6 +22531,10 @@
     {
       "symbol": "HWM",
       "name": "Howmet Aerospace Inc. Common Stock"
+    },
+    {
+      "symbol": "HWMV",
+      "name": "Hotchkis & Wiley Mid-Cap Value Fund"
     },
     {
       "symbol": "HWO",
@@ -22425,6 +22557,10 @@
       "name": "Mast HedgeIndex Adaptive Equities ETF"
     },
     {
+      "symbol": "HXF",
+      "name": "Mast HedgeIndex Managed Futures Strategy ETF"
+    },
+    {
       "symbol": "HXHX",
       "name": "Haoxin Holdings Limited - Class A Ordinary Shares"
     },
@@ -22435,6 +22571,10 @@
     {
       "symbol": "HY",
       "name": "Hyster-Yale, Inc. Class A common stock"
+    },
+    {
+      "symbol": "HYAC.U",
+      "name": "Haymaker Acquisition Corp V Units, each consisting of one Class A ordinary share and one-third of one redeemable warrant"
     },
     {
       "symbol": "HYBB",
@@ -22510,7 +22650,7 @@
     },
     {
       "symbol": "HYGW",
-      "name": "iShares High Yield Corporate Bond BuyWrite Strategy ETF"
+      "name": "iShares HYG Premium Income+ ETF"
     },
     {
       "symbol": "HYHG",
@@ -22570,11 +22710,11 @@
     },
     {
       "symbol": "HYS",
-      "name": "PIMCO 0-5 Year High Yield Corporat Bond Index Exchange-Traded Fund"
+      "name": "PIMCO 0-5 Year High Yield Corporate Bond Exchange-Traded Fund"
     },
     {
       "symbol": "HYSA",
-      "name": "BondBloxx USD High Yield Bond Sector Rotation ETF"
+      "name": "BondBloxx High Yield Income ETF"
     },
     {
       "symbol": "HYSD",
@@ -22641,10 +22781,6 @@
       "name": "Irenic Acquisition Corp. - Warrants"
     },
     {
-      "symbol": "IAE",
-      "name": "Voya Asia Pacific High Dividend Equity Income Fund ING Asia Pacific High Dividend Equity Income Fund Common Shares of Beneficial Interest"
-    },
-    {
       "symbol": "IAF",
       "name": "abrdn Australia Equity Fund, Inc. Common Stock"
     },
@@ -22667,6 +22803,10 @@
     {
       "symbol": "IALT",
       "name": "iShares Systematic Alternatives Active ETF"
+    },
+    {
+      "symbol": "IAM",
+      "name": "Iambic Therapeutics, Inc. - Common Stock"
     },
     {
       "symbol": "IAPR",
@@ -22845,10 +22985,6 @@
       "name": "iShares iBonds 2033 Term High Yield and Income ETF"
     },
     {
-      "symbol": "IBIC",
-      "name": "iShares iBonds Oct 2026 Term TIPS ETF"
-    },
-    {
       "symbol": "IBID",
       "name": "iShares iBonds Oct 2027 Term TIPS ETF"
     },
@@ -22962,7 +23098,7 @@
     },
     {
       "symbol": "IBOC",
-      "name": "International Bancshares Corporation - Common Stock"
+      "name": "International Bancshares Corporation Common Stock"
     },
     {
       "symbol": "IBOT",
@@ -23091,6 +23227,14 @@
     {
       "symbol": "ICMB",
       "name": "Investcorp Credit Management BDC, Inc. - Common Stock"
+    },
+    {
+      "symbol": "ICMO",
+      "name": "Symmetry Panoramic International Country Momentum ETF"
+    },
+    {
+      "symbol": "ICOM",
+      "name": "Tema Commodity Income ETF"
     },
     {
       "symbol": "ICON",
@@ -23231,6 +23375,10 @@
     {
       "symbol": "IDRV",
       "name": "iShares Self-Driving EV and Tech ETF"
+    },
+    {
+      "symbol": "IDSE",
+      "name": "Corgi International Developed Equities 15% Structured Buffer ETF - September Series"
     },
     {
       "symbol": "IDT",
@@ -23417,6 +23565,10 @@
       "name": "Invest Green Acquisition Corporation - Units"
     },
     {
+      "symbol": "IGB",
+      "name": "Corgi FTSE U.S. IG Corporate Bond ETF"
+    },
+    {
       "symbol": "IGBH",
       "name": "iShares Interest Rate Hedged Long-Term Corporate Bond ETF"
     },
@@ -23513,10 +23665,6 @@
       "name": "iShares Cybersecurity and Tech ETF"
     },
     {
-      "symbol": "IHD",
-      "name": "Voya Emerging Markets High Income Dividend Equity Fund Common Shares"
-    },
-    {
       "symbol": "IHDG",
       "name": "WisdomTree International Hedged Quality Dividend Growth Fund"
     },
@@ -23589,6 +23737,10 @@
       "name": "Innovative Industrial Properties, Inc. 9.00% Series A Cumulative Redeemable Preferred Stock"
     },
     {
+      "symbol": "IIPR$B",
+      "name": "Innovative Industrial Properties, Inc. 9.25% Series B Cumulative Redeemable Preferred Stock"
+    },
+    {
       "symbol": "IJAN",
       "name": "Innovator International Developed Power Buffer ETF January"
     },
@@ -23633,10 +23785,6 @@
       "name": "Intelligent Living Application Group Inc. - Ordinary Shares"
     },
     {
-      "symbol": "ILCB",
-      "name": "iShares Morningstar Large-Cap ETF"
-    },
-    {
       "symbol": "ILCG",
       "name": "iShares Morningstar Large-Cap Growth ETF"
     },
@@ -23655,14 +23803,6 @@
     {
       "symbol": "ILIT",
       "name": "iShares Lithium Miners and Producers ETF"
-    },
-    {
-      "symbol": "ILLR",
-      "name": "Triller Group Inc. - Common Stock"
-    },
-    {
-      "symbol": "ILLRW",
-      "name": "Triller Group Inc. - Warrant"
     },
     {
       "symbol": "ILLU",
@@ -24174,7 +24314,7 @@
     },
     {
       "symbol": "INVE",
-      "name": "Identiv, Inc. - Common Stock"
+      "name": "INVE Technologies, Inc. - Common Stock"
     },
     {
       "symbol": "INVG",
@@ -24223,10 +24363,6 @@
     {
       "symbol": "IONQ",
       "name": "IonQ, Inc. Common Stock"
-    },
-    {
-      "symbol": "IONQ.W",
-      "name": "IonQ, Inc. Redeemable warrants, each whole warrant exercisable for one share of Common Stock, each at an exercise price of $11.50 per share"
     },
     {
       "symbol": "IONR",
@@ -24309,18 +24445,6 @@
       "name": "Professional Diversity Network, Inc. - Common Stock"
     },
     {
-      "symbol": "IPEX",
-      "name": "Inflection Point Acquisition Corp. - Class A Ordinary Shares"
-    },
-    {
-      "symbol": "IPEXR",
-      "name": "Inflection Point Acquisition Corp. - Right"
-    },
-    {
-      "symbol": "IPEXU",
-      "name": "Inflection Point Acquisition Corp. - Unit"
-    },
-    {
       "symbol": "IPFX",
       "name": "Inflection Point Acquisition Corp. VI - Class A Ordinary Shares"
     },
@@ -24341,8 +24465,16 @@
       "name": "Innate Pharma S.A. - American Depositary Shares"
     },
     {
+      "symbol": "IPHX",
+      "name": "Inflection Point Acquisition Corp. VIII - Class A Ordinary Shares"
+    },
+    {
       "symbol": "IPHXU",
       "name": "Inflection Point Acquisition Corp. VIII - Unit"
+    },
+    {
+      "symbol": "IPHXW",
+      "name": "Inflection Point Acquisition Corp. VIII - Warrant"
     },
     {
       "symbol": "IPI",
@@ -24423,6 +24555,10 @@
     {
       "symbol": "IQDY",
       "name": "Northern Trust International Quality Dividend Dynamic ETF"
+    },
+    {
+      "symbol": "IQGR",
+      "name": "Astoria International Quality Growth Kings ETF"
     },
     {
       "symbol": "IQHI",
@@ -24549,6 +24685,10 @@
       "name": "IRIDEX Corporation - Common Stock"
     },
     {
+      "symbol": "IRLA",
+      "name": "IRulya Therapeutics Inc. - Common Stock"
+    },
+    {
       "symbol": "IRM",
       "name": "Iron Mountain Incorporated (Delaware)Common Stock REIT"
     },
@@ -24581,10 +24721,6 @@
       "name": "iShares LifePath Retirement ETF"
     },
     {
-      "symbol": "IRVH",
-      "name": "Global X Interest Rate Volatility & Inflation Hedge ETF"
-    },
-    {
       "symbol": "IRWD",
       "name": "Ironwood Pharmaceuticals, Inc. - Class A Common Stock"
     },
@@ -24595,10 +24731,6 @@
     {
       "symbol": "ISBG",
       "name": "IncomeSTKd 1x Bitcoin & 1x Gold Premium ETF"
-    },
-    {
-      "symbol": "ISCB",
-      "name": "iShares Morningstar Small-Cap ETF"
     },
     {
       "symbol": "ISCF",
@@ -24671,6 +24803,10 @@
     {
       "symbol": "ISRG",
       "name": "Intuitive Surgical, Inc. - Common Stock"
+    },
+    {
+      "symbol": "ISRL",
+      "name": "Defiance KSM Israel 120 ETF"
     },
     {
       "symbol": "ISSB",
@@ -24845,6 +24981,10 @@
       "name": "Inventiva S.A. - American Depository Shares"
     },
     {
+      "symbol": "IVAI",
+      "name": "Ives Ultra AI Opportunities Inc. Common Stock"
+    },
+    {
       "symbol": "IVAL",
       "name": "Alpha Architect International Quantitative Value ETF"
     },
@@ -24934,7 +25074,7 @@
     },
     {
       "symbol": "IVVW",
-      "name": "iShares S&P 500 BuyWrite ETF"
+      "name": "iShares IVV Premium Income+ ETF"
     },
     {
       "symbol": "IVW",
@@ -24982,7 +25122,7 @@
     },
     {
       "symbol": "IWMW",
-      "name": "iShares Russell 2000 BuyWrite ETF"
+      "name": "iShares IWM Premium Income+ ETF"
     },
     {
       "symbol": "IWMY",
@@ -25433,10 +25573,6 @@
       "name": "J and Friends Holdings Limited - American Depositary Shares"
     },
     {
-      "symbol": "JFB",
-      "name": "JFB Construction Holdings - Class A Common Stock"
-    },
-    {
       "symbol": "JFIN",
       "name": "Jiayin Group Inc. - American Depositary Shares"
     },
@@ -25577,6 +25713,10 @@
       "name": "J. Jill, Inc. Common Stock"
     },
     {
+      "symbol": "JINT",
+      "name": "Janus Henderson International Core Alpha ETF"
+    },
+    {
       "symbol": "JIRE",
       "name": "JPMorgan International Research Enhanced Equity ETF"
     },
@@ -25594,7 +25734,7 @@
     },
     {
       "symbol": "JKS",
-      "name": "JinkoSolar Holding Company Limited American Depositary Shares (each representing 4 Common Shares)"
+      "name": "Jinko Holdings Limited American Depositary Shares (each representing 4 Ordinary Shares)"
     },
     {
       "symbol": "JL",
@@ -25727,6 +25867,14 @@
     {
       "symbol": "JOJO",
       "name": "ATAC Credit Rotation ETF"
+    },
+    {
+      "symbol": "JONE",
+      "name": "Jones Ventures INTL Acquisition1 Corp - Class A Ordinary Shares"
+    },
+    {
+      "symbol": "JONER",
+      "name": "Jones Ventures INTL Acquisition1 Corp - Rights"
     },
     {
       "symbol": "JONEU",
@@ -25873,6 +26021,10 @@
       "name": "Nuveen Credit Strategies Income Fund Shares of Beneficial Interest"
     },
     {
+      "symbol": "JQTY",
+      "name": "Jensen U.S. Quality Index ETF"
+    },
+    {
       "symbol": "JQUA",
       "name": "JPMorgan U.S. Quality Factor ETF"
     },
@@ -25902,7 +26054,7 @@
     },
     {
       "symbol": "JSM",
-      "name": "Navient Corporation - 6% Senior Notes due December 15, 2043"
+      "name": "Navient LLC - 6% Senior Notes due December 15, 2043"
     },
     {
       "symbol": "JSMD",
@@ -25915,10 +26067,6 @@
     {
       "symbol": "JSPR",
       "name": "Jasper Therapeutics, Inc. - Class A Common Stock"
-    },
-    {
-      "symbol": "JSPRW",
-      "name": "Jasper Therapeutics, Inc. - Warrant"
     },
     {
       "symbol": "JSTC",
@@ -26129,6 +26277,10 @@
       "name": "Scharf ETF"
     },
     {
+      "symbol": "KATT",
+      "name": "T-REX 2X Long PURR Daily Target ETF"
+    },
+    {
       "symbol": "KAUG",
       "name": "Innovator US Small Cap Power Buffer ETF - August"
     },
@@ -26145,16 +26297,8 @@
       "name": "KraneShares Bosera MSCI China A 50 Connect Index ETF"
     },
     {
-      "symbol": "KBAB",
-      "name": "KraneShares 2x Long BABA Daily ETF"
-    },
-    {
       "symbol": "KBDC",
       "name": "Kayne Anderson BDC, Inc. Common Stock"
-    },
-    {
-      "symbol": "KBDU",
-      "name": "KraneShares 2x Long BIDU Daily ETF"
     },
     {
       "symbol": "KBE",
@@ -26225,16 +26369,16 @@
       "name": "Kensington Capital Acquisition Corp. VI Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50"
     },
     {
-      "symbol": "KCAI",
-      "name": "KraneShares China Alpha Index ETF"
-    },
-    {
       "symbol": "KCCA",
       "name": "KraneShares California Carbon Allowance Strategy ETF"
     },
     {
       "symbol": "KCE",
       "name": "State Street SPDR S&P Capital Markets ETF"
+    },
+    {
+      "symbol": "KCHP",
+      "name": "KICK Korea Semiconductor Index ETF"
     },
     {
       "symbol": "KCHV",
@@ -26442,15 +26586,11 @@
     },
     {
       "symbol": "KHC",
-      "name": "The Kraft Heinz Company - Common Stock"
+      "name": "The Kraft Heinz Company Common Stock"
     },
     {
       "symbol": "KHPI",
       "name": "Kensington Hedged Premium Income ETF"
-    },
-    {
-      "symbol": "KHYB",
-      "name": "KraneShares Asia Pacific High Income USD Bond ETF"
     },
     {
       "symbol": "KIDS",
@@ -26507,10 +26647,6 @@
     {
       "symbol": "KJAN",
       "name": "Innovator U.S. Small Cap Power Buffer ETF - January"
-    },
-    {
-      "symbol": "KJD",
-      "name": "KraneShares 2x Long JD Daily ETF"
     },
     {
       "symbol": "KJUL",
@@ -26585,10 +26721,6 @@
       "name": "KLX Energy Services Holdings, Inc.  - Common Stock"
     },
     {
-      "symbol": "KLXER",
-      "name": "KLX Energy Services Holdings, Inc.  - Rights"
-    },
-    {
       "symbol": "KMAR",
       "name": "Innovator U.S. Small Cap Power Buffer ETF - March"
     },
@@ -26619,10 +26751,6 @@
     {
       "symbol": "KMID",
       "name": "Virtus KAR Mid-Cap ETF"
-    },
-    {
-      "symbol": "KMLI",
-      "name": "KraneShares 2x Long MELI Daily ETF"
     },
     {
       "symbol": "KMLM",
@@ -26797,10 +26925,6 @@
       "name": "CSLM Digital Asset Acquisition Corp III - Warrants"
     },
     {
-      "symbol": "KPDD",
-      "name": "KraneShares 2x Long PDD Daily ETF"
-    },
-    {
       "symbol": "KPET",
       "name": "KPET Ultra Paceline Corporation Class A Ordinary Shares"
     },
@@ -26921,6 +27045,10 @@
       "name": "Korro Bio, Inc. - Common Stock"
     },
     {
+      "symbol": "KRSA",
+      "name": "Korsana Biosciences, Inc. - Common Stock"
+    },
+    {
       "symbol": "KRSP",
       "name": "Rice Acquisition Corporation 3 Class A Ordinary Shares"
     },
@@ -27025,10 +27153,6 @@
       "name": "Pasithea Therapeutics Corp. - Common Stock"
     },
     {
-      "symbol": "KTTAW",
-      "name": "Pasithea Therapeutics Corp. - Warrant"
-    },
-    {
       "symbol": "KTUP",
       "name": "T-REX 2X Long KTOS Daily Target ETF"
     },
@@ -27087,14 +27211,6 @@
     {
       "symbol": "KWIN",
       "name": "KraneShares Wahed Alternative Income Index ETF"
-    },
-    {
-      "symbol": "KWM",
-      "name": "K Wave Media, Ltd. - Ordinary Shares"
-    },
-    {
-      "symbol": "KWMWW",
-      "name": "K Wave Media, Ltd. - Warrant"
     },
     {
       "symbol": "KWR",
@@ -27298,7 +27414,7 @@
     },
     {
       "symbol": "LB",
-      "name": "LandBridge Company LLC Class A Shares Representing Limited Liability Company Interests"
+      "name": "LandBridge Corporation Class A Common Stock"
     },
     {
       "symbol": "LBAY",
@@ -27377,6 +27493,10 @@
       "name": "LCI Industries"
     },
     {
+      "symbol": "LCIV",
+      "name": "Logan Capital International ETF"
+    },
+    {
       "symbol": "LCLG",
       "name": "Logan Capital Large Cap Growth ETF"
     },
@@ -27415,6 +27535,10 @@
     {
       "symbol": "LCTX",
       "name": "Lineage Cell Therapeutics, Inc. Common Stock"
+    },
+    {
+      "symbol": "LCU",
+      "name": "Lion Copper Corp. - Common Shares"
     },
     {
       "symbol": "LCUT",
@@ -27481,6 +27605,10 @@
       "name": "Lincoln Electric Holdings, Inc. - Common Shares"
     },
     {
+      "symbol": "LEDRU",
+      "name": "Leader's Advantage Acquisition Corp. - Units"
+    },
+    {
       "symbol": "LEDS",
       "name": "SemiLEDS Corporation - Common Stock"
     },
@@ -27539,10 +27667,6 @@
     {
       "symbol": "LEO",
       "name": "BNY Mellon Strategic Municipals, Inc. Common Stock"
-    },
-    {
-      "symbol": "LESL",
-      "name": "Leslie's, Inc. - Common Stock"
     },
     {
       "symbol": "LEU",
@@ -27651,10 +27775,6 @@
     {
       "symbol": "LFWD",
       "name": "Lifeward Ltd. - Ordinary Shares"
-    },
-    {
-      "symbol": "LGCF",
-      "name": "Themes US Cash Flow Champions ETF"
     },
     {
       "symbol": "LGCL",
@@ -27789,6 +27909,10 @@
       "name": "LifeX 2028 Income Bucket ETF"
     },
     {
+      "symbol": "LIGB",
+      "name": "Corgi FTSE 10 Year IG Corporate Bond ETF"
+    },
+    {
       "symbol": "LII",
       "name": "Lennox International, Inc. Common Stock"
     },
@@ -27807,10 +27931,6 @@
     {
       "symbol": "LIME",
       "name": "Neutron Holdings, Inc. - Common Stock"
-    },
-    {
-      "symbol": "LIMI",
-      "name": "Themes Lithium & Battery Metal Miners ETF"
     },
     {
       "symbol": "LIMN",
@@ -27945,6 +28065,10 @@
       "name": "Global X Long-Term Treasury Ladder ETF"
     },
     {
+      "symbol": "LLMA",
+      "name": "Global X LLM ETF"
+    },
+    {
       "symbol": "LLY",
       "name": "Eli Lilly and Company Common Stock"
     },
@@ -27995,10 +28119,6 @@
     {
       "symbol": "LMUB",
       "name": "iShares Long-Term National Muni Bond ETF"
-    },
-    {
-      "symbol": "LNAI",
-      "name": "Lunai Bioworks Inc. - Common Stock"
     },
     {
       "symbol": "LNC",
@@ -28126,7 +28246,7 @@
     },
     {
       "symbol": "LONZ",
-      "name": "PIMCO Senior Loan Active Exchange-Traded Fund"
+      "name": "PIMCO Senior Loan and Short-Term Active ETF"
     },
     {
       "symbol": "LOOP",
@@ -28159,6 +28279,10 @@
     {
       "symbol": "LOVE",
       "name": "The Lovesac Company - Common Stock"
+    },
+    {
+      "symbol": "LOVIU",
+      "name": "Live Oak Acquisition Corp. VI - Units"
     },
     {
       "symbol": "LOW",
@@ -28229,8 +28353,8 @@
       "name": "Long Pond Real Estate Select ETF"
     },
     {
-      "symbol": "LPSN",
-      "name": "LivePerson, Inc. - Common Stock"
+      "symbol": "LPSV",
+      "name": "Lone Peak SMID Value ETF"
     },
     {
       "symbol": "LPTH",
@@ -28286,7 +28410,7 @@
     },
     {
       "symbol": "LQDW",
-      "name": "iShares Investment Grade Corporate Bond BuyWrite Strategy ETF"
+      "name": "iShares LQD Premium Income+ ETF"
     },
     {
       "symbol": "LQID",
@@ -28327,10 +28451,6 @@
     {
       "symbol": "LRGG",
       "name": "Nomura Focused Large Growth ETF"
-    },
-    {
-      "symbol": "LRHC",
-      "name": "La Rosa Holdings Corp. - Common Stock"
     },
     {
       "symbol": "LRMR",
@@ -28421,6 +28541,10 @@
       "name": "Nomura Tax-Free USA ETF"
     },
     {
+      "symbol": "LTB",
+      "name": "Corgi FTSE 20 Year U.S. Treasury Bond ETF"
+    },
+    {
       "symbol": "LTBR",
       "name": "Lightbridge Corporation - Common Stock"
     },
@@ -28473,16 +28597,12 @@
       "name": "Lantronix, Inc. - Common Stock"
     },
     {
-      "symbol": "LTRYW",
-      "name": "Sports Entertainment Gaming Global Corporation  - Warrant"
-    },
-    {
       "symbol": "LTTI",
       "name": "FT Vest 20+ Year Treasury & Target Income ETF"
     },
     {
       "symbol": "LU",
-      "name": "Lufax Holding Ltd American Depositary Shares, each representing two (2) Ordinary Shares"
+      "name": "Lufax Holding Ltd American Depositary Shares (each representing twenty (20) Ordinary Shares)"
     },
     {
       "symbol": "LUCD",
@@ -28518,7 +28638,11 @@
     },
     {
       "symbol": "LUMN",
-      "name": "Lumen Technologies, Inc. Common Stock"
+      "name": "Lumen Technologies, Inc.  - Common Stock"
+    },
+    {
+      "symbol": "LUNC",
+      "name": "Longnook Uncommon Compounders ETF"
     },
     {
       "symbol": "LUNG",
@@ -28645,6 +28769,10 @@
       "name": "LyondellBasell Industries NV Ordinary Shares Class A (Netherlands)"
     },
     {
+      "symbol": "LYCA",
+      "name": "Lycia Therapeutics, Inc. - Common Stock"
+    },
+    {
       "symbol": "LYEL",
       "name": "Lyell Immunopharma, Inc. - Common Stock"
     },
@@ -28707,10 +28835,6 @@
     {
       "symbol": "MAA",
       "name": "Mid-America Apartment Communities, Inc. Common Stock"
-    },
-    {
-      "symbol": "MAA$I",
-      "name": "Mid-America Apartment Communities, Inc. 8.50% Series I Cumulative Redeemable Preferred Stock"
     },
     {
       "symbol": "MAAS",
@@ -28789,20 +28913,12 @@
       "name": "Mako Mining Corp - Common Stock"
     },
     {
-      "symbol": "MAKX",
-      "name": "ProShares S&P Kensho Smart Factories ETF"
-    },
-    {
       "symbol": "MAMA",
       "name": "Mama's Creations, Inc. - Common Stock"
     },
     {
       "symbol": "MAMB",
       "name": "Monarch Ambassador Income Index ETF"
-    },
-    {
-      "symbol": "MAMK",
-      "name": "MaxsMaking Inc. - Class A Ordinary Shares"
     },
     {
       "symbol": "MAMO",
@@ -29461,6 +29577,10 @@
       "name": "Meta Platforms, Inc. - Class A Common Stock"
     },
     {
+      "symbol": "METAM",
+      "name": "Meta Platforms, Inc. - Depositary Shares representing a 1/20th Interest in a Share of Series A Mandatory Convertible Preferred Stock"
+    },
+    {
       "symbol": "METC",
       "name": "Ramaco Resources, Inc. - Class A Common Stock"
     },
@@ -29498,7 +29618,7 @@
     },
     {
       "symbol": "METV",
-      "name": "Roundhill Ball Metaverse ETF"
+      "name": "Roundhill Metaverse ETF"
     },
     {
       "symbol": "METW",
@@ -29605,6 +29725,10 @@
       "name": "MFS Active Core Plus Bond ETF"
     },
     {
+      "symbol": "MFSD",
+      "name": "MFS Active Short Duration Income ETF"
+    },
+    {
       "symbol": "MFSG",
       "name": "MFS Active Growth ETF"
     },
@@ -29619,6 +29743,10 @@
     {
       "symbol": "MFSV",
       "name": "MFS Active Value ETF"
+    },
+    {
+      "symbol": "MFSX",
+      "name": "MFS Active Short Muni Bond ETF"
     },
     {
       "symbol": "MFUL",
@@ -29661,6 +29789,10 @@
       "name": "Millennium Group International Holdings Limited - Ordinary Shares"
     },
     {
+      "symbol": "MGIN",
+      "name": "Man Active Global Infrastructure ETF"
+    },
+    {
       "symbol": "MGK",
       "name": "Vanguard Morningstar Mega Cap Growth ETF"
     },
@@ -29691,6 +29823,10 @@
     {
       "symbol": "MGNX",
       "name": "MacroGenics, Inc. - Common Stock"
+    },
+    {
+      "symbol": "MGOL",
+      "name": "Leverage Shares MANGOS ETF"
     },
     {
       "symbol": "MGOV",
@@ -29825,10 +29961,6 @@
       "name": "The Magnum Ice Cream Company N.V. Ordinary Shares"
     },
     {
-      "symbol": "MID",
-      "name": "American Century Mid Cap Growth Impact ETF"
-    },
-    {
       "symbol": "MIDD",
       "name": "The Middleby Corporation - Common Stock"
     },
@@ -29855,10 +29987,6 @@
     {
       "symbol": "MILN",
       "name": "Global X Millennial Consumer ETF"
-    },
-    {
-      "symbol": "MIMI",
-      "name": "Mint Incorporation Limited - Class A Ordinary Shares"
     },
     {
       "symbol": "MIN",
@@ -30041,6 +30169,10 @@
       "name": "Mesa Laboratories, Inc. - Common Stock"
     },
     {
+      "symbol": "MLCC",
+      "name": "Global X MLCC & Electronic Components ETF"
+    },
+    {
       "symbol": "MLCI",
       "name": "Mount Logan Capital Inc. - Common Stock"
     },
@@ -30117,6 +30249,10 @@
       "name": "Miller Industries, Inc. Common Stock"
     },
     {
+      "symbol": "MLRG",
+      "name": "iShares MSCI USA ETF"
+    },
+    {
       "symbol": "MLSS",
       "name": "Milestone Scientific, Inc. Common Stock"
     },
@@ -30155,6 +30291,14 @@
     {
       "symbol": "MMED",
       "name": "MiniMed Group, Inc. - Common Stock"
+    },
+    {
+      "symbol": "MMF",
+      "name": "Corgi Money Market ETF"
+    },
+    {
+      "symbol": "MMHI",
+      "name": "NYLIM MacKay Muni High Income ETF"
     },
     {
       "symbol": "MMI",
@@ -30237,6 +30381,10 @@
       "name": "MakeMyTrip Limited - Ordinary Shares"
     },
     {
+      "symbol": "MN",
+      "name": "Corgi MANGOS ETF"
+    },
+    {
       "symbol": "MNA",
       "name": "NYLIM Merger Arbitrage ETF"
     },
@@ -30257,8 +30405,16 @@
       "name": "monday.com Ltd. - Ordinary Shares"
     },
     {
+      "symbol": "MNGB",
+      "name": "Yorkville America 2X Inverse MANGOS Plus Daily Target ETF"
+    },
+    {
       "symbol": "MNGU",
       "name": "MicroSectors 3x Long MANGOS+ ex Private Companies ETNs"
+    },
+    {
+      "symbol": "MNGZ",
+      "name": "Yorkville America 2X Long MANGOS Plus Daily Target ETF"
     },
     {
       "symbol": "MNKD",
@@ -30279,10 +30435,6 @@
     {
       "symbol": "MNRO",
       "name": "Monro, Inc.  - Common Stock"
-    },
-    {
-      "symbol": "MNRS",
-      "name": "Grayscale Bitcoin Miners ETF"
     },
     {
       "symbol": "MNSB",
@@ -30797,16 +30949,16 @@
       "name": "Madison Square Garden Entertainment Corp. Class A Common Stock"
     },
     {
+      "symbol": "MSGK",
+      "name": "MSG Knickerbockers Corp. Class A Common Stock"
+    },
+    {
       "symbol": "MSGM",
       "name": "Motorsport Games Inc. - Class A Common Stock"
     },
     {
-      "symbol": "MSGS",
-      "name": "Madison Square Garden Sports Corp. Class A Common Stock (New)"
-    },
-    {
-      "symbol": "MSGY",
-      "name": "Masonglory Limited - Class A Ordinary Shares"
+      "symbol": "MSGR",
+      "name": "MSG Rangers Corp. Class A Common Stock"
     },
     {
       "symbol": "MSI",
@@ -30831,6 +30983,10 @@
     {
       "symbol": "MSM",
       "name": "MSC Industrial Direct Company, Inc. Common Stock"
+    },
+    {
+      "symbol": "MSML",
+      "name": "iShares MSCI USA Small-Cap ETF"
     },
     {
       "symbol": "MSMR",
@@ -30933,8 +31089,16 @@
       "name": "Metalla Royalty & Streaming Ltd. Common Shares"
     },
     {
+      "symbol": "MTAK",
+      "name": "Market Technology Acquisition Corp - Class A Ordinary Shares"
+    },
+    {
       "symbol": "MTAKU",
       "name": "Market Technology Acquisition Corp - Unit"
+    },
+    {
+      "symbol": "MTAKW",
+      "name": "Market Technology Acquisition Corp - Warrants"
     },
     {
       "symbol": "MTAL",
@@ -31015,6 +31179,10 @@
     {
       "symbol": "MTG",
       "name": "MGIC Investment Corporation Common Stock"
+    },
+    {
+      "symbol": "MTGG",
+      "name": "MayTech Global Growth ETF"
     },
     {
       "symbol": "MTGP",
@@ -31141,10 +31309,6 @@
       "name": "GraniteShares 2x Long MU Daily ETF"
     },
     {
-      "symbol": "MULT",
-      "name": "Franklin Multisector Income ETF"
-    },
-    {
       "symbol": "MUNA",
       "name": "Northern Trust 2030 Tax-Exempt Distributing Ladder ETF"
     },
@@ -31201,14 +31365,6 @@
       "name": "TCW Multisector Credit Income ETF"
     },
     {
-      "symbol": "MUSI",
-      "name": "American Century Multisector Income ETF"
-    },
-    {
-      "symbol": "MUSQ",
-      "name": "MUSQ Global Music Industry Index ETF"
-    },
-    {
       "symbol": "MUST",
       "name": "Columbia Multi-Sector Municipal Income ETF"
     },
@@ -31219,6 +31375,10 @@
     {
       "symbol": "MUX",
       "name": "McEwen Inc. Common Stock"
+    },
+    {
+      "symbol": "MUY",
+      "name": "YieldMax MU Option Income Strategy ETF"
     },
     {
       "symbol": "MUYY",
@@ -31381,6 +31541,10 @@
       "name": "State Street My2035 Corporate Bond ETF"
     },
     {
+      "symbol": "MYCP",
+      "name": "State Street My2036 Corporate Bond ETF"
+    },
+    {
       "symbol": "MYE",
       "name": "Myers Industries, Inc. Common Stock"
     },
@@ -31413,6 +31577,10 @@
       "name": "State Street My2031 High Yield Corporate Bond ETF"
     },
     {
+      "symbol": "MYHF",
+      "name": "State Street My2032 High Yield Corporate Bond ETF"
+    },
+    {
       "symbol": "MYI",
       "name": "Blackrock MuniYield Quality Fund III, Inc Common Stock"
     },
@@ -31443,6 +31611,10 @@
     {
       "symbol": "MYMK",
       "name": "State Street My2031 Municipal Bond ETF"
+    },
+    {
+      "symbol": "MYML",
+      "name": "State Street My2032 Municipal Bond ETF"
     },
     {
       "symbol": "MYN",
@@ -31585,6 +31757,14 @@
       "name": "Subversive Congressional Democrats Trading ETF"
     },
     {
+      "symbol": "NANO",
+      "name": "Forge Nano Holdings Inc. - Common stock"
+    },
+    {
+      "symbol": "NANOW",
+      "name": "Forge Nano Holdings Inc. - Warrants"
+    },
+    {
       "symbol": "NANR",
       "name": "State Street SPDR S&P North American Natural Resources ETF"
     },
@@ -31599,10 +31779,6 @@
     {
       "symbol": "NAT",
       "name": "Nordic American Tankers Limited Common Stock"
-    },
-    {
-      "symbol": "NATH",
-      "name": "Nathan's Famous, Inc. - Common Stock"
     },
     {
       "symbol": "NATL",
@@ -31626,7 +31802,7 @@
     },
     {
       "symbol": "NAVI",
-      "name": "Navient Corporation - Common Stock"
+      "name": "Navient Holdings, Inc. - Common Stock"
     },
     {
       "symbol": "NAVN",
@@ -31857,10 +32033,6 @@
       "name": "Nocera, Inc. - common stock"
     },
     {
-      "symbol": "NCSM",
-      "name": "NCS Multistage Holdings, Inc. - Common Stock"
-    },
-    {
       "symbol": "NCT",
       "name": "Intercont (Cayman) Limited - Class A Ordinary shares"
     },
@@ -31953,6 +32125,10 @@
       "name": "NorthEast Community Bancorp, Inc. - Common Stock"
     },
     {
+      "symbol": "NECK",
+      "name": "xETFs AI Bottlenecks ETF"
+    },
+    {
       "symbol": "NEE",
       "name": "NextEra Energy, Inc. Common Stock"
     },
@@ -31999,10 +32175,6 @@
     {
       "symbol": "NEMD",
       "name": "Neuberger Emerging Markets Debt Hard Currency ETF"
-    },
-    {
-      "symbol": "NEMG",
-      "name": "Leverage Shares 2x Long NEM Daily ETF"
     },
     {
       "symbol": "NEN",
@@ -32129,6 +32301,10 @@
       "name": "Innovator Growth-100 Power Buffer ETF - February"
     },
     {
+      "symbol": "NFEGP",
+      "name": "New Fortress Energy Inc. - Series A Mandatorily Convertible Preferred Stock"
+    },
+    {
       "symbol": "NFG",
       "name": "National Fuel Gas Company Common Stock"
     },
@@ -32245,18 +32421,6 @@
       "name": "National Health Investors, Inc. Common Stock"
     },
     {
-      "symbol": "NHIC",
-      "name": "NewHold Investment Corp III - Class A Ordinary shares"
-    },
-    {
-      "symbol": "NHICU",
-      "name": "NewHold Investment Corp III - Units"
-    },
-    {
-      "symbol": "NHICW",
-      "name": "NewHold Investment Corp III - Warrants"
-    },
-    {
       "symbol": "NHIV",
       "name": "NewHold Investment Corp IV - Class A Ordinary Shares"
     },
@@ -32270,15 +32434,7 @@
     },
     {
       "symbol": "NHP",
-      "name": "National Healthcare Properties, Inc. - Class A Common Stock"
-    },
-    {
-      "symbol": "NHPAP",
-      "name": "National Healthcare Properties, Inc. - 7.375% Series A Cumulative Redeemable Perpetual Preferred Stock"
-    },
-    {
-      "symbol": "NHPBP",
-      "name": "National Healthcare Properties, Inc. - 7.125% Series B Cumulative Redeemable Perpetual Preferred Stock"
+      "name": "National Healthcare Properties, Inc. - Common Stock"
     },
     {
       "symbol": "NHS",
@@ -32459,10 +32615,6 @@
     {
       "symbol": "NLY$G",
       "name": "Annaly Capital Management Inc 6.50% Series G Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock"
-    },
-    {
-      "symbol": "NLY$I",
-      "name": "Annaly Capital Management Inc 6.750% Series I Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock"
     },
     {
       "symbol": "NLY$J",
@@ -32677,6 +32829,10 @@
       "name": "Nomad Foods Limited Ordinary Shares"
     },
     {
+      "symbol": "NORD",
+      "name": "Nordicus Partners Corporation - Common Stock"
+    },
+    {
       "symbol": "NORW",
       "name": "Global X MSCI Norway ETF"
     },
@@ -32789,6 +32945,10 @@
       "name": "Neuberger Quality Select ETF"
     },
     {
+      "symbol": "NRAM",
+      "name": "Yorkville America Next Generation Memory Index ETF"
+    },
+    {
       "symbol": "NRC",
       "name": "NRC Health - Common Stock"
     },
@@ -32849,6 +33009,10 @@
       "name": "Natural Resource Partners LP Limited Partnership"
     },
     {
+      "symbol": "NRR",
+      "name": "Common Shares of Beneficial Interest of Bitwise NEAR ETF"
+    },
+    {
       "symbol": "NRSH",
       "name": "Aztlan North America Nearshoring Stock Selection ETF"
     },
@@ -32877,8 +33041,20 @@
       "name": "Neuraxis, Inc. Common Stock"
     },
     {
+      "symbol": "NSAI",
+      "name": "NorthStrive Acquisition Corp I. - Class A Ordinary Shares"
+    },
+    {
+      "symbol": "NSAIR",
+      "name": "NorthStrive Acquisition Corp I. - Rights"
+    },
+    {
       "symbol": "NSAIU",
       "name": "NorthStrive Acquisition Corp I. - Units"
+    },
+    {
+      "symbol": "NSAIW",
+      "name": "NorthStrive Acquisition Corp I. - Warrants"
     },
     {
       "symbol": "NSC",
@@ -32933,8 +33109,12 @@
       "name": "NAPCO Security Technologies, Inc. - Common Stock"
     },
     {
-      "symbol": "NSTS",
-      "name": "NSTS Bancorp, Inc. - Common Stock"
+      "symbol": "NSTR",
+      "name": "NorthStar Earth & Space Enterprises, Inc. Common Shares"
+    },
+    {
+      "symbol": "NSTR.W",
+      "name": "NorthStar Earth & Space Enterprises, Inc. Warrants"
     },
     {
       "symbol": "NSYS",
@@ -33015,10 +33195,6 @@
     {
       "symbol": "NTRB",
       "name": "Nutriband Inc. - Common Stock"
-    },
-    {
-      "symbol": "NTRBW",
-      "name": "Nutriband Inc. - Warrant"
     },
     {
       "symbol": "NTRL",
@@ -33125,10 +33301,6 @@
       "name": "Nuveen ESG Emerging Markets Equity ETF"
     },
     {
-      "symbol": "NUG",
-      "name": "Leverage Shares 2X Long NU Daily ETF"
-    },
-    {
       "symbol": "NUGO",
       "name": "Nuveen Growth Opportunities ETF"
     },
@@ -33143,6 +33315,10 @@
     {
       "symbol": "NUHY",
       "name": "Nuveen ESG High Yield Corporate Bond ETF"
+    },
+    {
+      "symbol": "NUIB",
+      "name": "Nuveen Impact Bond ETF"
     },
     {
       "symbol": "NUIF",
@@ -33341,14 +33517,6 @@
       "name": "Nova Ltd. - Ordinary Shares"
     },
     {
-      "symbol": "NVNI",
-      "name": "Nvni Group Limited - Ordinary Shares"
-    },
-    {
-      "symbol": "NVNIW",
-      "name": "Nvni Group Limited - Warrants"
-    },
-    {
       "symbol": "NVNO",
       "name": "enVVeno Medical Corporation - Common Stock"
     },
@@ -33429,6 +33597,14 @@
       "name": "Northwest Bancshares, Inc. - Common Stock"
     },
     {
+      "symbol": "NWCL",
+      "name": "newcleo plc - Ordinary Shares"
+    },
+    {
+      "symbol": "NWCLW",
+      "name": "newcleo plc - Warrants"
+    },
+    {
       "symbol": "NWE",
       "name": "NorthWestern Energy Group, Inc.  - Common Stock"
     },
@@ -33473,12 +33649,20 @@
       "name": "Quanex Building Products Corporation Common Stock"
     },
     {
+      "symbol": "NXAT",
+      "name": "Nexus Advanced Technologies Inc. - Ordinary Shares"
+    },
+    {
+      "symbol": "NXATW",
+      "name": "Nexus Advanced Technologies Inc. - Warrant"
+    },
+    {
       "symbol": "NXB",
       "name": "NextBoat Inc. Common Stcok"
     },
     {
       "symbol": "NXDR",
-      "name": "Nextdoor Holdings, Inc. Class A Common Stock"
+      "name": "Nextdoor Holdings, Inc. - Common Stock"
     },
     {
       "symbol": "NXDT",
@@ -33527,10 +33711,6 @@
     {
       "symbol": "NXPL",
       "name": "NextPlat Corp - Common Stock"
-    },
-    {
-      "symbol": "NXPX",
-      "name": "Tradr 2X Long NXPI Daily ETF"
     },
     {
       "symbol": "NXRT",
@@ -33677,6 +33857,10 @@
       "name": "Oakmark International Large Cap ETF"
     },
     {
+      "symbol": "OAKL",
+      "name": "Oakmark U.S. Concentrated ETF"
+    },
+    {
       "symbol": "OAKM",
       "name": "Oakmark U.S. Large Cap ETF"
     },
@@ -33805,8 +33989,20 @@
       "name": "ClearShares OCIO ETF"
     },
     {
+      "symbol": "OCLT",
+      "name": "OceanLight Acquisition Corporation - Ordinary Shares"
+    },
+    {
+      "symbol": "OCLTR",
+      "name": "OceanLight Acquisition Corporation - Rights"
+    },
+    {
       "symbol": "OCLTU",
       "name": "OceanLight Acquisition Corporation - Units"
+    },
+    {
+      "symbol": "OCLTW",
+      "name": "OceanLight Acquisition Corporation - Warrants"
     },
     {
       "symbol": "OCNL",
@@ -33825,12 +34021,20 @@
       "name": "Oaktree Specialty Lending Corporation - Closed End Fund"
     },
     {
+      "symbol": "OCT",
+      "name": "VanEck U.S. Equity Buffer ETF - October"
+    },
+    {
       "symbol": "OCTB",
       "name": "Aptus October Buffer ETF"
     },
     {
       "symbol": "OCTH",
       "name": "Innovator Premium Income 20 Barrier ETF - October"
+    },
+    {
+      "symbol": "OCTI",
+      "name": "AllianzIM International Equity Buffer15 Uncapped Oct ETF"
     },
     {
       "symbol": "OCTJ",
@@ -34023,6 +34227,10 @@
     {
       "symbol": "OIA",
       "name": "Invesco Municipal Income Opportunities Trust Common Stock"
+    },
+    {
+      "symbol": "OIG",
+      "name": "Orion180 Insurance Group Inc. - Class A Common Stock"
     },
     {
       "symbol": "OIH",
@@ -34225,10 +34433,6 @@
       "name": "Oncolytics Biotech Inc. - Common Stock"
     },
     {
-      "symbol": "OND",
-      "name": "ProShares On-Demand ETF"
-    },
-    {
       "symbol": "ONDC",
       "name": "Corgi ONDS 2x Daily ETF"
     },
@@ -34255,6 +34459,10 @@
     {
       "symbol": "ONEH",
       "name": "TrueShares Equity Hedge ETF"
+    },
+    {
+      "symbol": "ONEN",
+      "name": "ONE Nuclear Energy Inc. - Common Stock"
     },
     {
       "symbol": "ONEO",
@@ -34361,10 +34569,6 @@
       "name": "Option Care Health, Inc. - Common Stock"
     },
     {
-      "symbol": "OPEG",
-      "name": "Leverage Shares 2X Long OPEN Daily ETF"
-    },
-    {
       "symbol": "OPEN",
       "name": "Opendoor Technologies Inc  - Common Stock"
     },
@@ -34409,6 +34613,10 @@
       "name": "OPENLANE, Inc. Common Stock"
     },
     {
+      "symbol": "OPNW",
+      "name": "OpenWorld, Inc. - Common Stock"
+    },
+    {
       "symbol": "OPP",
       "name": "RiverNorth/DoubleLine Strategic Opportunity Fund, Inc. Common Stock"
     },
@@ -34451,6 +34659,10 @@
     {
       "symbol": "OPTH",
       "name": "Optimi Health Corp. - Common Shares"
+    },
+    {
+      "symbol": "OPTO",
+      "name": "Tuttle Capital Photonics Income Blast ETF"
     },
     {
       "symbol": "OPTT",
@@ -34773,6 +34985,10 @@
       "name": "Overlay Shares Municipal Bond ETF"
     },
     {
+      "symbol": "OVQ",
+      "name": "Overlay Shares Nasdaq 100 Income ETF"
+    },
+    {
       "symbol": "OVS",
       "name": "Overlay Shares Small Cap Equity ETF"
     },
@@ -35069,10 +35285,6 @@
       "name": "Parametric Equity Premium Income ETF"
     },
     {
-      "symbol": "PAPL",
-      "name": "Pineapple Financial Inc. Common Stock"
-    },
-    {
       "symbol": "PAPR",
       "name": "Innovator U.S. Equity Power Buffer ETF - April"
     },
@@ -35082,11 +35294,11 @@
     },
     {
       "symbol": "PARA",
-      "name": "Banzai International, Inc. - Class A Common Stock"
+      "name": "Parabolic Technologies, Inc. - Class A Common Stock"
     },
     {
       "symbol": "PARAW",
-      "name": "Banzai International, Inc. - Warrant"
+      "name": "Parabolic Technologies, Inc. - Warrant"
     },
     {
       "symbol": "PARK",
@@ -35143,6 +35355,18 @@
     {
       "symbol": "PAX",
       "name": "Patria Investments Limited - Class A Common Shares"
+    },
+    {
+      "symbol": "PAXG",
+      "name": "Pine Tree Acquisition Corp. - Class A Ordinary Shares"
+    },
+    {
+      "symbol": "PAXGR",
+      "name": "Pine Tree Acquisition Corp. - Rights"
+    },
+    {
+      "symbol": "PAXGU",
+      "name": "Pine Tree Acquisition Corp. - Units"
     },
     {
       "symbol": "PAXS",
@@ -35203,6 +35427,10 @@
     {
       "symbol": "PBAU",
       "name": "PGIM S&P 500 Buffer 20 ETF - August"
+    },
+    {
+      "symbol": "PBCS",
+      "name": "Portfolio Building Block World Consumer Staples ETF"
     },
     {
       "symbol": "PBD",
@@ -35337,10 +35565,6 @@
       "name": "Petroleo Brasileiro S.A. Petrobras American Depositary Shares representing Preferred Shares"
     },
     {
-      "symbol": "PBRG",
-      "name": "Leverage Shares 2X Long PBR Daily ETF"
-    },
-    {
       "symbol": "PBSC",
       "name": "Pacer Barings Secured Credit Flex ETF"
     },
@@ -35357,12 +35581,20 @@
       "name": "Invesco 0-5 Yr US TIPS ETF"
     },
     {
+      "symbol": "PBUB",
+      "name": "Portfolio Building Block US Banks ETF"
+    },
+    {
       "symbol": "PBUS",
       "name": "Invesco MSCI USA ETF"
     },
     {
       "symbol": "PBW",
       "name": "Invesco WilderHill Clean Energy ETF"
+    },
+    {
+      "symbol": "PBWN",
+      "name": "Portfolio Building Block World Ex US Industrials ETF"
     },
     {
       "symbol": "PBYI",
@@ -35499,6 +35731,10 @@
     {
       "symbol": "PCOV",
       "name": "Principal Equity Premium Income ETF"
+    },
+    {
+      "symbol": "PCPC",
+      "name": "Porter & Company Property & Casualty Index ETF"
     },
     {
       "symbol": "PCPI",
@@ -35649,10 +35885,6 @@
       "name": "Palladyne AI Corp. - Common stock"
     },
     {
-      "symbol": "PDYNW",
-      "name": "Palladyne AI Corp. - Warrant"
-    },
-    {
       "symbol": "PEB",
       "name": "Pebblebrook Hotel Trust Common Shares of Beneficial Interest"
     },
@@ -35753,8 +35985,8 @@
       "name": "Parametric Equity Plus ETF"
     },
     {
-      "symbol": "PERF",
-      "name": "Perfect Corp. Class A Ordinary Share"
+      "symbol": "PEPT",
+      "name": "REX Peptide ETF"
     },
     {
       "symbol": "PERI",
@@ -35913,6 +36145,10 @@
       "name": "PGIM Floating Rate Income ETF"
     },
     {
+      "symbol": "PFRX",
+      "name": "Putnam Focused U.S. Research ETF"
+    },
+    {
       "symbol": "PFS",
       "name": "Provident Financial Services, Inc Common Stock"
     },
@@ -36031,10 +36267,6 @@
     {
       "symbol": "PHG",
       "name": "Koninklijke Philips N.V. NY Registry Shares"
-    },
-    {
-      "symbol": "PHGE",
-      "name": "BiomX Inc. COmmon Stock"
     },
     {
       "symbol": "PHI",
@@ -36209,12 +36441,20 @@
       "name": "PGIM Jennison Focused Value ETF"
     },
     {
+      "symbol": "PJIN",
+      "name": "PGIM Jennison International Core Equity ETF"
+    },
+    {
       "symbol": "PJIO",
       "name": "PGIM Jennison Focused International Equity ETF"
     },
     {
       "symbol": "PJP",
       "name": "Invesco Pharmaceuticals ETF"
+    },
+    {
+      "symbol": "PJSM",
+      "name": "PGIM Jennison Small-Mid Cap Core Equity ETF"
     },
     {
       "symbol": "PJT",
@@ -36405,10 +36645,6 @@
       "name": "Palantir Technologies Inc. - Class A Common Stock"
     },
     {
-      "symbol": "PLTS",
-      "name": "Platinum Analytics Cayman Limited - Class A Ordinary Shares"
-    },
-    {
       "symbol": "PLTU",
       "name": "Direxion Daily PLTR Bull 2X ETF"
     },
@@ -36482,7 +36718,7 @@
     },
     {
       "symbol": "PMA",
-      "name": "Ming Shing Group Holdings Limited - Ordinary Shares"
+      "name": "PMA Graphene Technology Group Inc. - Class A Ordinary Shares"
     },
     {
       "symbol": "PMAP",
@@ -36641,6 +36877,14 @@
       "name": "PN Smart Energy Limited - Class A Ordinary Shares"
     },
     {
+      "symbol": "PNAQ",
+      "name": "Pinnacle Acquisition Corporation Class A Ordinary Shares"
+    },
+    {
+      "symbol": "PNAQ.R",
+      "name": "Pinnacle Acquisition Corporation Rights, each right entitling the holder to receive one-eighth (1/8) of one Class A ordinary share"
+    },
+    {
       "symbol": "PNAQ.U",
       "name": "Pinnacle Acquisition Corporation Units, each consisting of one Class A ordinary share and one right"
     },
@@ -36746,7 +36990,11 @@
     },
     {
       "symbol": "POM",
-      "name": "POMDOCTOR LIMITED - American Depositary Shares"
+      "name": "POMDOCTOR LIMITED - Class A Ordinary Shares"
+    },
+    {
+      "symbol": "POMG",
+      "name": "PRIMECAP Odyssey Discovery ETF"
     },
     {
       "symbol": "PONO",
@@ -36761,10 +37009,6 @@
       "name": "Pono Capital Four, Inc. - Units"
     },
     {
-      "symbol": "PONX",
-      "name": "Tradr 2X Long PONY Daily ETF"
-    },
-    {
       "symbol": "PONY",
       "name": "Pony AI Inc. - American Depositary Shares"
     },
@@ -36775,6 +37019,10 @@
     {
       "symbol": "POR",
       "name": "Portland General Electric Co Common Stock"
+    },
+    {
+      "symbol": "PORT.U",
+      "name": "Southport Acquisition Corp. II Units, each consisting of one Class A ordinary share and one-third of one redeemable warrant"
     },
     {
       "symbol": "POST",
@@ -36934,7 +37182,7 @@
     },
     {
       "symbol": "PRAE",
-      "name": "PlanRock Alternative Growth ETF"
+      "name": "PlanRock Equity Plus Alternatives ETF"
     },
     {
       "symbol": "PRAM",
@@ -37027,10 +37275,6 @@
     {
       "symbol": "PRIF$K",
       "name": "Priority Income Fund, Inc. 7.000% Series K Cumulative Preferred Stock"
-    },
-    {
-      "symbol": "PRIF$L",
-      "name": "Priority Income Fund, Inc. 6.375% Series L Term Preferred Stock Due 2029"
     },
     {
       "symbol": "PRIM",
@@ -37159,10 +37403,6 @@
     {
       "symbol": "PRVS",
       "name": "Parnassus Value Select ETF"
-    },
-    {
-      "symbol": "PRVT",
-      "name": "Tema Alternative Asset Managers ETF"
     },
     {
       "symbol": "PRXG",
@@ -37333,10 +37573,6 @@
       "name": "Innovator U.S. Equity Power Buffer ETF - September"
     },
     {
-      "symbol": "PSET",
-      "name": "Principal Quality ETF"
-    },
-    {
       "symbol": "PSF",
       "name": "Cohen & Steers Select Preferred and Income Fund, Inc. Common Stock"
     },
@@ -37391,10 +37627,6 @@
     {
       "symbol": "PSK",
       "name": "State Street SPDR ICE Preferred Securities ETF"
-    },
-    {
-      "symbol": "PSKY",
-      "name": "Paramount Skydance Corporation - Class B Common Stock"
     },
     {
       "symbol": "PSL",
@@ -37573,6 +37805,10 @@
       "name": "GraniteShares 2x Long PLTR Daily ETF"
     },
     {
+      "symbol": "PTIV",
+      "name": "Pineapple Financial Inc. Common Stock"
+    },
+    {
       "symbol": "PTL",
       "name": "Inspire 500 ETF"
     },
@@ -37670,7 +37906,7 @@
     },
     {
       "symbol": "PUSA",
-      "name": "Aureus Greenway Holdings Inc. - Common Stock"
+      "name": "Powerus Corporation - Common Stock"
     },
     {
       "symbol": "PUSH",
@@ -37735,6 +37971,10 @@
     {
       "symbol": "PWRL",
       "name": "Powerlaw Corp. - Common Stock"
+    },
+    {
+      "symbol": "PWRX",
+      "name": "Westwood Salient Enhanced Power & Infrastructure ETF"
     },
     {
       "symbol": "PWRZ",
@@ -37977,10 +38217,6 @@
       "name": "First Trust NASDAQ Clean Edge Green Energy Index Fund"
     },
     {
-      "symbol": "QCLR",
-      "name": "Global X NASDAQ 100 Collar 95-110 ETF"
-    },
-    {
       "symbol": "QCLS",
       "name": "Q/C Technologies, Inc. - Common Stock"
     },
@@ -38051,18 +38287,6 @@
     {
       "symbol": "QEMM",
       "name": "State Street SPDR MSCI Emerging Markets StrategicFactors ETF"
-    },
-    {
-      "symbol": "QETA",
-      "name": "Quetta Acquisition Corporation - Common Stock"
-    },
-    {
-      "symbol": "QETAR",
-      "name": "Quetta Acquisition Corporation - Right"
-    },
-    {
-      "symbol": "QETAU",
-      "name": "Quetta Acquisition Corporation - Unit"
     },
     {
       "symbol": "QETH",
@@ -38245,10 +38469,6 @@
       "name": "Quantum eMotion Corp. Common Shares"
     },
     {
-      "symbol": "QNCX",
-      "name": "Quince Therapeutics, Inc. - Common Stock"
-    },
-    {
       "symbol": "QNDX",
       "name": "State Street SPDR Portfolio Nasdaq 100 ETF"
     },
@@ -38301,6 +38521,14 @@
       "name": "Corgi Growth & Technology 15% Structured Buffer ETF - August Series"
     },
     {
+      "symbol": "QQBF",
+      "name": "FT Vest Nasdaq-100 Quarterly 15 Buffer ETF"
+    },
+    {
+      "symbol": "QQDH",
+      "name": "Tuttle Capital Innovation 100 Income & Hedge ETF"
+    },
+    {
       "symbol": "QQDN",
       "name": "ProShares UltraShort QQQ Mega"
     },
@@ -38315,6 +38543,10 @@
     {
       "symbol": "QQHG",
       "name": "Invesco QQQ Hedged Advantage ETF"
+    },
+    {
+      "symbol": "QQI",
+      "name": "Invesco Nasdaq International Innovators 100 ETF"
     },
     {
       "symbol": "QQJL",
@@ -38343,6 +38575,10 @@
     {
       "symbol": "QQQA",
       "name": "ProShares Nasdaq-100 Dorsey Wright Momentum ETF"
+    },
+    {
+      "symbol": "QQQB",
+      "name": "VistaShares Shield Nasdaq 100 Enhanced Protection ETF"
     },
     {
       "symbol": "QQQD",
@@ -38397,6 +38633,10 @@
       "name": "Defiance Nasdaq 100 Weekly Distribution ETF"
     },
     {
+      "symbol": "QQSE",
+      "name": "Corgi Growth & Technology 15% Structured Buffer ETF - September Series"
+    },
+    {
       "symbol": "QQUP",
       "name": "ProShares Ultra QQQ Mega"
     },
@@ -38433,12 +38673,12 @@
       "name": "Global X NASDAQ 100 Risk Managed Income ETF"
     },
     {
-      "symbol": "QRVO",
-      "name": "Qorvo, Inc. - Common Stock"
-    },
-    {
       "symbol": "QS",
       "name": "QuantumScape Corporation - Common Stock"
+    },
+    {
+      "symbol": "QSE",
+      "name": "Corgi Growth & Technology 10% Structured Buffer ETF - September Series"
     },
     {
       "symbol": "QSEA",
@@ -38721,6 +38961,10 @@
       "name": "VanEck Data Center Supply Chain ETF"
     },
     {
+      "symbol": "RADD",
+      "name": "AB US Research Advanced ETF"
+    },
+    {
       "symbol": "RADX",
       "name": "Radiopharm Theranostics Limited - American Depositary Shares"
     },
@@ -38805,10 +39049,6 @@
       "name": "Northern Trust Ultra-Short Fixed Income ETF"
     },
     {
-      "symbol": "RAY",
-      "name": "Raytech Holding Limited - Ordinary Shares"
-    },
-    {
       "symbol": "RAYA",
       "name": "Erayak Power Solution Group Inc. - Class A Ordinary Shares"
     },
@@ -38869,6 +39109,10 @@
       "name": "Rubrik, Inc. Class A Common Stock"
     },
     {
+      "symbol": "RBTX",
+      "name": "iShares Future Robotics and Related Technologies Active ETF"
+    },
+    {
       "symbol": "RBUF",
       "name": "Innovator U.S. Small Cap 10 Buffer ETF - Quarterly"
     },
@@ -38919,10 +39163,6 @@
     {
       "symbol": "RCKT",
       "name": "Rocket Pharmaceuticals, Inc. - Common Stock"
-    },
-    {
-      "symbol": "RCKTW",
-      "name": "Rocket Pharmaceuticals, Inc. - Warrant"
     },
     {
       "symbol": "RCKY",
@@ -39357,14 +39597,6 @@
       "name": "ALPS Dynamic US Dividend Advantage ETF"
     },
     {
-      "symbol": "RFDI",
-      "name": "First Trust RiverFront Dynamic Developed International ETF"
-    },
-    {
-      "symbol": "RFEM",
-      "name": "First Trust RiverFront Dynamic Emerging Markets ETF"
-    },
-    {
       "symbol": "RFFC",
       "name": "ALPS Active Equity Opportunity ETF"
     },
@@ -39502,7 +39734,7 @@
     },
     {
       "symbol": "RHRX",
-      "name": "RH Tactical Rotation ETF"
+      "name": "Adaptive Tactical Rotation ETF"
     },
     {
       "symbol": "RHTX",
@@ -39561,10 +39793,6 @@
       "name": "BRC Group Holdings, Inc. - Depositary Shares, each representing a 1/1000th fractional interest in a share of Series B Cumulative Perpetual Preferred Stock"
     },
     {
-      "symbol": "RILYN",
-      "name": "BRC Group Holdings, Inc. - 6.50% Senior Notes Due 2026"
-    },
-    {
       "symbol": "RILYP",
       "name": "BRC Group Holdings, Inc. - Depositary Shares, each representing a 1/1000th fractional interest in a share of Series A Cumulative Perpetual Preferred Stock"
     },
@@ -39587,6 +39815,10 @@
     {
       "symbol": "RING",
       "name": "iShares MSCI Global Gold Miners ETF"
+    },
+    {
+      "symbol": "RINK",
+      "name": "Russell Investments Multisector Bond ETF"
     },
     {
       "symbol": "RINT",
@@ -39649,20 +39881,12 @@
       "name": "Rithm Capital Corp. 8.750% Series F Fixed-Rate Reset Cumulative Redeemable Preferred Stock"
     },
     {
-      "symbol": "RITR",
-      "name": "Reitar Logtech Holdings Limited - Ordinary shares"
-    },
-    {
       "symbol": "RIV",
       "name": "RiverNorth Opportunities Fund, Inc. Common Stock"
     },
     {
       "symbol": "RIV$A",
       "name": "RiverNorth Opportunities Fund, Inc. 6.00% Series A Perpetual Preferred Stock"
-    },
-    {
-      "symbol": "RIV.V",
-      "name": "RiverNorth Opportunities Fund, Inc. Rights (expiring September 23, 2026) Rights when issued"
     },
     {
       "symbol": "RIVC",
@@ -39833,6 +40057,10 @@
       "name": "Suncrete, Inc. - Class A Common Stock"
     },
     {
+      "symbol": "RML",
+      "name": "Resolution Minerals Ltd - American Depositary Shares"
+    },
+    {
       "symbol": "RMM",
       "name": "RiverNorth Managed Duration Municipal Income Fund, Inc. Common Stock"
     },
@@ -39889,8 +40117,16 @@
       "name": "Cartesian Therapeutics, Inc. - Common Stock"
     },
     {
+      "symbol": "RNAQ",
+      "name": "Rainier Acquisition Corporation - Class A Ordinary Shares"
+    },
+    {
       "symbol": "RNAQU",
       "name": "Rainier Acquisition Corporation - Units"
+    },
+    {
+      "symbol": "RNAQW",
+      "name": "Rainier Acquisition Corporation - Warrants"
     },
     {
       "symbol": "RNAZ",
@@ -39963,6 +40199,10 @@
     {
       "symbol": "RNTY",
       "name": "YieldMax Target 12 Real Estate Option Income ETF"
+    },
+    {
+      "symbol": "RNTZ",
+      "name": "Rantizo - Class A Ordinary Shares"
     },
     {
       "symbol": "RNW",
@@ -40349,6 +40589,10 @@
       "name": "VanEck Retail ETF"
     },
     {
+      "symbol": "RTHY",
+      "name": "F/m Long-Term Treasury Inflation-Protected Security (TIPS) ETF"
+    },
+    {
       "symbol": "RTO",
       "name": "Rentokil Initial plc American Depositary Shares (each representing five (5) Ordinary Shares)"
     },
@@ -40359,6 +40603,10 @@
     {
       "symbol": "RTRE",
       "name": "Rareview Total Return Bond ETF"
+    },
+    {
+      "symbol": "RTSN",
+      "name": "Retension Pharmaceuticals, Inc. - Common Stock"
     },
     {
       "symbol": "RTX",
@@ -40479,6 +40727,10 @@
     {
       "symbol": "RWAYL",
       "name": "Runway Growth Finance Corp. - 7.50% Notes due 2027"
+    },
+    {
+      "symbol": "RWAYM",
+      "name": "Runway Growth Finance Corp. - 7.75% Notes Due 2031"
     },
     {
       "symbol": "RWEM",
@@ -40629,6 +40881,10 @@
       "name": "Ryerson Holding Corporation Common Stock"
     },
     {
+      "symbol": "RZAI",
+      "name": "Roze AI Inc. - Common Shares"
+    },
+    {
       "symbol": "RZC",
       "name": "Reinsurance Group of America, Incorporated 7.125% Fixed-Rate Reset Subordinated Debentures due 2052"
     },
@@ -40687,10 +40943,6 @@
     {
       "symbol": "SABS",
       "name": "SAB Biotherapeutics, Inc. - Common Stock"
-    },
-    {
-      "symbol": "SABSW",
-      "name": "SAB Biotherapeutics, Inc. - Warrant"
     },
     {
       "symbol": "SAC",
@@ -40773,8 +41025,16 @@
       "name": "SailPoint, Inc. - Common Stock"
     },
     {
+      "symbol": "SAIQ",
+      "name": "WISeSat.Space Holdings Corp. - Ordinary Shares"
+    },
+    {
       "symbol": "SAJ",
       "name": "Saratoga Investment Corp 8.00% Notes due 2027"
+    },
+    {
+      "symbol": "SALI",
+      "name": "Schroders US Autocallable Ladder Income ETF"
     },
     {
       "symbol": "SAM",
@@ -40845,10 +41105,6 @@
       "name": "M.D. Sass Concentrated Value ETF"
     },
     {
-      "symbol": "SAT",
-      "name": "Saratoga Investment Corp 6.00% Notes due 2027"
-    },
-    {
       "symbol": "SATA",
       "name": "Strive, Inc. - Variable Rate Series A Perpetual Preferred Stock"
     },
@@ -40863,6 +41119,10 @@
     {
       "symbol": "SATO",
       "name": "Invesco Alerian Galaxy Crypto Economy ETF"
+    },
+    {
+      "symbol": "SATS",
+      "name": "Strive, Inc. - 15.00% Series A Perpetual SATS Preferred Stock"
     },
     {
       "symbol": "SAUG",
@@ -41009,18 +41269,6 @@
       "name": "Starbucks Corporation - Common Stock"
     },
     {
-      "symbol": "SBXD",
-      "name": "SilverBox Corp IV Class A Ordinary Shares"
-    },
-    {
-      "symbol": "SBXD.U",
-      "name": "SilverBox Corp IV Units, each consisting of one Class A ordinary share and one-third of one redeemable warrant"
-    },
-    {
-      "symbol": "SBXD.W",
-      "name": "SilverBox Corp IV Redeemable warrants, each whole warrant exercisable for one Class A Ordinary Share at an exercise price of $11.50"
-    },
-    {
       "symbol": "SBXE",
       "name": "SilverBox Corp V Class A Ordinary Shares"
     },
@@ -41049,8 +41297,20 @@
       "name": "Infrastructure Capital Small Cap Income ETF"
     },
     {
+      "symbol": "SCAT",
+      "name": "Southern Cross Acquisition II Corp. - Ordinary Shares"
+    },
+    {
+      "symbol": "SCATR",
+      "name": "Southern Cross Acquisition II Corp. - Rights"
+    },
+    {
       "symbol": "SCATU",
       "name": "Southern Cross Acquisition II Corp. - Units"
+    },
+    {
+      "symbol": "SCATW",
+      "name": "Southern Cross Acquisition II Corp. - Warrants"
     },
     {
       "symbol": "SCAU",
@@ -41233,6 +41493,10 @@
       "name": "SC II Acquisition Corp. - Units"
     },
     {
+      "symbol": "SCIN",
+      "name": "Schwab International Bond ETF"
+    },
+    {
       "symbol": "SCIO",
       "name": "First Trust Structured Credit Income Opportunities ETF"
     },
@@ -41325,12 +41589,20 @@
       "name": "Social Commerce Partners Corporation - Warrant"
     },
     {
+      "symbol": "SCQCU",
+      "name": "SPACCircle Acquisition Corp. - Units"
+    },
+    {
       "symbol": "SCSB",
       "name": "Sterling Capital Short Duration Bond ETF"
     },
     {
       "symbol": "SCSC",
       "name": "ScanSource, Inc. - Common Stock"
+    },
+    {
+      "symbol": "SCSE",
+      "name": "Corgi U.S. Small-Cap 15% Structured Buffer ETF - September Series"
     },
     {
       "symbol": "SCTX",
@@ -41465,14 +41737,6 @@
       "name": "American Century Short Duration Strategic Income ETF"
     },
     {
-      "symbol": "SDST",
-      "name": "Stardust Power Inc. - Common Stock"
-    },
-    {
-      "symbol": "SDSTW",
-      "name": "Stardust Power Inc. - Warrant"
-    },
-    {
       "symbol": "SDTY",
       "name": "YieldMax S&P 500 0DTE Covered Call Strategy ETF"
     },
@@ -41513,12 +41777,12 @@
       "name": "Vivid Seats Inc. - Class A common stock"
     },
     {
-      "symbol": "SEATW",
-      "name": "Vivid Seats Inc. - Warrant"
-    },
-    {
       "symbol": "SEB",
       "name": "Seaboard Corporation Common Stock"
+    },
+    {
+      "symbol": "SECA",
+      "name": "Main Active Rotation ETF"
     },
     {
       "symbol": "SECR",
@@ -41629,6 +41893,10 @@
       "name": "Senseonics Holdings, Inc. - Common Stock"
     },
     {
+      "symbol": "SEPC",
+      "name": "Corgi U.S. Equities 10% Structured Buffer ETF - September Series"
+    },
+    {
       "symbol": "SEPI",
       "name": "Shelton Equity Premium Income ETF"
     },
@@ -41663,6 +41931,10 @@
     {
       "symbol": "SEPZ",
       "name": "TrueShares Structured Outcome (September) ETF"
+    },
+    {
+      "symbol": "SEQ",
+      "name": "Sequoia ETF"
     },
     {
       "symbol": "SER",
@@ -41837,6 +42109,10 @@
       "name": "SGI U.S. Large Cap Core ETF"
     },
     {
+      "symbol": "SGLD",
+      "name": "Scorpio Gold Corporation - Common Stock"
+    },
+    {
       "symbol": "SGLY",
       "name": "Singularity Future Technology Ltd. - Common Stock"
     },
@@ -41867,6 +42143,10 @@
     {
       "symbol": "SGRW",
       "name": "Harbor Active Small Cap Growth ETF"
+    },
+    {
+      "symbol": "SGRX",
+      "name": "SANGRIX INC. - Class A Ordinary Shares"
     },
     {
       "symbol": "SGRY",
@@ -42317,6 +42597,10 @@
       "name": "Tradr 2X Short SK hynix Daily ETF"
     },
     {
+      "symbol": "SKHQ",
+      "name": "Leverage Shares 2X Short Sk Hynix Daily ETF"
+    },
+    {
       "symbol": "SKHU",
       "name": "ProShares Ultra SK hynix"
     },
@@ -42339,10 +42623,6 @@
     {
       "symbol": "SKIN",
       "name": "SkinHealth Systems Inc. - Class A Common Stock"
-    },
-    {
-      "symbol": "SKK",
-      "name": "SKK Holdings Limited - Class A Ordinary Shares"
     },
     {
       "symbol": "SKM",
@@ -42379,6 +42659,14 @@
     {
       "symbol": "SKYAW",
       "name": "SkyAI, Inc. - Warrant"
+    },
+    {
+      "symbol": "SKYD",
+      "name": "Skydance Corporation Class B Common Stock"
+    },
+    {
+      "symbol": "SKYD.W",
+      "name": "Skydance Corporation Warrants to Purchase Class B Common Stock"
     },
     {
       "symbol": "SKYE",
@@ -42490,7 +42778,7 @@
     },
     {
       "symbol": "SLMT",
-      "name": "Brera Holdings PLC - Class B Ordinary Shares"
+      "name": "Solmate Infrastructure Public Limited Company - Class B Ordinary Shares"
     },
     {
       "symbol": "SLN",
@@ -42525,10 +42813,6 @@
       "name": "ProShares Ultra Solana ETF"
     },
     {
-      "symbol": "SLP",
-      "name": "Simulations Plus, Inc. - Common Stock"
-    },
-    {
       "symbol": "SLQD",
       "name": "iShares 0-5 Year Investment Grade Corporate Bond ETF"
     },
@@ -42559,6 +42843,10 @@
     {
       "symbol": "SLV",
       "name": "iShares Silver Trust"
+    },
+    {
+      "symbol": "SLVI",
+      "name": "NEOS Silver High Income ETF"
     },
     {
       "symbol": "SLVM",
@@ -42647,10 +42935,6 @@
     {
       "symbol": "SMCC",
       "name": "Corgi SMCI 2x Daily ETF"
-    },
-    {
-      "symbol": "SMCF",
-      "name": "Themes US Small Cap Cash Flow Champions ETF"
     },
     {
       "symbol": "SMCI",
@@ -42785,6 +43069,10 @@
       "name": "ProShares UltraShort Materials"
     },
     {
+      "symbol": "SMNG",
+      "name": "xETFs Samsung Group ETF"
+    },
+    {
       "symbol": "SMOG",
       "name": "VanEck Low Carbon Energy ETF"
     },
@@ -42829,6 +43117,10 @@
       "name": "Corgi SMR 2x Daily ETF"
     },
     {
+      "symbol": "SMRZ",
+      "name": "Global X Small Modular Reactor ETF"
+    },
+    {
       "symbol": "SMSI",
       "name": "Smith Micro Software, Inc. - Common Stock"
     },
@@ -42851,6 +43143,10 @@
     {
       "symbol": "SMTI",
       "name": "Sanara MedTech Inc. - Common Stock"
+    },
+    {
+      "symbol": "SMTJ",
+      "name": "Synera Funds Takumi+ ETF"
     },
     {
       "symbol": "SMTK",
@@ -42883,10 +43179,6 @@
     {
       "symbol": "SMYY",
       "name": "GraniteShares YieldBOOST SMCI ETF"
-    },
-    {
-      "symbol": "SMZ",
-      "name": "Tradr 2X Short SMR Daily ETF"
     },
     {
       "symbol": "SN",
@@ -43045,10 +43337,6 @@
       "name": "Santander Holdings USA, Inc. Depositary Shares, Each Representing a 1/1,000th Interest in a Share of Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series H"
     },
     {
-      "symbol": "SNUS$I",
-      "name": "Santander Holdings USA, Inc. Depositary Shares, Each Representing a 1/40th Interest in a Share of Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series I"
-    },
-    {
       "symbol": "SNWV",
       "name": "SANUWAVE Health, Inc. - Common Stock"
     },
@@ -43065,24 +43353,16 @@
       "name": "Sanofi - American Depositary Shares"
     },
     {
-      "symbol": "SNYR",
-      "name": "Synergy CHC Corp. - Common Stock"
-    },
-    {
       "symbol": "SO",
       "name": "Southern Company (The) Common Stock"
     },
     {
       "symbol": "SOAR",
-      "name": "Volato Group, Inc. Class A Common Stock"
+      "name": "SOAR AI, Inc. Class A Common Stock"
     },
     {
       "symbol": "SOBO",
       "name": "South Bow Corporation Common Shares"
-    },
-    {
-      "symbol": "SOBR",
-      "name": "SOBR Safe, Inc. - Common Stock"
     },
     {
       "symbol": "SOC",
@@ -43513,18 +43793,6 @@
       "name": "F/m Emerald Special Situations ETF"
     },
     {
-      "symbol": "SPKL",
-      "name": "Spark I Acquisition Corp. - Class A Ordinary Share"
-    },
-    {
-      "symbol": "SPKLU",
-      "name": "Spark I Acquisition Corp. - Unit"
-    },
-    {
-      "symbol": "SPKLW",
-      "name": "Spark I Acquisition Corp. - Warrant"
-    },
-    {
       "symbol": "SPLB",
       "name": "State Street SPDR Portfolio Long Term Corporate Bond ETF"
     },
@@ -43721,6 +43989,10 @@
       "name": "ProShares S&P 500 Ex-Financials ETF"
     },
     {
+      "symbol": "SPXP",
+      "name": "Direxion U.S. 500 Plus ETF"
+    },
+    {
       "symbol": "SPXS",
       "name": "Direxion Daily S&P 500 Bear 3X ETF"
     },
@@ -43795,6 +44067,10 @@
     {
       "symbol": "SQBA",
       "name": "FT Vest U.S. Equity Quarterly 15 Buffer ETF"
+    },
+    {
+      "symbol": "SQBR",
+      "name": "FT Vest U.S. Equity Quarterly 20 Barrier ETF"
     },
     {
       "symbol": "SQFT",
@@ -43919,6 +44195,10 @@
     {
       "symbol": "SRTA",
       "name": "Strata Critical Medical, Inc. - Class A Common Stock"
+    },
+    {
+      "symbol": "SRTM",
+      "name": "Stratum Holdings Corp. - Common Stock"
     },
     {
       "symbol": "SRTS",
@@ -44457,10 +44737,6 @@
       "name": "Sunrise Realty Trust, Inc. - Common Stock"
     },
     {
-      "symbol": "SUPL",
-      "name": "ProShares Supply Chain Logistics ETF"
-    },
-    {
       "symbol": "SUPN",
       "name": "Supernus Pharmaceuticals, Inc. - Common Stock"
     },
@@ -44549,6 +44825,14 @@
       "name": "Silvaco Group, Inc. - Common Stock"
     },
     {
+      "symbol": "SVIA",
+      "name": "Silvia, Inc. - Common Stock"
+    },
+    {
+      "symbol": "SVIAW",
+      "name": "Silvia, Inc. - Warrant."
+    },
+    {
       "symbol": "SVIV",
       "name": "Spring Valley Acquisition Corp. IV - Class A Ordinary Shares"
     },
@@ -44587,6 +44871,10 @@
     {
       "symbol": "SVRN",
       "name": "SVRN, Inc. - Common Stock"
+    },
+    {
+      "symbol": "SVTN",
+      "name": "Corgi FTSE 7-10 Year U.S. Treasury Bond ETF"
     },
     {
       "symbol": "SVV",
@@ -44639,6 +44927,10 @@
     {
       "symbol": "SWP",
       "name": "SWP Growth & Income ETF"
+    },
+    {
+      "symbol": "SWRD",
+      "name": "Stewards Inc - Common Stock"
     },
     {
       "symbol": "SWVL",
@@ -44989,8 +45281,16 @@
       "name": "Turtle Beach Corporation - Common Stock"
     },
     {
+      "symbol": "TBCV",
+      "name": "Thunder Bridge Capital Partners V, Ltd. - Class A Ordinary Shares"
+    },
+    {
       "symbol": "TBCVU",
       "name": "Thunder Bridge Capital Partners V, Ltd. - Units"
+    },
+    {
+      "symbol": "TBCVW",
+      "name": "Thunder Bridge Capital Partners V, Ltd. - Warrants"
     },
     {
       "symbol": "TBF",
@@ -45041,10 +45341,6 @@
       "name": "Tamboran Resources Corporation Common stock"
     },
     {
-      "symbol": "TBPH",
-      "name": "Theravance Biopharma, Inc. - Ordinary Shares"
-    },
-    {
       "symbol": "TBT",
       "name": "ProShares UltraShort Lehman 20  Year Treasury"
     },
@@ -45082,11 +45378,11 @@
     },
     {
       "symbol": "TCBI",
-      "name": "Texas Capital Bancshares, Inc. - Common Stock"
+      "name": "Texas Capital Bancshares, Inc. Common Stock"
     },
     {
-      "symbol": "TCBIO",
-      "name": "Texas Capital Bancshares, Inc. - Depositary Shares 5.75% Fixed Rate Non-Cumulative Perpetual Preferred Stock Series B"
+      "symbol": "TCBI$B",
+      "name": "Texas Capital Bancshares, Inc. Depositary Shares 5.75% Fixed Rate Non-Cumulative Perpetual Preferred Stock Series B"
     },
     {
       "symbol": "TCBK",
@@ -45146,11 +45442,15 @@
     },
     {
       "symbol": "TCV",
-      "name": "Towle Value ETF"
+      "name": "Towle Small-Cap Value ETF"
     },
     {
       "symbol": "TCX",
       "name": "Tucows Inc. - Common Stock"
+    },
+    {
+      "symbol": "TCXB",
+      "name": "TCGX Acquisition Corp. II - Class A Ordinary Shares"
     },
     {
       "symbol": "TD",
@@ -45193,6 +45493,10 @@
       "name": "FT Vest Emerging Markets Buffer ETF - December"
     },
     {
+      "symbol": "TDEM",
+      "name": "T. Rowe Price Dynamic Emerging Markets Bond ETF"
+    },
+    {
       "symbol": "TDF",
       "name": "Templeton Dragon Fund, Inc. Common Stock"
     },
@@ -45211,6 +45515,10 @@
     {
       "symbol": "TDIV",
       "name": "First Trust NASDAQ Technology Dividend Index Fund"
+    },
+    {
+      "symbol": "TDNA",
+      "name": "T. Rowe Price Biotech ETF"
     },
     {
       "symbol": "TDOC",
@@ -45466,7 +45774,7 @@
     },
     {
       "symbol": "TEVA",
-      "name": "Teva Pharmaceutical Industries Limited American Depositary Shares"
+      "name": "Teva Pharmaceutical Industries Limited Ordinary Shares"
     },
     {
       "symbol": "TEX",
@@ -45713,6 +46021,10 @@
       "name": "iShares U.S. Thematic Rotation Active ETF"
     },
     {
+      "symbol": "THRU",
+      "name": "Tema Commodity Infrastructure ETF"
+    },
+    {
       "symbol": "THRV",
       "name": "Prospera Income ETF"
     },
@@ -45805,10 +46117,6 @@
       "name": "Templeton International Insights ETF"
     },
     {
-      "symbol": "TINT",
-      "name": "ProShares Smart Materials ETF"
-    },
-    {
       "symbol": "TINY",
       "name": "ProShares Nanotechnology ETF"
     },
@@ -45873,6 +46181,10 @@
       "name": "Titan Machinery Inc. - Common Stock"
     },
     {
+      "symbol": "TIZE",
+      "name": "TCW Securitized Income ETF"
+    },
+    {
       "symbol": "TJAN",
       "name": "Innovator Equity Defined Protection ETF - 2 Yr to January 2027"
     },
@@ -45933,6 +46245,22 @@
       "name": "GraniteShares Autocallable TSLA ETF"
     },
     {
+      "symbol": "TLAC",
+      "name": "Three Lions Acquisition Corp. - Ordinary Shares"
+    },
+    {
+      "symbol": "TLACU",
+      "name": "Three Lions Acquisition Corp. - Units"
+    },
+    {
+      "symbol": "TLACW",
+      "name": "Three Lions Acquisition Corp. - Warrants"
+    },
+    {
+      "symbol": "TLCE",
+      "name": "Thrivent Large Cap Stock ETF"
+    },
+    {
       "symbol": "TLCI",
       "name": "Touchstone International Equity ETF"
     },
@@ -45951,6 +46279,10 @@
     {
       "symbol": "TLH",
       "name": "iShares 10-20 Year Treasury Bond ETF"
+    },
+    {
+      "symbol": "TLIE",
+      "name": "American Beacon The London Company Income Equity ETF"
     },
     {
       "symbol": "TLIH",
@@ -46022,7 +46354,7 @@
     },
     {
       "symbol": "TLTW",
-      "name": "iShares 20+ Year Treasury Bond BuyWrite Strategy ETF"
+      "name": "iShares TLT Premium Income+ ETF"
     },
     {
       "symbol": "TLTX",
@@ -46065,12 +46397,8 @@
       "name": "The Metals Royalty Company Inc. - Common Stock"
     },
     {
-      "symbol": "TMCWW",
-      "name": "TMC the metals company Inc. - Warrant"
-    },
-    {
       "symbol": "TMDE",
-      "name": "TMD Energy Limited Ordinary Shares"
+      "name": "TMD Energy Limited Class A Ordinary Shares"
     },
     {
       "symbol": "TMDV",
@@ -46123,6 +46451,10 @@
     {
       "symbol": "TMH",
       "name": "Toyota Motor Corporation ADRhedged"
+    },
+    {
+      "symbol": "TMID",
+      "name": "T. Rowe Price Mid Cap Equity Research ETF"
     },
     {
       "symbol": "TMLP",
@@ -46249,6 +46581,10 @@
       "name": "Tenon Medical, Inc. - Warrant"
     },
     {
+      "symbol": "TNTW",
+      "name": "Corgi FTSE 10-20 Year U.S. Treasury Bond ETF"
+    },
+    {
       "symbol": "TNUK",
       "name": "Tortoise Nuclear Renaissance ETF"
     },
@@ -46345,8 +46681,12 @@
       "name": "Roundhill Top WeeklyPay ETF"
     },
     {
+      "symbol": "TORK",
+      "name": "KraneShares Actuator ETF"
+    },
+    {
       "symbol": "TORO",
-      "name": "Toro Corp. - Common stock"
+      "name": "Toro Corp. - Common Shares"
     },
     {
       "symbol": "TOS",
@@ -46355,10 +46695,6 @@
     {
       "symbol": "TOST",
       "name": "Toast, Inc. Class A Common Stock"
-    },
-    {
-      "symbol": "TOT",
-      "name": "LionShares U.S. Equity Total Return ETF"
     },
     {
       "symbol": "TOTL",
@@ -46605,6 +46941,10 @@
       "name": "Trinity Biotech plc - American Depositary Shares"
     },
     {
+      "symbol": "TRIL",
+      "name": "VegaShares Trillions ETF"
+    },
+    {
       "symbol": "TRIN",
       "name": "Trinity Capital Inc. Common Stock"
     },
@@ -46706,7 +47046,7 @@
     },
     {
       "symbol": "TRT",
-      "name": "Trio-Tech International Common Stock"
+      "name": "Trio-Tech International - Common Stock"
     },
     {
       "symbol": "TRTN$A",
@@ -46821,6 +47161,14 @@
       "name": "TRX Gold Corporation Common Stock"
     },
     {
+      "symbol": "TRXB",
+      "name": "TRex Bio, Inc. - Common stock"
+    },
+    {
+      "symbol": "TRXS",
+      "name": "Canary Staked TRX ETF"
+    },
+    {
       "symbol": "TS",
       "name": "Tenaris S.A. American Depositary Shares"
     },
@@ -46845,12 +47193,20 @@
       "name": "Thrivent Small Cap Value ETF"
     },
     {
+      "symbol": "TSCZ",
+      "name": "T. Rowe Price Securitized Income ETF"
+    },
+    {
       "symbol": "TSDD",
       "name": "GraniteShares 2x Short TSLA Daily ETF"
     },
     {
       "symbol": "TSEC",
       "name": "Touchstone Securitized Income ETF"
+    },
+    {
+      "symbol": "TSEE",
+      "name": "T. Rowe Price Small Cap ETF"
     },
     {
       "symbol": "TSEG",
@@ -46873,10 +47229,6 @@
       "name": "Truth Social American Energy Security ETF"
     },
     {
-      "symbol": "TSEU",
-      "name": "Tradr 2X Long TSEM Daily ETF"
-    },
-    {
       "symbol": "TSHA",
       "name": "Taysha Gene Therapies, Inc. - Common Stock"
     },
@@ -46891,6 +47243,10 @@
     {
       "symbol": "TSIC",
       "name": "Truth Social American Icons ETF"
+    },
+    {
+      "symbol": "TSIE",
+      "name": "Thrivent Securitized Income ETF"
     },
     {
       "symbol": "TSII",
@@ -47113,6 +47469,10 @@
       "name": "ProShares UltraPro Short 20 Year Treasury"
     },
     {
+      "symbol": "TTTT",
+      "name": "Corgi FTSE U.S. TIPS Bond ETF"
+    },
+    {
       "symbol": "TTWO",
       "name": "Take-Two Interactive Software, Inc. - Common Stock"
     },
@@ -47285,22 +47645,6 @@
       "name": "Taiwan Fund, Inc. (The) Common Stock"
     },
     {
-      "symbol": "TWO$A",
-      "name": "Two Harbors Investments Corp 8.125% Series A Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock ($25.00 liquidation preference per share)"
-    },
-    {
-      "symbol": "TWO$B",
-      "name": "Two Harbors Investments Corp 7.625% Series B Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock"
-    },
-    {
-      "symbol": "TWO$C",
-      "name": "Two Harbors Investments Corp 7.25% Series C Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock"
-    },
-    {
-      "symbol": "TWOD",
-      "name": "Two Harbors Investments Corp 9.375% Senior Notes due 2030"
-    },
-    {
       "symbol": "TWOX",
       "name": "iShares Large Cap Accelerated Outcome ETF"
     },
@@ -47321,6 +47665,10 @@
       "name": "21Shares FTSE Crypto 10 ex-BTC Index ETF"
     },
     {
+      "symbol": "TXCA",
+      "name": "Northern Trust California Intermediate Tax-Exempt Bond ETF"
+    },
+    {
       "symbol": "TXG",
       "name": "10x Genomics, Inc. - Common Stock"
     },
@@ -47339,6 +47687,10 @@
     {
       "symbol": "TXNU",
       "name": "Direxion Daily TXN Bull 2X ETF"
+    },
+    {
+      "symbol": "TXNY",
+      "name": "Northern Trust New York Intermediate Tax-Exempt Bond ETF"
     },
     {
       "symbol": "TXO",
@@ -47489,6 +47841,10 @@
       "name": "AgEagle Aerial Systems, Inc. Common Stock"
     },
     {
+      "symbol": "UB",
+      "name": "Corgi FTSE U.S. Treasury Bond ETF"
+    },
+    {
       "symbol": "UBCP",
       "name": "United Bancorp, Inc. - Common Stock"
     },
@@ -47499,6 +47855,10 @@
     {
       "symbol": "UBEW",
       "name": "Roundhill UBER WeeklyPay ETF"
+    },
+    {
+      "symbol": "UBIQ",
+      "name": "AAM Ubiquitous ETF"
     },
     {
       "symbol": "UBND",
@@ -47535,6 +47895,10 @@
     {
       "symbol": "UCB",
       "name": "United Community Banks, Inc. Common Stock"
+    },
+    {
+      "symbol": "UCBG",
+      "name": "State Street SPDR UC Investments 90/10 Endowment Strategy Index ETF"
     },
     {
       "symbol": "UCC",
@@ -47581,10 +47945,6 @@
       "name": "Corgi UCTT 2x Daily ETF"
     },
     {
-      "symbol": "UCYB",
-      "name": "ProShares Ultra Nasdaq Cybersecurity"
-    },
-    {
       "symbol": "UDEC",
       "name": "Innovator U.S. Equity Ultra Buffer ETF - December"
     },
@@ -47615,10 +47975,6 @@
     {
       "symbol": "UEC",
       "name": "Uranium Energy Corp. Common Stock"
-    },
-    {
-      "symbol": "UECG",
-      "name": "Leverage Shares 2x Long UEC Daily ETF"
     },
     {
       "symbol": "UEIC",
@@ -48197,10 +48553,6 @@
       "name": "First Eagle US Equity ETF"
     },
     {
-      "symbol": "USFI",
-      "name": "BrandywineGLOBAL - U.S. Fixed Income ETF"
-    },
-    {
       "symbol": "USFR",
       "name": "WisdomTree Floating Rate Treasury Fund"
     },
@@ -48421,10 +48773,6 @@
       "name": "Principal CLO ETF"
     },
     {
-      "symbol": "UUU",
-      "name": "Universal Safety Products, Inc. Common Stock"
-    },
-    {
       "symbol": "UUUC",
       "name": "Corgi UUUU 2x Daily ETF"
     },
@@ -48553,20 +48901,12 @@
       "name": "Marriott Vacations Worldwide Corporation Common Stock"
     },
     {
-      "symbol": "VACI",
-      "name": "Viking Acquisition Corp. I Class A Ordinary Shares"
-    },
-    {
-      "symbol": "VACI.U",
-      "name": "Viking Acquisition Corp. I Units, each consisting of one Class A ordinary share and one-third of one Warrant"
-    },
-    {
-      "symbol": "VACI.W",
-      "name": "Viking Acquisition Corp. I Warrants to purchase one Class A Ordinary Share"
-    },
-    {
       "symbol": "VAI",
       "name": "Valor Energy Incorporated - Common Stock"
+    },
+    {
+      "symbol": "VAIC",
+      "name": "VegaShares US Equity Autocallable Conservative Income ETF"
     },
     {
       "symbol": "VAIE",
@@ -48583,10 +48923,6 @@
     {
       "symbol": "VALE",
       "name": "VALE S.A.  American Depositary Shares Each Representing one common share"
-    },
-    {
-      "symbol": "VALG",
-      "name": "Leverage Shares 2X Long VALE Daily ETF"
     },
     {
       "symbol": "VALN",
@@ -48825,6 +49161,10 @@
       "name": "Twin Vee PowerCats Co. - Common Stock"
     },
     {
+      "symbol": "VEEM",
+      "name": "VanEck MSCI EM Analyst Sentiment ETF"
+    },
+    {
       "symbol": "VEEV",
       "name": "Veeva Systems Inc. Class A Common Stock"
     },
@@ -48843,6 +49183,10 @@
     {
       "symbol": "VEGN",
       "name": "US Vegan Climate ETF"
+    },
+    {
+      "symbol": "VEGX",
+      "name": "International Vegan Climate ETF"
     },
     {
       "symbol": "VEL",
@@ -48879,10 +49223,6 @@
     {
       "symbol": "VERI",
       "name": "Veritone, Inc. - Common Stock"
-    },
-    {
-      "symbol": "VERS",
-      "name": "ProShares Metaverse ETF"
     },
     {
       "symbol": "VERU",
@@ -49011,6 +49351,10 @@
     {
       "symbol": "VGT",
       "name": "Vanguard Information Tech ETF"
+    },
+    {
+      "symbol": "VGTX",
+      "name": "XFUNDS Technology Income ETF"
     },
     {
       "symbol": "VGUS",
@@ -49185,6 +49529,10 @@
       "name": "VIX Short-Term Futures ETF"
     },
     {
+      "symbol": "VJET",
+      "name": "Flyte Aviation, Inc. Common Stock"
+    },
+    {
       "symbol": "VKI",
       "name": "Invesco Advantage Municipal Income Trust II Common Shares of Beneficial Interest (DE)"
     },
@@ -49281,6 +49629,10 @@
       "name": "Versamet Royalties Corporation - Common Stock"
     },
     {
+      "symbol": "VMHY",
+      "name": "VictoryShares Municipal High Yield ETF"
+    },
+    {
       "symbol": "VMI",
       "name": "Valmont Industries, Inc. Common Stock"
     },
@@ -49295,6 +49647,10 @@
     {
       "symbol": "VMSB",
       "name": "Voya Multi-Sector Income ETF"
+    },
+    {
+      "symbol": "VMSD",
+      "name": "VictoryShares Short-Duration Municipal ETF"
     },
     {
       "symbol": "VNAM",
@@ -49425,12 +49781,20 @@
       "name": "Vanguard S&P 500 ETF"
     },
     {
+      "symbol": "VOOB",
+      "name": "VistaShares Shield S&P 500 Enhanced Protection ETF"
+    },
+    {
       "symbol": "VOOG",
       "name": "Vanguard S&P 500 Growth ETF"
     },
     {
       "symbol": "VOOV",
       "name": "Vanguard S&P 500 Value ETF"
+    },
+    {
+      "symbol": "VOOY",
+      "name": "XFUNDS Large Cap Income ETF"
     },
     {
       "symbol": "VOR",
@@ -49537,10 +49901,6 @@
       "name": "Vroom, Inc. - Common Stock"
     },
     {
-      "symbol": "VRME",
-      "name": "VerifyMe, Inc. - Common Stock"
-    },
-    {
       "symbol": "VRNS",
       "name": "Varonis Systems, Inc. - Common Stock"
     },
@@ -49633,10 +49993,6 @@
       "name": "Applied Finance Valuation Large Cap ETF"
     },
     {
-      "symbol": "VSME",
-      "name": "VS Media Holdings Limited - Class A Ordinary Shares"
-    },
-    {
       "symbol": "VSMV",
       "name": "VictoryShares US Multi-Factor Minimum Volatility ETF"
     },
@@ -49675,10 +50031,6 @@
     {
       "symbol": "VT",
       "name": "Vanguard Total World Stock Index ETF"
-    },
-    {
-      "symbol": "VTAK",
-      "name": "Catheter Precision, Inc. Common Stock"
     },
     {
       "symbol": "VTC",
@@ -49877,6 +50229,10 @@
       "name": "Inverse VIX Short-Term Futures ETNs due March 22, 2045"
     },
     {
+      "symbol": "VYLR",
+      "name": "Vylor Inc. Common Stock"
+    },
+    {
       "symbol": "VYM",
       "name": "Vanguard High Dividend Yield ETF"
     },
@@ -49922,7 +50278,7 @@
     },
     {
       "symbol": "WAFU",
-      "name": "Wah Fu Education Group Limited - Ordinary Shares"
+      "name": "Wah Fu Education & Technology Group Ltd. - Ordinary Shares"
     },
     {
       "symbol": "WAGN",
@@ -49935,14 +50291,6 @@
     {
       "symbol": "WAL$A",
       "name": "Western Alliance Bancorporation Depositary Shares, Each Representing a 1/400th Interest in a Share of 4.250% Fixed-Rate Non-Cumulative Perpetual Preferred Stock, Series A"
-    },
-    {
-      "symbol": "WALD",
-      "name": "Waldencast plc - Class A Ordinary Share"
-    },
-    {
-      "symbol": "WALDW",
-      "name": "Waldencast plc - Warrant"
     },
     {
       "symbol": "WAMA",
@@ -49993,12 +50341,16 @@
       "name": "Weibo Corporation - American Depositary Shares"
     },
     {
-      "symbol": "WBD",
-      "name": "Warner Bros. Discovery, Inc. - Series A Common Stock"
+      "symbol": "WBEM",
+      "name": "William Blair Emerging Markets Equity ETF"
     },
     {
       "symbol": "WBI",
       "name": "WaterBridge Infrastructure LLC Class A Shares Representing Limited Liability Company Interests"
+    },
+    {
+      "symbol": "WBIE",
+      "name": "William Blair International Equity ETF"
     },
     {
       "symbol": "WBIF",
@@ -50015,6 +50367,10 @@
     {
       "symbol": "WBIY",
       "name": "WBI Power Factor High Dividend ETF"
+    },
+    {
+      "symbol": "WBMO",
+      "name": "VanEck Wealth Builder ETF"
     },
     {
       "symbol": "WBTN",
@@ -50039,6 +50395,10 @@
     {
       "symbol": "WCC",
       "name": "WESCO International, Inc. Common Stock"
+    },
+    {
+      "symbol": "WCCB",
+      "name": "West Coast Community Bancorp - Common Stock"
     },
     {
       "symbol": "WCEO",
@@ -50155,10 +50515,6 @@
     {
       "symbol": "WEAT",
       "name": "Teucrium Wheat Fund ETV"
-    },
-    {
-      "symbol": "WEAV",
-      "name": "Weave Communications, Inc. Common Stock"
     },
     {
       "symbol": "WEBL",
@@ -50389,6 +50745,10 @@
       "name": "Winmark Corporation - Common Stock"
     },
     {
+      "symbol": "WINC",
+      "name": "William Blair Emerging Income ETF"
+    },
+    {
       "symbol": "WING",
       "name": "Wingstop Inc. - Common Stock"
     },
@@ -50423,10 +50783,6 @@
     {
       "symbol": "WKC",
       "name": "World Kinect Corporation Common Stock"
-    },
-    {
-      "symbol": "WKEY",
-      "name": "WISeKey International Holding Ltd - American Depositary Shares"
     },
     {
       "symbol": "WKHS",
@@ -50585,6 +50941,10 @@
       "name": "Worthington Enterprises, Inc. Common Shares"
     },
     {
+      "symbol": "WORX",
+      "name": "SCWorx Corp. - Common Stock"
+    },
+    {
       "symbol": "WPAC",
       "name": "White Pearl Acquisition Corp. Class A Ordinary Shares"
     },
@@ -50609,8 +50969,8 @@
       "name": "WPP plc American Depositary Shares"
     },
     {
-      "symbol": "WPRT",
-      "name": "Westport Fuel Systems Inc - Common Shares"
+      "symbol": "WQEY",
+      "name": "WISeQey Corp - Ordinary Shares"
     },
     {
       "symbol": "WQTM",
@@ -50713,6 +51073,10 @@
       "name": "WeShop Holdings Limited - Class A Ordinary Shares"
     },
     {
+      "symbol": "WSLS",
+      "name": "WisdomTree Efficient Long/Short U.S. SmallCap Equity Fund"
+    },
+    {
       "symbol": "WSM",
       "name": "Williams-Sonoma, Inc. Common Stock (DE)"
     },
@@ -50759,6 +51123,10 @@
     {
       "symbol": "WTAI",
       "name": "WisdomTree Artificial Intelligence and Innovation Fund"
+    },
+    {
+      "symbol": "WTAL",
+      "name": "WisdomTree Global Alpha Fund"
     },
     {
       "symbol": "WTBA",
@@ -51033,10 +51401,6 @@
       "name": "Innovator U.S. Equity Accelerated 9 Buffer ETF - July"
     },
     {
-      "symbol": "XBNB",
-      "name": "Teucrium xETFs 2x Long Daily BNB ETF"
-    },
-    {
       "symbol": "XBOC",
       "name": "Innovator U.S. Equity Accelerated 9 Buffer ETF - October"
     },
@@ -51087,10 +51451,6 @@
     {
       "symbol": "XCHG",
       "name": "AB US Equity ETF"
-    },
-    {
-      "symbol": "XCLR",
-      "name": "Global X S&P 500 Collar 95-110 ETF"
     },
     {
       "symbol": "XCNY",
@@ -51269,8 +51629,16 @@
       "name": "Defiance US 100 Tech Ex Software ETF"
     },
     {
+      "symbol": "XIII",
+      "name": "Churchill Capital Corp XIII - Class A Ordinary Shares"
+    },
+    {
       "symbol": "XIIIU",
       "name": "Churchill Capital Corp XIII - Units"
+    },
+    {
+      "symbol": "XIIIW",
+      "name": "Churchill Capital Corp XIII - Warrants"
     },
     {
       "symbol": "XIJN",
@@ -51341,8 +51709,16 @@
       "name": "State Street Communication Services Select Sector SPDR ETF"
     },
     {
+      "symbol": "XLCD",
+      "name": "MicroSectors -3x Short Communication Services (XLC) ETNs"
+    },
+    {
       "symbol": "XLCI",
       "name": "State Street Communication Services Select Sector SPDR Premium Income ETF"
+    },
+    {
+      "symbol": "XLCU",
+      "name": "MicroSectors 3x Long Communication Services (XLC) ETNs"
     },
     {
       "symbol": "XLE",
@@ -51351,6 +51727,10 @@
     {
       "symbol": "XLEI",
       "name": "State Street Energy Select Sector SPDR Premium Income ETF"
+    },
+    {
+      "symbol": "XLEM",
+      "name": "State Street S&P 500 Energy Market Sector SPDR ETF"
     },
     {
       "symbol": "XLEX",
@@ -51393,6 +51773,10 @@
       "name": "State Street Technology Select Sector SPDR Premium Income ETF"
     },
     {
+      "symbol": "XLKM",
+      "name": "State Street S&P 500 Technology Market Sector SPDR ETF"
+    },
+    {
       "symbol": "XLKX",
       "name": "Corgi U.S. Technology 2x Daily ETF"
     },
@@ -51403,6 +51787,18 @@
     {
       "symbol": "XLP",
       "name": "State Street Consumer Staples Select Sector SPDR ETF"
+    },
+    {
+      "symbol": "XLPD",
+      "name": "MicroSectors -3x Short Consumer Staples (XLP) ETNs"
+    },
+    {
+      "symbol": "XLPM",
+      "name": "State Street S&P 500 Consumer Staples Market Sector SPDR ETF"
+    },
+    {
+      "symbol": "XLPU",
+      "name": "MicroSectors 3x Long Consumer Staples (XLP) ETNs"
     },
     {
       "symbol": "XLPX",
@@ -51455,6 +51851,10 @@
     {
       "symbol": "XLYI",
       "name": "State Street Consumer Discretionary Select Sector SPDR Premium Income ETF"
+    },
+    {
+      "symbol": "XLYM",
+      "name": "State Street S&P 500 Consumer Discretionary Market Sector SPDR ETF"
     },
     {
       "symbol": "XLYX",
@@ -51690,15 +52090,11 @@
     },
     {
       "symbol": "XRPN",
-      "name": "Armada Acquisition Corp. II - Class A Ordinary Shares"
-    },
-    {
-      "symbol": "XRPNU",
-      "name": "Armada Acquisition Corp. II - Units"
+      "name": "Evernorth Holdings Inc. - Class A Ordinary Shares"
     },
     {
       "symbol": "XRPNW",
-      "name": "Armada Acquisition Corp. II - Warrant"
+      "name": "Evernorth Holdings Inc. - Warrants"
     },
     {
       "symbol": "XRPR",
@@ -51778,7 +52174,7 @@
     },
     {
       "symbol": "XSPC",
-      "name": "VegaShares SpaceX & Beyond Earth ETF"
+      "name": "VegaShares Space & AI ETF"
     },
     {
       "symbol": "XSPI",
@@ -51849,6 +52245,10 @@
       "name": "State Street SPDR S&P Transportation ETF"
     },
     {
+      "symbol": "XTND",
+      "name": "Xtend AI Robotics, Inc. Common Stock"
+    },
+    {
       "symbol": "XTNT",
       "name": "Xtant Medical Holdings, Inc. Common Stock"
     },
@@ -51877,6 +52277,10 @@
       "name": "Franklin U.S. Dividend Booster Index ETF"
     },
     {
+      "symbol": "XUSM",
+      "name": "MarketDesk International Momentum ETF"
+    },
+    {
       "symbol": "XUSP",
       "name": "Innovator Uncapped Accelerated U.S. Equity ETF"
     },
@@ -51885,12 +52289,36 @@
       "name": "Simplify Target 15 Distribution ETF"
     },
     {
+      "symbol": "XVAD",
+      "name": "FT Vest AMD & Target Income ETF"
+    },
+    {
       "symbol": "XVAP",
       "name": "FT Vest AAPL & Target Income ETF"
     },
     {
+      "symbol": "XVAZ",
+      "name": "FT Vest AMZN & Target Income ETF"
+    },
+    {
+      "symbol": "XVGL",
+      "name": "FT Vest GOOG & Target Income ETF"
+    },
+    {
+      "symbol": "XVMS",
+      "name": "FT Vest MSFT & Target Income ETF"
+    },
+    {
+      "symbol": "XVMT",
+      "name": "FT Vest META & Target Income ETF"
+    },
+    {
       "symbol": "XVNV",
       "name": "FT Vest NVDA & Target Income ETF"
+    },
+    {
+      "symbol": "XVPT",
+      "name": "FT Vest PLTR & Target Income ETF"
     },
     {
       "symbol": "XVSP",
@@ -51917,6 +52345,10 @@
       "name": "Amplify Top 10 Space ETF"
     },
     {
+      "symbol": "XX",
+      "name": "Roundhill S&P 500 Target 10,000 2030 ETF"
+    },
+    {
       "symbol": "XXI",
       "name": "Twenty One Capital, Inc. Class A Common Stock"
     },
@@ -51925,8 +52357,16 @@
       "name": "22nd Century Group, Inc - Common Stock"
     },
     {
+      "symbol": "XXQQ",
+      "name": "Subversive Growth 100 Redacted ETF"
+    },
+    {
       "symbol": "XXRP",
       "name": "Teucrium 2x Long Daily XRP ETF"
+    },
+    {
+      "symbol": "XXSP",
+      "name": "Subversive S&P 500 Redacted ETF"
     },
     {
       "symbol": "XXV",
@@ -52081,6 +52521,10 @@
       "name": "Indexperts Yield Focused Fixed Income ETF"
     },
     {
+      "symbol": "YFOR",
+      "name": "YYForce Inc. - Class A Ordinary Shares"
+    },
+    {
       "symbol": "YFYA",
       "name": "Yields for You Income Strategy A ETF"
     },
@@ -52095,18 +52539,6 @@
     {
       "symbol": "YHGJ",
       "name": "Yunhong Green CTI Ltd. - Common Stock"
-    },
-    {
-      "symbol": "YHNA",
-      "name": "YHN Acquisition I Limited - Ordinary Shares"
-    },
-    {
-      "symbol": "YHNAR",
-      "name": "YHN Acquisition I Limited - Right"
-    },
-    {
-      "symbol": "YHNAU",
-      "name": "YHN Acquisition I Limited - Unit"
     },
     {
       "symbol": "YI",
@@ -52241,6 +52673,10 @@
       "name": "Yatsen Holding Limited American Depositary Shares, each representing twenty (20) Class A Ordinary Shares"
     },
     {
+      "symbol": "YSKH",
+      "name": "YieldMax SKHY Option Income Strategy ETF"
+    },
+    {
       "symbol": "YSPC",
       "name": "YieldMax SPCX Option Income Strategy ETF"
     },
@@ -52287,10 +52723,6 @@
     {
       "symbol": "YYAI",
       "name": "AiRWA Inc. - Common Stock"
-    },
-    {
-      "symbol": "YYGH",
-      "name": "YY Group Holding Limited - Class A Ordinary Shares"
     },
     {
       "symbol": "YYY",
@@ -52570,7 +53002,7 @@
     },
     {
       "symbol": "ZONE",
-      "name": "CleanCore Solutions Inc. Class B Common Stock"
+      "name": "Zone Frontier Inc. Class B Common Stock"
     },
     {
       "symbol": "ZOOZ",
@@ -52587,14 +53019,6 @@
     {
       "symbol": "ZS",
       "name": "Zscaler, Inc. - Common Stock"
-    },
-    {
-      "symbol": "ZSB",
-      "name": "USCF Sustainable Battery Metals Strategy Fund"
-    },
-    {
-      "symbol": "ZSC",
-      "name": "USCF Sustainable Commodity Strategy Fund"
     },
     {
       "symbol": "ZSEP",
@@ -52615,10 +53039,6 @@
     {
       "symbol": "ZTAX",
       "name": "X-Square Municipal Income ETF"
-    },
-    {
-      "symbol": "ZTEK",
-      "name": "Zentek Ltd. - common stock"
     },
     {
       "symbol": "ZTEN",
@@ -52711,6 +53131,22 @@
     {
       "symbol": "ZYME",
       "name": "Zymeworks Inc. - Common Stock"
+    },
+    {
+      "symbol": "ZZZTA",
+      "name": "TXSE Test Stk 1 Common Stock"
+    },
+    {
+      "symbol": "ZZZTE",
+      "name": "TXSE Test Stk 2 ETF"
+    },
+    {
+      "symbol": "ZZZTT",
+      "name": "ETF"
+    },
+    {
+      "symbol": "ZZZTX",
+      "name": "TXSE Test Stk 5 Common Stock"
     }
   ]
 }
