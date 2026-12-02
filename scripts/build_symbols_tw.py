@@ -21,6 +21,7 @@ import argparse
 import csv
 import json
 import os
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -61,7 +62,7 @@ def fetch_url(url: str) -> Optional[str]:
         return None
 
 
-def fetch_fugle_tickers(exchange: str, api_key: str) -> list[dict]:
+def _fetch_fugle_tickers_once(exchange: str, api_key: str) -> list[dict]:
     """Fugle intraday/tickers → [{symbol, name}, ...]"""
     params = urllib.parse.urlencode({"type": "EQUITY", "exchange": exchange})
     url = f"{FUGLE_TICKERS_URL}?{params}"
@@ -69,26 +70,48 @@ def fetch_fugle_tickers(exchange: str, api_key: str) -> list[dict]:
         url,
         headers={"X-API-KEY": api_key, "User-Agent": "Snapvest/1.0"},
     )
-    try:
-        with urllib.request.urlopen(req, timeout=120) as response:
-            body = json.loads(response.read().decode("utf-8"))
-    except urllib.error.HTTPError as e:
-        print(f"   ❌ Fugle {exchange} HTTP {e.code}: {e.read().decode('utf-8', errors='replace')[:200]}")
-        return []
-    except Exception as e:
-        print(f"   ❌ Fugle {exchange} 請求失敗: {e}")
-        return []
-
-    rows = body.get("data") or []
+    with urllib.request.urlopen(req, timeout=120) as response:
+        body = json.loads(response.read().decode("utf-8"))
+    if not isinstance(body, dict) or not isinstance(body.get("data"), list):
+        raise ValueError("回應格式異常：預期 JSON object 的 data 為陣列")
+    rows = body["data"]
     items: list[dict] = []
     for row in rows:
         if not isinstance(row, dict):
-            continue
-        symbol = str(row.get("symbol", "")).strip().upper()
-        name = str(row.get("name", "")).strip()
-        if symbol and name:
-            items.append({"symbol": symbol, "name": name})
+            raise ValueError("data 含非 object 項目")
+        symbol = row.get("symbol")
+        name = row.get("name")
+        if not isinstance(symbol, str) or not isinstance(name, str) or not symbol.strip() or not name.strip():
+            raise ValueError("data 項目缺少有效 symbol/name")
+        items.append({"symbol": symbol.strip().upper(), "name": name.strip()})
+    if not items:
+        raise ValueError("data 為空清單，拒絕以空資料更新台股")
     return items
+
+
+def fetch_fugle_tickers(exchange: str, api_key: str) -> list[dict]:
+    """暫時性錯誤／空清單最多嘗試四次；不輸出 API key 或原始回應。"""
+    delays = (30, 60, 120)
+    for attempt in range(len(delays) + 1):
+        try:
+            return _fetch_fugle_tickers_once(exchange, api_key)
+        except urllib.error.HTTPError as exc:
+            retryable = exc.code in (408, 429) or 500 <= exc.code < 600
+            reason = f"HTTP {exc.code}"
+            exc.close()
+        except (urllib.error.URLError, TimeoutError, OSError):
+            retryable = True
+            reason = "網路連線失敗或逾時"
+        except (ValueError, UnicodeError) as exc:
+            retryable = True
+            reason = str(exc)
+        print(f"   ⚠️ Fugle {exchange} 第 {attempt + 1}/4 次：{reason}")
+        if not retryable or attempt == len(delays):
+            print(f"   ❌ Fugle {exchange} 取得失敗；保留既有清單，不發布不完整資料")
+            return []
+        print(f"   等待 {delays[attempt]} 秒後重試…")
+        time.sleep(delays[attempt])
+    return []
 
 
 def _is_warrant(symbol: str, name: str) -> bool:
@@ -141,10 +164,14 @@ def build_symbols_tw_fugle(*, catalog_minor: Optional[int] = None) -> Optional[d
     symbol_to_name: dict[str, str] = {}
 
     twse = fetch_fugle_tickers("TWSE", api_key)
+    if not twse:
+        return None
     twse_added = merge_symbol_items(symbol_to_name, twse, overwrite=True)
     print(f"   Fugle TWSE（上市）: {len(twse)} 筆（納入 {twse_added}）")
 
     tpex = fetch_fugle_tickers("TPEx", api_key)
+    if not tpex:
+        return None
     tpex_added = merge_symbol_items(symbol_to_name, tpex)
     print(f"   Fugle TPEx（上櫃+興櫃）: {len(tpex)} 筆（新增 {tpex_added}）")
 
@@ -384,3 +411,4 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
